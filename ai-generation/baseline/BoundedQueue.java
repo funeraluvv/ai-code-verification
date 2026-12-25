@@ -7,7 +7,7 @@ import java.util.Objects;
  *
  * @param <T> тип хранимых элементов
  */
-public class BoundedQueue<T> {
+public final class BoundedQueue<T> {
 
     private final Object[] elements;
     private final int capacity;
