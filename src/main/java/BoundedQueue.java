@@ -7,7 +7,7 @@ import java.util.Objects;
  *
  * @param <T> тип хранимых элементов
  */
-public class BoundedQueue<T> {
+public final class BoundedQueue<T> {
 
     private final Object[] elements;
     private final int capacity;
@@ -33,6 +33,9 @@ public class BoundedQueue<T> {
         this.head = 0;
         this.tail = 0;
         this.size = 0;
+
+        checkInvariants();
+        logState("create");
     }
 
     /**
@@ -50,6 +53,9 @@ public class BoundedQueue<T> {
         elements[tail] = element;
         tail = (tail + 1) % capacity;
         size++;
+
+        checkInvariants();
+        logState("enqueue(" + element + ")");
     }
 
     /**
@@ -64,9 +70,13 @@ public class BoundedQueue<T> {
         }
 
         T element = (T) elements[head];
+
         elements[head] = null;
         head = (head + 1) % capacity;
         size--;
+
+        checkInvariants();
+        logState("dequeue() -> " + element);
 
         return element;
     }
@@ -81,6 +91,9 @@ public class BoundedQueue<T> {
         if (isEmpty()) {
             throw new NoSuchElementException("Queue is empty");
         }
+
+        checkInvariants();
+        logState("peek() -> " + elements[head]);
 
         return (T) elements[head];
     }
@@ -110,5 +123,50 @@ public class BoundedQueue<T> {
      */
     public boolean isFull() {
         return size == capacity;
+    }
+
+    /**
+     * Проверяет внутренние инварианты очереди.
+     */
+    private void checkInvariants() {
+        // Размер очереди должен находиться в допустимых границах.
+        if (size < 0 || size > capacity) {
+            throw new IllegalStateException(
+                    "Нарушен инвариант размера"
+            );
+        }
+
+        // Индекс первого элемента должен быть допустимым.
+        if (head < 0 || head >= capacity) {
+            throw new IllegalStateException(
+                    "Нарушен инвариант head"
+            );
+        }
+
+        // Индекс следующей позиции должен быть допустимым.
+        if (tail < 0 || tail >= capacity) {
+            throw new IllegalStateException(
+                    "Нарушен инвариант tail"
+            );
+        }
+
+        // Проверяем согласованность индексов и размера.
+        if (tail != (head + size) % capacity) {
+            throw new IllegalStateException(
+                    "Нарушено положение tail"
+            );
+        }
+    }
+
+    /**
+     * Выводит текущее состояние очереди.
+     *
+     * @param operation выполненная операция
+     */
+    private void logState(String operation) {
+        System.out.printf(
+                "%s: head=%d, tail=%d, size=%d, capacity=%d%n",
+                operation, head, tail, size, capacity
+        );
     }
 }

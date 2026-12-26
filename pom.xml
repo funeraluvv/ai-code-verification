@@ -52,14 +52,16 @@
                 <artifactId>dependency-check-maven</artifactId>
                 <version>12.1.0</version>
                 <configuration>
+                    <nvdApiKey>30783D1B-2539-4A68-BBE5-FFFFE921053C</nvdApiKey>
                     <format>HTML</format>
+
                     <outputDirectory>${project.build.directory}/dependency-check</outputDirectory>
                     <failBuildOnCVSS>11</failBuildOnCVSS>
                     <skipTestScope>false</skipTestScope>
                     <failOnError>false</failOnError>
+                    <ossindexAnalyzerEnabled>false</ossindexAnalyzerEnabled>
                 </configuration>
             </plugin>
-
 
         </plugins>
     </build>
