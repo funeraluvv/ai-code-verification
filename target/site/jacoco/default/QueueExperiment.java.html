@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>QueueExperiment.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ai-code-verification</a> &gt; <a href="index.source.html" class="el_package">default</a> &gt; <span class="el_source">QueueExperiment.java</span></div><h1>QueueExperiment.java</h1><pre class="source lang-java linenums">
+import java.util.NoSuchElementException;
+
+/**
+ * Класс для проведения динамических экспериментов
+ * с ограниченной очередью BoundedQueue.
+ */
+<span class="nc" id="L8">public class QueueExperiment {</span>
+
+    public static void main(String[] args) {
+
+<span class="nc" id="L12">        normalScenario();</span>
+
+<span class="nc" id="L14">        boundaryScenario();</span>
+
+<span class="nc" id="L16">        fifoScenario();</span>
+
+<span class="nc" id="L18">        additionalBoundaryScenario();</span>
+
+<span class="nc" id="L20">        stressScenario();</span>
+<span class="nc" id="L21">    }</span>
+
+    /**
+     * Сценарий 1. Проверка обычной работы очереди.
+     */
+    private static void normalScenario() {
+<span class="nc" id="L27">        System.out.println(&quot;\nСценарий 1. Обычная работа&quot;);</span>
+
+<span class="nc" id="L29">        BoundedQueue&lt;String&gt; queue = new BoundedQueue&lt;&gt;(2);</span>
+
+<span class="nc" id="L31">        queue.enqueue(&quot;a&quot;);</span>
+<span class="nc" id="L32">        queue.enqueue(&quot;b&quot;);</span>
+
+<span class="nc" id="L34">        System.out.println(&quot;Первый элемент: &quot; + queue.peek());</span>
+
+<span class="nc" id="L36">        System.out.println(&quot;Извлечено: &quot; + queue.dequeue());</span>
+<span class="nc" id="L37">        System.out.println(&quot;Извлечено: &quot; + queue.dequeue());</span>
+
+<span class="nc" id="L39">        System.out.println(&quot;Размер очереди: &quot; + queue.size());</span>
+<span class="nc" id="L40">        System.out.println(&quot;Очередь пуста: &quot; + queue.isEmpty());</span>
+<span class="nc" id="L41">    }</span>
+
+    /**
+     * Сценарий 2. Проверка граничных ситуаций.
+     */
+    private static void boundaryScenario() {
+<span class="nc" id="L47">        System.out.println(&quot;\nСценарий 2. Граничные ситуации&quot;);</span>
+
+<span class="nc" id="L49">        BoundedQueue&lt;String&gt; queue = new BoundedQueue&lt;&gt;(2);</span>
+
+        // Попытка извлечения из пустой очереди.
+        try {
+<span class="nc" id="L53">            queue.dequeue();</span>
+<span class="nc" id="L54">            System.out.println(&quot;ОШИБКА: исключение не возникло&quot;);</span>
+<span class="nc" id="L55">        } catch (NoSuchElementException e) {</span>
+<span class="nc" id="L56">            System.out.println(</span>
+                    &quot;Ожидаемое исключение при извлечении: &quot;
+<span class="nc" id="L58">                            + e.getClass().getSimpleName()</span>
+            );
+<span class="nc" id="L60">        }</span>
+
+        // Заполняем очередь.
+<span class="nc" id="L63">        queue.enqueue(&quot;a&quot;);</span>
+<span class="nc" id="L64">        queue.enqueue(&quot;b&quot;);</span>
+
+        // Попытка добавить элемент в заполненную очередь.
+        try {
+<span class="nc" id="L68">            queue.enqueue(&quot;c&quot;);</span>
+<span class="nc" id="L69">            System.out.println(&quot;ОШИБКА: исключение не возникло&quot;);</span>
+<span class="nc" id="L70">        } catch (IllegalStateException e) {</span>
+<span class="nc" id="L71">            System.out.println(</span>
+                    &quot;Ожидаемое исключение при добавлении: &quot;
+<span class="nc" id="L73">                            + e.getClass().getSimpleName()</span>
+            );
+<span class="nc" id="L75">        }</span>
+
+<span class="nc" id="L77">        System.out.println(&quot;Размер очереди: &quot; + queue.size());</span>
+<span class="nc" id="L78">        System.out.println(&quot;Очередь заполнена: &quot; + queue.isFull());</span>
+<span class="nc" id="L79">    }</span>
+
+    /**
+     * Сценарий 3. Проверка порядка FIFO
+     * и повторного использования ячеек массива.
+     */
+    private static void fifoScenario() {
+<span class="nc" id="L86">        System.out.println(&quot;\nСценарий 3. Проверка FIFO&quot;);</span>
+
+<span class="nc" id="L88">        BoundedQueue&lt;String&gt; queue = new BoundedQueue&lt;&gt;(2);</span>
+
+<span class="nc" id="L90">        queue.enqueue(&quot;a&quot;);</span>
+<span class="nc" id="L91">        queue.enqueue(&quot;b&quot;);</span>
+
+<span class="nc" id="L93">        String first = queue.dequeue();</span>
+
+        // Добавляем новый элемент после освобождения ячейки.
+<span class="nc" id="L96">        queue.enqueue(&quot;c&quot;);</span>
+
+<span class="nc" id="L98">        String second = queue.dequeue();</span>
+<span class="nc" id="L99">        String third = queue.dequeue();</span>
+
+<span class="nc" id="L101">        System.out.println(</span>
+                &quot;Порядок извлечения: &quot;
+                        + first + &quot;, &quot; + second + &quot;, &quot; + third
+        );
+
+<span class="nc bnc" id="L106" title="All 2 branches missed.">        boolean correct = first.equals(&quot;a&quot;)</span>
+<span class="nc bnc" id="L107" title="All 2 branches missed.">                &amp;&amp; second.equals(&quot;b&quot;)</span>
+<span class="nc bnc" id="L108" title="All 2 branches missed.">                &amp;&amp; third.equals(&quot;c&quot;);</span>
+
+<span class="nc" id="L110">        System.out.println(&quot;Свойство FIFO соблюдается: &quot; + correct);</span>
+<span class="nc" id="L111">    }</span>
+
+    /**
+     * Сценарий 4. Дополнительные граничные проверки.
+     */
+    private static void additionalBoundaryScenario() {
+<span class="nc" id="L117">        System.out.println(&quot;\nСценарий 4. Дополнительные граничные проверки&quot;);</span>
+
+        // Проверка создания очереди с нулевой вместимостью.
+        try {
+<span class="nc" id="L121">            new BoundedQueue&lt;String&gt;(0);</span>
+<span class="nc" id="L122">            System.out.println(&quot;ОШИБКА: очередь создана&quot;);</span>
+<span class="nc" id="L123">        } catch (IllegalArgumentException e) {</span>
+<span class="nc" id="L124">            System.out.println(</span>
+                    &quot;Ожидаемое исключение при capacity = 0: &quot;
+<span class="nc" id="L126">                            + e.getClass().getSimpleName()</span>
+            );
+<span class="nc" id="L128">        }</span>
+
+        // Проверка добавления null.
+<span class="nc" id="L131">        BoundedQueue&lt;String&gt; queue = new BoundedQueue&lt;&gt;(2);</span>
+
+        try {
+<span class="nc" id="L134">            queue.enqueue(null);</span>
+<span class="nc" id="L135">            System.out.println(&quot;ОШИБКА: null добавлен&quot;);</span>
+<span class="nc" id="L136">        } catch (NullPointerException e) {</span>
+<span class="nc" id="L137">            System.out.println(</span>
+                    &quot;Ожидаемое исключение при добавлении null: &quot;
+<span class="nc" id="L139">                            + e.getClass().getSimpleName()</span>
+            );
+<span class="nc" id="L141">        }</span>
+
+<span class="nc" id="L143">        System.out.println(&quot;Размер очереди: &quot; + queue.size());</span>
+<span class="nc" id="L144">    }</span>
+
+    /**
+     * Сценарий 5. Проверка большого количества операций.
+     */
+    private static void stressScenario() {
+<span class="nc" id="L150">        System.out.println(&quot;\nСценарий 5. Проверка большого количества операций&quot;);</span>
+
+<span class="nc" id="L152">        BoundedQueue&lt;Integer&gt; queue = new BoundedQueue&lt;&gt;(10);</span>
+
+<span class="nc" id="L154">        int operations = 1000;</span>
+<span class="nc" id="L155">        int inserted = 0;</span>
+<span class="nc" id="L156">        int removed = 0;</span>
+
+<span class="nc bnc" id="L158" title="All 2 branches missed.">        for (int i = 0; i &lt; operations; i++) {</span>
+
+            // Добавляем элемент.
+<span class="nc" id="L161">            queue.enqueue(i);</span>
+<span class="nc" id="L162">            inserted++;</span>
+
+            // Извлекаем элемент.
+<span class="nc" id="L165">            int value = queue.dequeue();</span>
+
+<span class="nc bnc" id="L167" title="All 2 branches missed.">            if (value != i) {</span>
+<span class="nc" id="L168">                throw new IllegalStateException(</span>
+                        &quot;Нарушен FIFO: ожидалось &quot; + i + &quot;, получено &quot; + value
+                );
+            }
+
+<span class="nc" id="L173">            removed++;</span>
+        }
+
+<span class="nc" id="L176">        System.out.println(&quot;Добавлено элементов: &quot; + inserted);</span>
+<span class="nc" id="L177">        System.out.println(&quot;Извлечено элементов: &quot; + removed);</span>
+<span class="nc" id="L178">        System.out.println(&quot;Итоговый размер: &quot; + queue.size());</span>
+<span class="nc" id="L179">        System.out.println(&quot;Очередь пуста: &quot; + queue.isEmpty());</span>
+<span class="nc" id="L180">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>
