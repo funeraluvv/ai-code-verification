@@ -79,12 +79,20 @@
                 <version>12.1.0</version>
                 <configuration>
                     <nvdApiKey>${env.NVD_API_KEY}</nvdApiKey>
+
                     <format>HTML</format>
                     <outputDirectory>${project.build.directory}/dependency-check</outputDirectory>
+
                     <failBuildOnCVSS>11</failBuildOnCVSS>
                     <skipTestScope>false</skipTestScope>
-                    <failOnError>false</failOnError>
+
+                    <failOnError>true</failOnError>
+
                     <ossindexAnalyzerEnabled>false</ossindexAnalyzerEnabled>
+                    <knownExploitedEnabled>false</knownExploitedEnabled>
+
+                    <connectionTimeout>30000</connectionTimeout>
+                    <readTimeout>120000</readTimeout>
                 </configuration>
             </plugin>
 

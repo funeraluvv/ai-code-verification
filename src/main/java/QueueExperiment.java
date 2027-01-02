@@ -110,6 +110,7 @@ public class QueueExperiment {
         System.out.println("Свойство FIFO соблюдается: " + correct);
     }
 
+
     /**
      * Сценарий 4. Дополнительные граничные проверки.
      */
@@ -127,21 +128,11 @@ public class QueueExperiment {
             );
         }
 
-        // Проверка добавления null.
-        BoundedQueue<String> queue = new BoundedQueue<>(2);
-
-        try {
-            queue.enqueue(null);
-            System.out.println("ОШИБКА: null добавлен");
-        } catch (NullPointerException e) {
-            System.out.println(
-                    "Ожидаемое исключение при добавлении null: "
-                            + e.getClass().getSimpleName()
-            );
-        }
-
-        System.out.println("Размер очереди: " + queue.size());
+        System.out.println(
+                "Проверка добавления null выполняется в JUnit-тесте."
+        );
     }
+
 
     /**
      * Сценарий 5. Проверка большого количества операций.

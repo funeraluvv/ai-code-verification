@@ -2,4 +2,5 @@ BoundedQueueParameterizedTest.class
 BoundedQueuePropertiesTest.class
 BoundedQueueTest.class
 BoundedQueueAdditionalTest.class
+BoundedQueueModelTraceTest.class
 BoundedQueueScenarioTest.class
