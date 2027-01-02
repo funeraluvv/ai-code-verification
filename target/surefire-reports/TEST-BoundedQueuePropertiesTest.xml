@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BoundedQueuePropertiesTest" time="0.948" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BoundedQueuePropertiesTest" time="0.864" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
-    <property name="java.class.path" value="C:\spec\ai-code-verification\target\test-classes;C:\spec\ai-code-verification\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
+    <property name="java.class.path" value="C:\spec\ai-code-verification-clean\target\test-classes;C:\spec\ai-code-verification-clean\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
     <property name="java.vm.vendor" value="Eclipse Adoptium"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="RU"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995\surefirebooter-20270102214903050_3.jar C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995 2027-01-02T21-49-02_901-jvmRun1 surefire-20270102214903050_1tmp surefire_0-20270102214903050_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287\surefirebooter-20270102221204631_3.jar C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287 2027-01-02T22-12-04_474-jvmRun1 surefire-20270102221204631_1tmp surefire_0-20270102221204631_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\spec\ai-code-verification\target\test-classes;C:\spec\ai-code-verification\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
+    <property name="surefire.test.class.path" value="C:\spec\ai-code-verification-clean\target\test-classes;C:\spec\ai-code-verification-clean\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА"/>
     <property name="user.language" value="ru"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2026-11-17"/>
     <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\spec\ai-code-verification"/>
+    <property name="basedir" value="C:\spec\ai-code-verification-clean"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995\surefirebooter-20270102214903050_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287\surefirebooter-20270102221204631_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
@@ -46,7 +46,7 @@
     <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\FB9D~1\AppData\Local\Temp\"/>
     <property name="java.version" value="21.0.13.1"/>
-    <property name="user.dir" value="C:\spec\ai-code-verification"/>
+    <property name="user.dir" value="C:\spec\ai-code-verification-clean"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
@@ -59,1608 +59,1332 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="queueShouldPreserveFifoOrder" classname="BoundedQueuePropertiesTest" time="0.92">
-    <system-out><![CDATA[create: head=0, tail=0, size=0, capacity=9
-enqueue(1): head=0, tail=1, size=1, capacity=9
-enqueue(-86779): head=0, tail=2, size=2, capacity=9
-enqueue(-389): head=0, tail=3, size=3, capacity=9
-enqueue(-16988): head=0, tail=4, size=4, capacity=9
-enqueue(13): head=0, tail=5, size=5, capacity=9
-enqueue(-1892085034): head=0, tail=6, size=6, capacity=9
-enqueue(-6547): head=0, tail=7, size=7, capacity=9
-enqueue(268265296): head=0, tail=8, size=8, capacity=9
-enqueue(15): head=0, tail=0, size=9, capacity=9
-dequeue() -> 1: head=1, tail=0, size=8, capacity=9
-dequeue() -> -86779: head=2, tail=0, size=7, capacity=9
-dequeue() -> -389: head=3, tail=0, size=6, capacity=9
-dequeue() -> -16988: head=4, tail=0, size=5, capacity=9
-dequeue() -> 13: head=5, tail=0, size=4, capacity=9
-dequeue() -> -1892085034: head=6, tail=0, size=3, capacity=9
-dequeue() -> -6547: head=7, tail=0, size=2, capacity=9
-dequeue() -> 268265296: head=8, tail=0, size=1, capacity=9
-dequeue() -> 15: head=0, tail=0, size=0, capacity=9
-create: head=0, tail=0, size=0, capacity=1
-enqueue(1): head=0, tail=0, size=1, capacity=1
-dequeue() -> 1: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=4
-enqueue(16): head=0, tail=1, size=1, capacity=4
-enqueue(-116247157): head=0, tail=2, size=2, capacity=4
-enqueue(-32058): head=0, tail=3, size=3, capacity=4
-enqueue(1356): head=0, tail=0, size=4, capacity=4
-dequeue() -> 16: head=1, tail=0, size=3, capacity=4
-dequeue() -> -116247157: head=2, tail=0, size=2, capacity=4
-dequeue() -> -32058: head=3, tail=0, size=1, capacity=4
-dequeue() -> 1356: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=4
-enqueue(-4459): head=0, tail=1, size=1, capacity=4
-enqueue(-228): head=0, tail=2, size=2, capacity=4
-enqueue(24): head=0, tail=3, size=3, capacity=4
-enqueue(85): head=0, tail=0, size=4, capacity=4
-dequeue() -> -4459: head=1, tail=0, size=3, capacity=4
-dequeue() -> -228: head=2, tail=0, size=2, capacity=4
-dequeue() -> 24: head=3, tail=0, size=1, capacity=4
-dequeue() -> 85: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=10
-enqueue(-3): head=0, tail=1, size=1, capacity=10
-enqueue(-2403): head=0, tail=2, size=2, capacity=10
-enqueue(-12): head=0, tail=3, size=3, capacity=10
-enqueue(65436): head=0, tail=4, size=4, capacity=10
-enqueue(2): head=0, tail=5, size=5, capacity=10
-enqueue(-7): head=0, tail=6, size=6, capacity=10
-enqueue(343): head=0, tail=7, size=7, capacity=10
-enqueue(2524402): head=0, tail=8, size=8, capacity=10
-enqueue(-45): head=0, tail=9, size=9, capacity=10
-enqueue(14579): head=0, tail=0, size=10, capacity=10
-dequeue() -> -3: head=1, tail=0, size=9, capacity=10
-dequeue() -> -2403: head=2, tail=0, size=8, capacity=10
-dequeue() -> -12: head=3, tail=0, size=7, capacity=10
-dequeue() -> 65436: head=4, tail=0, size=6, capacity=10
-dequeue() -> 2: head=5, tail=0, size=5, capacity=10
-dequeue() -> -7: head=6, tail=0, size=4, capacity=10
-dequeue() -> 343: head=7, tail=0, size=3, capacity=10
-dequeue() -> 2524402: head=8, tail=0, size=2, capacity=10
-dequeue() -> -45: head=9, tail=0, size=1, capacity=10
-dequeue() -> 14579: head=0, tail=0, size=0, capacity=10
-create: head=0, tail=0, size=0, capacity=8
-enqueue(1233): head=0, tail=1, size=1, capacity=8
-enqueue(96827): head=0, tail=2, size=2, capacity=8
-enqueue(-552371917): head=0, tail=3, size=3, capacity=8
-enqueue(906): head=0, tail=4, size=4, capacity=8
-enqueue(54): head=0, tail=5, size=5, capacity=8
-enqueue(3): head=0, tail=6, size=6, capacity=8
-enqueue(-183): head=0, tail=7, size=7, capacity=8
-enqueue(557): head=0, tail=0, size=8, capacity=8
-dequeue() -> 1233: head=1, tail=0, size=7, capacity=8
-dequeue() -> 96827: head=2, tail=0, size=6, capacity=8
-dequeue() -> -552371917: head=3, tail=0, size=5, capacity=8
-dequeue() -> 906: head=4, tail=0, size=4, capacity=8
-dequeue() -> 54: head=5, tail=0, size=3, capacity=8
-dequeue() -> 3: head=6, tail=0, size=2, capacity=8
-dequeue() -> -183: head=7, tail=0, size=1, capacity=8
-dequeue() -> 557: head=0, tail=0, size=0, capacity=8
-create: head=0, tail=0, size=0, capacity=7
-enqueue(-67): head=0, tail=1, size=1, capacity=7
-enqueue(-207): head=0, tail=2, size=2, capacity=7
-enqueue(14542): head=0, tail=3, size=3, capacity=7
-enqueue(-50782): head=0, tail=4, size=4, capacity=7
-enqueue(2056886186): head=0, tail=5, size=5, capacity=7
-enqueue(-127610): head=0, tail=6, size=6, capacity=7
-enqueue(-3082): head=0, tail=0, size=7, capacity=7
-dequeue() -> -67: head=1, tail=0, size=6, capacity=7
-dequeue() -> -207: head=2, tail=0, size=5, capacity=7
-dequeue() -> 14542: head=3, tail=0, size=4, capacity=7
-dequeue() -> -50782: head=4, tail=0, size=3, capacity=7
-dequeue() -> 2056886186: head=5, tail=0, size=2, capacity=7
-dequeue() -> -127610: head=6, tail=0, size=1, capacity=7
-dequeue() -> -3082: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=6
-enqueue(43): head=0, tail=1, size=1, capacity=6
-enqueue(137454): head=0, tail=2, size=2, capacity=6
-enqueue(-54652): head=0, tail=3, size=3, capacity=6
-enqueue(-22): head=0, tail=4, size=4, capacity=6
-enqueue(2147483646): head=0, tail=5, size=5, capacity=6
-enqueue(1697): head=0, tail=0, size=6, capacity=6
-dequeue() -> 43: head=1, tail=0, size=5, capacity=6
-dequeue() -> 137454: head=2, tail=0, size=4, capacity=6
-dequeue() -> -54652: head=3, tail=0, size=3, capacity=6
-dequeue() -> -22: head=4, tail=0, size=2, capacity=6
-dequeue() -> 2147483646: head=5, tail=0, size=1, capacity=6
-dequeue() -> 1697: head=0, tail=0, size=0, capacity=6
-create: head=0, tail=0, size=0, capacity=47
-enqueue(389931): head=0, tail=1, size=1, capacity=47
-enqueue(-17947): head=0, tail=2, size=2, capacity=47
-enqueue(8683): head=0, tail=3, size=3, capacity=47
-enqueue(-2): head=0, tail=4, size=4, capacity=47
-enqueue(38164): head=0, tail=5, size=5, capacity=47
-enqueue(-226): head=0, tail=6, size=6, capacity=47
-enqueue(-618): head=0, tail=7, size=7, capacity=47
-enqueue(-113): head=0, tail=8, size=8, capacity=47
-enqueue(8724): head=0, tail=9, size=9, capacity=47
-enqueue(-32): head=0, tail=10, size=10, capacity=47
-enqueue(0): head=0, tail=11, size=11, capacity=47
-enqueue(3583823): head=0, tail=12, size=12, capacity=47
-enqueue(776867636): head=0, tail=13, size=13, capacity=47
-enqueue(-3): head=0, tail=14, size=14, capacity=47
-enqueue(-105587): head=0, tail=15, size=15, capacity=47
-enqueue(-5): head=0, tail=16, size=16, capacity=47
-enqueue(-843): head=0, tail=17, size=17, capacity=47
-enqueue(-1): head=0, tail=18, size=18, capacity=47
-enqueue(415): head=0, tail=19, size=19, capacity=47
-enqueue(-5149): head=0, tail=20, size=20, capacity=47
-enqueue(-43005): head=0, tail=21, size=21, capacity=47
-enqueue(-37432): head=0, tail=22, size=22, capacity=47
-enqueue(-712): head=0, tail=23, size=23, capacity=47
-enqueue(15): head=0, tail=24, size=24, capacity=47
-enqueue(-10424): head=0, tail=25, size=25, capacity=47
-enqueue(213): head=0, tail=26, size=26, capacity=47
-enqueue(-1888983172): head=0, tail=27, size=27, capacity=47
-enqueue(-8): head=0, tail=28, size=28, capacity=47
-enqueue(-2029): head=0, tail=29, size=29, capacity=47
-enqueue(-1595069): head=0, tail=30, size=30, capacity=47
-enqueue(-592): head=0, tail=31, size=31, capacity=47
-enqueue(-12): head=0, tail=32, size=32, capacity=47
-enqueue(-2147483648): head=0, tail=33, size=33, capacity=47
-enqueue(-142485): head=0, tail=34, size=34, capacity=47
-enqueue(-186): head=0, tail=35, size=35, capacity=47
-enqueue(-956518474): head=0, tail=36, size=36, capacity=47
-enqueue(6): head=0, tail=37, size=37, capacity=47
-enqueue(-902631): head=0, tail=38, size=38, capacity=47
-enqueue(-320): head=0, tail=39, size=39, capacity=47
-enqueue(5711971): head=0, tail=40, size=40, capacity=47
-enqueue(86): head=0, tail=41, size=41, capacity=47
-enqueue(637651255): head=0, tail=42, size=42, capacity=47
-enqueue(-167359): head=0, tail=43, size=43, capacity=47
-enqueue(-124500): head=0, tail=44, size=44, capacity=47
-enqueue(3): head=0, tail=45, size=45, capacity=47
-enqueue(-489): head=0, tail=46, size=46, capacity=47
-enqueue(0): head=0, tail=0, size=47, capacity=47
-dequeue() -> 389931: head=1, tail=0, size=46, capacity=47
-dequeue() -> -17947: head=2, tail=0, size=45, capacity=47
-dequeue() -> 8683: head=3, tail=0, size=44, capacity=47
-dequeue() -> -2: head=4, tail=0, size=43, capacity=47
-dequeue() -> 38164: head=5, tail=0, size=42, capacity=47
-dequeue() -> -226: head=6, tail=0, size=41, capacity=47
-dequeue() -> -618: head=7, tail=0, size=40, capacity=47
-dequeue() -> -113: head=8, tail=0, size=39, capacity=47
-dequeue() -> 8724: head=9, tail=0, size=38, capacity=47
-dequeue() -> -32: head=10, tail=0, size=37, capacity=47
-dequeue() -> 0: head=11, tail=0, size=36, capacity=47
-dequeue() -> 3583823: head=12, tail=0, size=35, capacity=47
-dequeue() -> 776867636: head=13, tail=0, size=34, capacity=47
-dequeue() -> -3: head=14, tail=0, size=33, capacity=47
-dequeue() -> -105587: head=15, tail=0, size=32, capacity=47
-dequeue() -> -5: head=16, tail=0, size=31, capacity=47
-dequeue() -> -843: head=17, tail=0, size=30, capacity=47
-dequeue() -> -1: head=18, tail=0, size=29, capacity=47
-dequeue() -> 415: head=19, tail=0, size=28, capacity=47
-dequeue() -> -5149: head=20, tail=0, size=27, capacity=47
-dequeue() -> -43005: head=21, tail=0, size=26, capacity=47
-dequeue() -> -37432: head=22, tail=0, size=25, capacity=47
-dequeue() -> -712: head=23, tail=0, size=24, capacity=47
-dequeue() -> 15: head=24, tail=0, size=23, capacity=47
-dequeue() -> -10424: head=25, tail=0, size=22, capacity=47
-dequeue() -> 213: head=26, tail=0, size=21, capacity=47
-dequeue() -> -1888983172: head=27, tail=0, size=20, capacity=47
-dequeue() -> -8: head=28, tail=0, size=19, capacity=47
-dequeue() -> -2029: head=29, tail=0, size=18, capacity=47
-dequeue() -> -1595069: head=30, tail=0, size=17, capacity=47
-dequeue() -> -592: head=31, tail=0, size=16, capacity=47
-dequeue() -> -12: head=32, tail=0, size=15, capacity=47
-dequeue() -> -2147483648: head=33, tail=0, size=14, capacity=47
-dequeue() -> -142485: head=34, tail=0, size=13, capacity=47
-dequeue() -> -186: head=35, tail=0, size=12, capacity=47
-dequeue() -> -956518474: head=36, tail=0, size=11, capacity=47
-dequeue() -> 6: head=37, tail=0, size=10, capacity=47
-dequeue() -> -902631: head=38, tail=0, size=9, capacity=47
-dequeue() -> -320: head=39, tail=0, size=8, capacity=47
-dequeue() -> 5711971: head=40, tail=0, size=7, capacity=47
-dequeue() -> 86: head=41, tail=0, size=6, capacity=47
-dequeue() -> 637651255: head=42, tail=0, size=5, capacity=47
-dequeue() -> -167359: head=43, tail=0, size=4, capacity=47
-dequeue() -> -124500: head=44, tail=0, size=3, capacity=47
-dequeue() -> 3: head=45, tail=0, size=2, capacity=47
-dequeue() -> -489: head=46, tail=0, size=1, capacity=47
-dequeue() -> 0: head=0, tail=0, size=0, capacity=47
-create: head=0, tail=0, size=0, capacity=4
-enqueue(1041): head=0, tail=1, size=1, capacity=4
-enqueue(-3151): head=0, tail=2, size=2, capacity=4
-enqueue(6010078): head=0, tail=3, size=3, capacity=4
-enqueue(-135666): head=0, tail=0, size=4, capacity=4
-dequeue() -> 1041: head=1, tail=0, size=3, capacity=4
-dequeue() -> -3151: head=2, tail=0, size=2, capacity=4
-dequeue() -> 6010078: head=3, tail=0, size=1, capacity=4
-dequeue() -> -135666: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=3
-enqueue(30110): head=0, tail=1, size=1, capacity=3
-enqueue(39): head=0, tail=2, size=2, capacity=3
-enqueue(9): head=0, tail=0, size=3, capacity=3
-dequeue() -> 30110: head=1, tail=0, size=2, capacity=3
-dequeue() -> 39: head=2, tail=0, size=1, capacity=3
-dequeue() -> 9: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=4
-enqueue(-11): head=0, tail=1, size=1, capacity=4
-enqueue(-2): head=0, tail=2, size=2, capacity=4
-enqueue(-46): head=0, tail=3, size=3, capacity=4
-enqueue(-2147483647): head=0, tail=0, size=4, capacity=4
-dequeue() -> -11: head=1, tail=0, size=3, capacity=4
-dequeue() -> -2: head=2, tail=0, size=2, capacity=4
-dequeue() -> -46: head=3, tail=0, size=1, capacity=4
-dequeue() -> -2147483647: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=3
-enqueue(-2147483648): head=0, tail=1, size=1, capacity=3
-enqueue(3529232): head=0, tail=2, size=2, capacity=3
-enqueue(281): head=0, tail=0, size=3, capacity=3
-dequeue() -> -2147483648: head=1, tail=0, size=2, capacity=3
-dequeue() -> 3529232: head=2, tail=0, size=1, capacity=3
-dequeue() -> 281: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=1
-enqueue(-1765417651): head=0, tail=0, size=1, capacity=1
-dequeue() -> -1765417651: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=6
-enqueue(72): head=0, tail=1, size=1, capacity=6
-enqueue(3327806): head=0, tail=2, size=2, capacity=6
-enqueue(-892): head=0, tail=3, size=3, capacity=6
-enqueue(-4376322): head=0, tail=4, size=4, capacity=6
-enqueue(-15555): head=0, tail=5, size=5, capacity=6
-enqueue(-988327): head=0, tail=0, size=6, capacity=6
-dequeue() -> 72: head=1, tail=0, size=5, capacity=6
-dequeue() -> 3327806: head=2, tail=0, size=4, capacity=6
-dequeue() -> -892: head=3, tail=0, size=3, capacity=6
-dequeue() -> -4376322: head=4, tail=0, size=2, capacity=6
-dequeue() -> -15555: head=5, tail=0, size=1, capacity=6
-dequeue() -> -988327: head=0, tail=0, size=0, capacity=6
-create: head=0, tail=0, size=0, capacity=1
-enqueue(14452): head=0, tail=0, size=1, capacity=1
-dequeue() -> 14452: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=10
-enqueue(-996882576): head=0, tail=1, size=1, capacity=10
-enqueue(-1356560959): head=0, tail=2, size=2, capacity=10
-enqueue(23): head=0, tail=3, size=3, capacity=10
-enqueue(-1659071186): head=0, tail=4, size=4, capacity=10
-enqueue(-651214): head=0, tail=5, size=5, capacity=10
-enqueue(1405026238): head=0, tail=6, size=6, capacity=10
-enqueue(-163): head=0, tail=7, size=7, capacity=10
-enqueue(4): head=0, tail=8, size=8, capacity=10
-enqueue(424): head=0, tail=9, size=9, capacity=10
-enqueue(-164): head=0, tail=0, size=10, capacity=10
-dequeue() -> -996882576: head=1, tail=0, size=9, capacity=10
-dequeue() -> -1356560959: head=2, tail=0, size=8, capacity=10
-dequeue() -> 23: head=3, tail=0, size=7, capacity=10
-dequeue() -> -1659071186: head=4, tail=0, size=6, capacity=10
-dequeue() -> -651214: head=5, tail=0, size=5, capacity=10
-dequeue() -> 1405026238: head=6, tail=0, size=4, capacity=10
-dequeue() -> -163: head=7, tail=0, size=3, capacity=10
-dequeue() -> 4: head=8, tail=0, size=2, capacity=10
-dequeue() -> 424: head=9, tail=0, size=1, capacity=10
-dequeue() -> -164: head=0, tail=0, size=0, capacity=10
-create: head=0, tail=0, size=0, capacity=4
-enqueue(40): head=0, tail=1, size=1, capacity=4
-enqueue(-666): head=0, tail=2, size=2, capacity=4
-enqueue(67): head=0, tail=3, size=3, capacity=4
-enqueue(5906): head=0, tail=0, size=4, capacity=4
-dequeue() -> 40: head=1, tail=0, size=3, capacity=4
-dequeue() -> -666: head=2, tail=0, size=2, capacity=4
-dequeue() -> 67: head=3, tail=0, size=1, capacity=4
-dequeue() -> 5906: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=3
-enqueue(302161): head=0, tail=1, size=1, capacity=3
-enqueue(-142): head=0, tail=2, size=2, capacity=3
-enqueue(2): head=0, tail=0, size=3, capacity=3
-dequeue() -> 302161: head=1, tail=0, size=2, capacity=3
-dequeue() -> -142: head=2, tail=0, size=1, capacity=3
-dequeue() -> 2: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=7
-enqueue(2): head=0, tail=1, size=1, capacity=7
-enqueue(5048910): head=0, tail=2, size=2, capacity=7
-enqueue(-1433): head=0, tail=3, size=3, capacity=7
-enqueue(-53339): head=0, tail=4, size=4, capacity=7
-enqueue(303): head=0, tail=5, size=5, capacity=7
-enqueue(-15972): head=0, tail=6, size=6, capacity=7
-enqueue(-5): head=0, tail=0, size=7, capacity=7
-dequeue() -> 2: head=1, tail=0, size=6, capacity=7
-dequeue() -> 5048910: head=2, tail=0, size=5, capacity=7
-dequeue() -> -1433: head=3, tail=0, size=4, capacity=7
-dequeue() -> -53339: head=4, tail=0, size=3, capacity=7
-dequeue() -> 303: head=5, tail=0, size=2, capacity=7
-dequeue() -> -15972: head=6, tail=0, size=1, capacity=7
-dequeue() -> -5: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=7
-enqueue(655434): head=0, tail=1, size=1, capacity=7
-enqueue(2): head=0, tail=2, size=2, capacity=7
-enqueue(806015256): head=0, tail=3, size=3, capacity=7
-enqueue(19202): head=0, tail=4, size=4, capacity=7
-enqueue(-220): head=0, tail=5, size=5, capacity=7
-enqueue(19): head=0, tail=6, size=6, capacity=7
-enqueue(-12): head=0, tail=0, size=7, capacity=7
-dequeue() -> 655434: head=1, tail=0, size=6, capacity=7
-dequeue() -> 2: head=2, tail=0, size=5, capacity=7
-dequeue() -> 806015256: head=3, tail=0, size=4, capacity=7
-dequeue() -> 19202: head=4, tail=0, size=3, capacity=7
-dequeue() -> -220: head=5, tail=0, size=2, capacity=7
-dequeue() -> 19: head=6, tail=0, size=1, capacity=7
-dequeue() -> -12: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=6
-enqueue(6361): head=0, tail=1, size=1, capacity=6
-enqueue(-6998): head=0, tail=2, size=2, capacity=6
-enqueue(-4913264): head=0, tail=3, size=3, capacity=6
-enqueue(4313056): head=0, tail=4, size=4, capacity=6
-enqueue(5227): head=0, tail=5, size=5, capacity=6
-enqueue(-260170642): head=0, tail=0, size=6, capacity=6
-dequeue() -> 6361: head=1, tail=0, size=5, capacity=6
-dequeue() -> -6998: head=2, tail=0, size=4, capacity=6
-dequeue() -> -4913264: head=3, tail=0, size=3, capacity=6
-dequeue() -> 4313056: head=4, tail=0, size=2, capacity=6
-dequeue() -> 5227: head=5, tail=0, size=1, capacity=6
-dequeue() -> -260170642: head=0, tail=0, size=0, capacity=6
+  <testcase name="queueShouldPreserveFifoOrder" classname="BoundedQueuePropertiesTest" time="0.832">
+    <system-out><![CDATA[create: head=0, tail=0, size=0, capacity=4
+enqueue(-150856): head=0, tail=1, size=1, capacity=4
+enqueue(-5361087): head=0, tail=2, size=2, capacity=4
+enqueue(-2147483648): head=0, tail=3, size=3, capacity=4
+enqueue(-69): head=0, tail=0, size=4, capacity=4
+dequeue() -> -150856: head=1, tail=0, size=3, capacity=4
+dequeue() -> -5361087: head=2, tail=0, size=2, capacity=4
+dequeue() -> -2147483648: head=3, tail=0, size=1, capacity=4
+dequeue() -> -69: head=0, tail=0, size=0, capacity=4
 create: head=0, tail=0, size=0, capacity=2
-enqueue(76345): head=0, tail=1, size=1, capacity=2
-enqueue(34): head=0, tail=0, size=2, capacity=2
-dequeue() -> 76345: head=1, tail=0, size=1, capacity=2
-dequeue() -> 34: head=0, tail=0, size=0, capacity=2
-create: head=0, tail=0, size=0, capacity=3
-enqueue(-18360): head=0, tail=1, size=1, capacity=3
-enqueue(2147483646): head=0, tail=2, size=2, capacity=3
-enqueue(56): head=0, tail=0, size=3, capacity=3
-dequeue() -> -18360: head=1, tail=0, size=2, capacity=3
-dequeue() -> 2147483646: head=2, tail=0, size=1, capacity=3
-dequeue() -> 56: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=43
-enqueue(3): head=0, tail=1, size=1, capacity=43
-enqueue(288447800): head=0, tail=2, size=2, capacity=43
-enqueue(3): head=0, tail=3, size=3, capacity=43
-enqueue(14): head=0, tail=4, size=4, capacity=43
-enqueue(-6828): head=0, tail=5, size=5, capacity=43
-enqueue(-4981): head=0, tail=6, size=6, capacity=43
-enqueue(-1): head=0, tail=7, size=7, capacity=43
-enqueue(-6): head=0, tail=8, size=8, capacity=43
-enqueue(180): head=0, tail=9, size=9, capacity=43
-enqueue(28874): head=0, tail=10, size=10, capacity=43
-enqueue(-16079): head=0, tail=11, size=11, capacity=43
-enqueue(-5716): head=0, tail=12, size=12, capacity=43
-enqueue(-1625): head=0, tail=13, size=13, capacity=43
-enqueue(43): head=0, tail=14, size=14, capacity=43
-enqueue(-2147483648): head=0, tail=15, size=15, capacity=43
-enqueue(1): head=0, tail=16, size=16, capacity=43
-enqueue(53281): head=0, tail=17, size=17, capacity=43
-enqueue(-10897): head=0, tail=18, size=18, capacity=43
-enqueue(-5743463): head=0, tail=19, size=19, capacity=43
-enqueue(52): head=0, tail=20, size=20, capacity=43
-enqueue(-160): head=0, tail=21, size=21, capacity=43
-enqueue(-9733): head=0, tail=22, size=22, capacity=43
-enqueue(3): head=0, tail=23, size=23, capacity=43
-enqueue(1): head=0, tail=24, size=24, capacity=43
-enqueue(-5218760): head=0, tail=25, size=25, capacity=43
-enqueue(-9): head=0, tail=26, size=26, capacity=43
-enqueue(2147483647): head=0, tail=27, size=27, capacity=43
-enqueue(142): head=0, tail=28, size=28, capacity=43
-enqueue(-3628): head=0, tail=29, size=29, capacity=43
-enqueue(65345): head=0, tail=30, size=30, capacity=43
-enqueue(130): head=0, tail=31, size=31, capacity=43
-enqueue(-394): head=0, tail=32, size=32, capacity=43
-enqueue(-621868448): head=0, tail=33, size=33, capacity=43
-enqueue(-50): head=0, tail=34, size=34, capacity=43
-enqueue(-117507): head=0, tail=35, size=35, capacity=43
-enqueue(-826755): head=0, tail=36, size=36, capacity=43
-enqueue(447): head=0, tail=37, size=37, capacity=43
-enqueue(-68): head=0, tail=38, size=38, capacity=43
-enqueue(9): head=0, tail=39, size=39, capacity=43
-enqueue(-2120913620): head=0, tail=40, size=40, capacity=43
-enqueue(-888239): head=0, tail=41, size=41, capacity=43
-enqueue(152209): head=0, tail=42, size=42, capacity=43
-enqueue(18): head=0, tail=0, size=43, capacity=43
-dequeue() -> 3: head=1, tail=0, size=42, capacity=43
-dequeue() -> 288447800: head=2, tail=0, size=41, capacity=43
-dequeue() -> 3: head=3, tail=0, size=40, capacity=43
-dequeue() -> 14: head=4, tail=0, size=39, capacity=43
-dequeue() -> -6828: head=5, tail=0, size=38, capacity=43
-dequeue() -> -4981: head=6, tail=0, size=37, capacity=43
-dequeue() -> -1: head=7, tail=0, size=36, capacity=43
-dequeue() -> -6: head=8, tail=0, size=35, capacity=43
-dequeue() -> 180: head=9, tail=0, size=34, capacity=43
-dequeue() -> 28874: head=10, tail=0, size=33, capacity=43
-dequeue() -> -16079: head=11, tail=0, size=32, capacity=43
-dequeue() -> -5716: head=12, tail=0, size=31, capacity=43
-dequeue() -> -1625: head=13, tail=0, size=30, capacity=43
-dequeue() -> 43: head=14, tail=0, size=29, capacity=43
-dequeue() -> -2147483648: head=15, tail=0, size=28, capacity=43
-dequeue() -> 1: head=16, tail=0, size=27, capacity=43
-dequeue() -> 53281: head=17, tail=0, size=26, capacity=43
-dequeue() -> -10897: head=18, tail=0, size=25, capacity=43
-dequeue() -> -5743463: head=19, tail=0, size=24, capacity=43
-dequeue() -> 52: head=20, tail=0, size=23, capacity=43
-dequeue() -> -160: head=21, tail=0, size=22, capacity=43
-dequeue() -> -9733: head=22, tail=0, size=21, capacity=43
-dequeue() -> 3: head=23, tail=0, size=20, capacity=43
-dequeue() -> 1: head=24, tail=0, size=19, capacity=43
-dequeue() -> -5218760: head=25, tail=0, size=18, capacity=43
-dequeue() -> -9: head=26, tail=0, size=17, capacity=43
-dequeue() -> 2147483647: head=27, tail=0, size=16, capacity=43
-dequeue() -> 142: head=28, tail=0, size=15, capacity=43
-dequeue() -> -3628: head=29, tail=0, size=14, capacity=43
-dequeue() -> 65345: head=30, tail=0, size=13, capacity=43
-dequeue() -> 130: head=31, tail=0, size=12, capacity=43
-dequeue() -> -394: head=32, tail=0, size=11, capacity=43
-dequeue() -> -621868448: head=33, tail=0, size=10, capacity=43
-dequeue() -> -50: head=34, tail=0, size=9, capacity=43
-dequeue() -> -117507: head=35, tail=0, size=8, capacity=43
-dequeue() -> -826755: head=36, tail=0, size=7, capacity=43
-dequeue() -> 447: head=37, tail=0, size=6, capacity=43
-dequeue() -> -68: head=38, tail=0, size=5, capacity=43
-dequeue() -> 9: head=39, tail=0, size=4, capacity=43
-dequeue() -> -2120913620: head=40, tail=0, size=3, capacity=43
-dequeue() -> -888239: head=41, tail=0, size=2, capacity=43
-dequeue() -> 152209: head=42, tail=0, size=1, capacity=43
-dequeue() -> 18: head=0, tail=0, size=0, capacity=43
-create: head=0, tail=0, size=0, capacity=10
-enqueue(-387362): head=0, tail=1, size=1, capacity=10
-enqueue(-295): head=0, tail=2, size=2, capacity=10
-enqueue(1762895837): head=0, tail=3, size=3, capacity=10
-enqueue(3): head=0, tail=4, size=4, capacity=10
-enqueue(0): head=0, tail=5, size=5, capacity=10
-enqueue(-2147483647): head=0, tail=6, size=6, capacity=10
-enqueue(91): head=0, tail=7, size=7, capacity=10
-enqueue(-2012): head=0, tail=8, size=8, capacity=10
-enqueue(293131547): head=0, tail=9, size=9, capacity=10
-enqueue(2147483646): head=0, tail=0, size=10, capacity=10
-dequeue() -> -387362: head=1, tail=0, size=9, capacity=10
-dequeue() -> -295: head=2, tail=0, size=8, capacity=10
-dequeue() -> 1762895837: head=3, tail=0, size=7, capacity=10
-dequeue() -> 3: head=4, tail=0, size=6, capacity=10
-dequeue() -> 0: head=5, tail=0, size=5, capacity=10
-dequeue() -> -2147483647: head=6, tail=0, size=4, capacity=10
-dequeue() -> 91: head=7, tail=0, size=3, capacity=10
-dequeue() -> -2012: head=8, tail=0, size=2, capacity=10
-dequeue() -> 293131547: head=9, tail=0, size=1, capacity=10
-dequeue() -> 2147483646: head=0, tail=0, size=0, capacity=10
-create: head=0, tail=0, size=0, capacity=1
-enqueue(-2): head=0, tail=0, size=1, capacity=1
-dequeue() -> -2: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=1
+enqueue(-975): head=0, tail=1, size=1, capacity=2
+enqueue(-2147483647): head=0, tail=0, size=2, capacity=2
+dequeue() -> -975: head=1, tail=0, size=1, capacity=2
+dequeue() -> -2147483647: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=2
+enqueue(329): head=0, tail=1, size=1, capacity=2
+enqueue(33): head=0, tail=0, size=2, capacity=2
+dequeue() -> 329: head=1, tail=0, size=1, capacity=2
+dequeue() -> 33: head=0, tail=0, size=0, capacity=2
 create: head=0, tail=0, size=0, capacity=7
-enqueue(-19): head=0, tail=1, size=1, capacity=7
-enqueue(0): head=0, tail=2, size=2, capacity=7
-enqueue(11553): head=0, tail=3, size=3, capacity=7
-enqueue(71): head=0, tail=4, size=4, capacity=7
-enqueue(-877): head=0, tail=5, size=5, capacity=7
-enqueue(11): head=0, tail=6, size=6, capacity=7
-enqueue(-559605): head=0, tail=0, size=7, capacity=7
-dequeue() -> -19: head=1, tail=0, size=6, capacity=7
-dequeue() -> 0: head=2, tail=0, size=5, capacity=7
-dequeue() -> 11553: head=3, tail=0, size=4, capacity=7
-dequeue() -> 71: head=4, tail=0, size=3, capacity=7
-dequeue() -> -877: head=5, tail=0, size=2, capacity=7
-dequeue() -> 11: head=6, tail=0, size=1, capacity=7
-dequeue() -> -559605: head=0, tail=0, size=0, capacity=7
+enqueue(6): head=0, tail=1, size=1, capacity=7
+enqueue(-163307): head=0, tail=2, size=2, capacity=7
+enqueue(-26745019): head=0, tail=3, size=3, capacity=7
+enqueue(-4543654): head=0, tail=4, size=4, capacity=7
+enqueue(-2): head=0, tail=5, size=5, capacity=7
+enqueue(481298): head=0, tail=6, size=6, capacity=7
+enqueue(5932412): head=0, tail=0, size=7, capacity=7
+dequeue() -> 6: head=1, tail=0, size=6, capacity=7
+dequeue() -> -163307: head=2, tail=0, size=5, capacity=7
+dequeue() -> -26745019: head=3, tail=0, size=4, capacity=7
+dequeue() -> -4543654: head=4, tail=0, size=3, capacity=7
+dequeue() -> -2: head=5, tail=0, size=2, capacity=7
+dequeue() -> 481298: head=6, tail=0, size=1, capacity=7
+dequeue() -> 5932412: head=0, tail=0, size=0, capacity=7
 create: head=0, tail=0, size=0, capacity=10
-enqueue(15): head=0, tail=1, size=1, capacity=10
-enqueue(380674): head=0, tail=2, size=2, capacity=10
-enqueue(2027119): head=0, tail=3, size=3, capacity=10
-enqueue(673): head=0, tail=4, size=4, capacity=10
-enqueue(-5599963): head=0, tail=5, size=5, capacity=10
-enqueue(-62421): head=0, tail=6, size=6, capacity=10
-enqueue(-6): head=0, tail=7, size=7, capacity=10
-enqueue(18492): head=0, tail=8, size=8, capacity=10
-enqueue(-28686): head=0, tail=9, size=9, capacity=10
-enqueue(112): head=0, tail=0, size=10, capacity=10
-dequeue() -> 15: head=1, tail=0, size=9, capacity=10
-dequeue() -> 380674: head=2, tail=0, size=8, capacity=10
-dequeue() -> 2027119: head=3, tail=0, size=7, capacity=10
-dequeue() -> 673: head=4, tail=0, size=6, capacity=10
-dequeue() -> -5599963: head=5, tail=0, size=5, capacity=10
-dequeue() -> -62421: head=6, tail=0, size=4, capacity=10
-dequeue() -> -6: head=7, tail=0, size=3, capacity=10
-dequeue() -> 18492: head=8, tail=0, size=2, capacity=10
-dequeue() -> -28686: head=9, tail=0, size=1, capacity=10
-dequeue() -> 112: head=0, tail=0, size=0, capacity=10
-create: head=0, tail=0, size=0, capacity=5
-enqueue(-4520): head=0, tail=1, size=1, capacity=5
-enqueue(-12): head=0, tail=2, size=2, capacity=5
-enqueue(2243): head=0, tail=3, size=3, capacity=5
-enqueue(-14415): head=0, tail=4, size=4, capacity=5
-enqueue(91781): head=0, tail=0, size=5, capacity=5
-dequeue() -> -4520: head=1, tail=0, size=4, capacity=5
-dequeue() -> -12: head=2, tail=0, size=3, capacity=5
-dequeue() -> 2243: head=3, tail=0, size=2, capacity=5
-dequeue() -> -14415: head=4, tail=0, size=1, capacity=5
-dequeue() -> 91781: head=0, tail=0, size=0, capacity=5
-create: head=0, tail=0, size=0, capacity=26
-enqueue(-55): head=0, tail=1, size=1, capacity=26
-enqueue(23497): head=0, tail=2, size=2, capacity=26
-enqueue(165580): head=0, tail=3, size=3, capacity=26
-enqueue(1879): head=0, tail=4, size=4, capacity=26
-enqueue(-1184415): head=0, tail=5, size=5, capacity=26
-enqueue(-1118710073): head=0, tail=6, size=6, capacity=26
-enqueue(-618): head=0, tail=7, size=7, capacity=26
-enqueue(-857032231): head=0, tail=8, size=8, capacity=26
-enqueue(21): head=0, tail=9, size=9, capacity=26
-enqueue(-1126): head=0, tail=10, size=10, capacity=26
-enqueue(-5732829): head=0, tail=11, size=11, capacity=26
-enqueue(-10528): head=0, tail=12, size=12, capacity=26
-enqueue(-430): head=0, tail=13, size=13, capacity=26
-enqueue(-1074097644): head=0, tail=14, size=14, capacity=26
-enqueue(-1101): head=0, tail=15, size=15, capacity=26
-enqueue(-33074): head=0, tail=16, size=16, capacity=26
-enqueue(-6): head=0, tail=17, size=17, capacity=26
-enqueue(4): head=0, tail=18, size=18, capacity=26
-enqueue(799151): head=0, tail=19, size=19, capacity=26
-enqueue(3): head=0, tail=20, size=20, capacity=26
-enqueue(2147483647): head=0, tail=21, size=21, capacity=26
-enqueue(202): head=0, tail=22, size=22, capacity=26
-enqueue(-474168): head=0, tail=23, size=23, capacity=26
-enqueue(-459424932): head=0, tail=24, size=24, capacity=26
-enqueue(336188): head=0, tail=25, size=25, capacity=26
-enqueue(0): head=0, tail=0, size=26, capacity=26
-dequeue() -> -55: head=1, tail=0, size=25, capacity=26
-dequeue() -> 23497: head=2, tail=0, size=24, capacity=26
-dequeue() -> 165580: head=3, tail=0, size=23, capacity=26
-dequeue() -> 1879: head=4, tail=0, size=22, capacity=26
-dequeue() -> -1184415: head=5, tail=0, size=21, capacity=26
-dequeue() -> -1118710073: head=6, tail=0, size=20, capacity=26
-dequeue() -> -618: head=7, tail=0, size=19, capacity=26
-dequeue() -> -857032231: head=8, tail=0, size=18, capacity=26
-dequeue() -> 21: head=9, tail=0, size=17, capacity=26
-dequeue() -> -1126: head=10, tail=0, size=16, capacity=26
-dequeue() -> -5732829: head=11, tail=0, size=15, capacity=26
-dequeue() -> -10528: head=12, tail=0, size=14, capacity=26
-dequeue() -> -430: head=13, tail=0, size=13, capacity=26
-dequeue() -> -1074097644: head=14, tail=0, size=12, capacity=26
-dequeue() -> -1101: head=15, tail=0, size=11, capacity=26
-dequeue() -> -33074: head=16, tail=0, size=10, capacity=26
-dequeue() -> -6: head=17, tail=0, size=9, capacity=26
-dequeue() -> 4: head=18, tail=0, size=8, capacity=26
-dequeue() -> 799151: head=19, tail=0, size=7, capacity=26
-dequeue() -> 3: head=20, tail=0, size=6, capacity=26
-dequeue() -> 2147483647: head=21, tail=0, size=5, capacity=26
-dequeue() -> 202: head=22, tail=0, size=4, capacity=26
-dequeue() -> -474168: head=23, tail=0, size=3, capacity=26
-dequeue() -> -459424932: head=24, tail=0, size=2, capacity=26
-dequeue() -> 336188: head=25, tail=0, size=1, capacity=26
-dequeue() -> 0: head=0, tail=0, size=0, capacity=26
-create: head=0, tail=0, size=0, capacity=8
-enqueue(2440): head=0, tail=1, size=1, capacity=8
-enqueue(988923): head=0, tail=2, size=2, capacity=8
-enqueue(-15952): head=0, tail=3, size=3, capacity=8
-enqueue(-948600): head=0, tail=4, size=4, capacity=8
-enqueue(-38): head=0, tail=5, size=5, capacity=8
-enqueue(-10): head=0, tail=6, size=6, capacity=8
-enqueue(1778): head=0, tail=7, size=7, capacity=8
-enqueue(-482265): head=0, tail=0, size=8, capacity=8
-dequeue() -> 2440: head=1, tail=0, size=7, capacity=8
-dequeue() -> 988923: head=2, tail=0, size=6, capacity=8
-dequeue() -> -15952: head=3, tail=0, size=5, capacity=8
-dequeue() -> -948600: head=4, tail=0, size=4, capacity=8
-dequeue() -> -38: head=5, tail=0, size=3, capacity=8
-dequeue() -> -10: head=6, tail=0, size=2, capacity=8
-dequeue() -> 1778: head=7, tail=0, size=1, capacity=8
-dequeue() -> -482265: head=0, tail=0, size=0, capacity=8
-create: head=0, tail=0, size=0, capacity=8
-enqueue(507166): head=0, tail=1, size=1, capacity=8
-enqueue(3499035): head=0, tail=2, size=2, capacity=8
-enqueue(611): head=0, tail=3, size=3, capacity=8
-enqueue(-103534): head=0, tail=4, size=4, capacity=8
-enqueue(39185): head=0, tail=5, size=5, capacity=8
-enqueue(-2639): head=0, tail=6, size=6, capacity=8
-enqueue(-742318): head=0, tail=7, size=7, capacity=8
-enqueue(-2): head=0, tail=0, size=8, capacity=8
-dequeue() -> 507166: head=1, tail=0, size=7, capacity=8
-dequeue() -> 3499035: head=2, tail=0, size=6, capacity=8
-dequeue() -> 611: head=3, tail=0, size=5, capacity=8
-dequeue() -> -103534: head=4, tail=0, size=4, capacity=8
-dequeue() -> 39185: head=5, tail=0, size=3, capacity=8
-dequeue() -> -2639: head=6, tail=0, size=2, capacity=8
-dequeue() -> -742318: head=7, tail=0, size=1, capacity=8
-dequeue() -> -2: head=0, tail=0, size=0, capacity=8
+enqueue(41045): head=0, tail=1, size=1, capacity=10
+enqueue(-3568710): head=0, tail=2, size=2, capacity=10
+enqueue(-2): head=0, tail=3, size=3, capacity=10
+enqueue(3686104): head=0, tail=4, size=4, capacity=10
+enqueue(-4796): head=0, tail=5, size=5, capacity=10
+enqueue(229707): head=0, tail=6, size=6, capacity=10
+enqueue(-48): head=0, tail=7, size=7, capacity=10
+enqueue(-60): head=0, tail=8, size=8, capacity=10
+enqueue(-975276967): head=0, tail=9, size=9, capacity=10
+enqueue(-288): head=0, tail=0, size=10, capacity=10
+dequeue() -> 41045: head=1, tail=0, size=9, capacity=10
+dequeue() -> -3568710: head=2, tail=0, size=8, capacity=10
+dequeue() -> -2: head=3, tail=0, size=7, capacity=10
+dequeue() -> 3686104: head=4, tail=0, size=6, capacity=10
+dequeue() -> -4796: head=5, tail=0, size=5, capacity=10
+dequeue() -> 229707: head=6, tail=0, size=4, capacity=10
+dequeue() -> -48: head=7, tail=0, size=3, capacity=10
+dequeue() -> -60: head=8, tail=0, size=2, capacity=10
+dequeue() -> -975276967: head=9, tail=0, size=1, capacity=10
+dequeue() -> -288: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=50
+enqueue(-9324): head=0, tail=1, size=1, capacity=50
+enqueue(794512): head=0, tail=2, size=2, capacity=50
+enqueue(24): head=0, tail=3, size=3, capacity=50
+enqueue(2690): head=0, tail=4, size=4, capacity=50
+enqueue(-71558): head=0, tail=5, size=5, capacity=50
+enqueue(-138532): head=0, tail=6, size=6, capacity=50
+enqueue(282449): head=0, tail=7, size=7, capacity=50
+enqueue(2895): head=0, tail=8, size=8, capacity=50
+enqueue(164): head=0, tail=9, size=9, capacity=50
+enqueue(98910): head=0, tail=10, size=10, capacity=50
+enqueue(-557652): head=0, tail=11, size=11, capacity=50
+enqueue(-5658451): head=0, tail=12, size=12, capacity=50
+enqueue(1096576631): head=0, tail=13, size=13, capacity=50
+enqueue(-58507): head=0, tail=14, size=14, capacity=50
+enqueue(11): head=0, tail=15, size=15, capacity=50
+enqueue(203): head=0, tail=16, size=16, capacity=50
+enqueue(-16027): head=0, tail=17, size=17, capacity=50
+enqueue(-411): head=0, tail=18, size=18, capacity=50
+enqueue(86): head=0, tail=19, size=19, capacity=50
+enqueue(16): head=0, tail=20, size=20, capacity=50
+enqueue(-1811): head=0, tail=21, size=21, capacity=50
+enqueue(-2866): head=0, tail=22, size=22, capacity=50
+enqueue(-2147483647): head=0, tail=23, size=23, capacity=50
+enqueue(-21): head=0, tail=24, size=24, capacity=50
+enqueue(-6): head=0, tail=25, size=25, capacity=50
+enqueue(10393): head=0, tail=26, size=26, capacity=50
+enqueue(-2903974): head=0, tail=27, size=27, capacity=50
+enqueue(-3): head=0, tail=28, size=28, capacity=50
+enqueue(21302): head=0, tail=29, size=29, capacity=50
+enqueue(4967957): head=0, tail=30, size=30, capacity=50
+enqueue(-1071): head=0, tail=31, size=31, capacity=50
+enqueue(-1562560): head=0, tail=32, size=32, capacity=50
+enqueue(2060): head=0, tail=33, size=33, capacity=50
+enqueue(2147483647): head=0, tail=34, size=34, capacity=50
+enqueue(-974129952): head=0, tail=35, size=35, capacity=50
+enqueue(-2535): head=0, tail=36, size=36, capacity=50
+enqueue(168): head=0, tail=37, size=37, capacity=50
+enqueue(-1): head=0, tail=38, size=38, capacity=50
+enqueue(86): head=0, tail=39, size=39, capacity=50
+enqueue(-1268834): head=0, tail=40, size=40, capacity=50
+enqueue(-2697514): head=0, tail=41, size=41, capacity=50
+enqueue(-10631): head=0, tail=42, size=42, capacity=50
+enqueue(2147483646): head=0, tail=43, size=43, capacity=50
+enqueue(38332): head=0, tail=44, size=44, capacity=50
+enqueue(18497): head=0, tail=45, size=45, capacity=50
+enqueue(2): head=0, tail=46, size=46, capacity=50
+enqueue(-3246848): head=0, tail=47, size=47, capacity=50
+enqueue(106370): head=0, tail=48, size=48, capacity=50
+enqueue(5167212): head=0, tail=49, size=49, capacity=50
+enqueue(-4090900): head=0, tail=0, size=50, capacity=50
+dequeue() -> -9324: head=1, tail=0, size=49, capacity=50
+dequeue() -> 794512: head=2, tail=0, size=48, capacity=50
+dequeue() -> 24: head=3, tail=0, size=47, capacity=50
+dequeue() -> 2690: head=4, tail=0, size=46, capacity=50
+dequeue() -> -71558: head=5, tail=0, size=45, capacity=50
+dequeue() -> -138532: head=6, tail=0, size=44, capacity=50
+dequeue() -> 282449: head=7, tail=0, size=43, capacity=50
+dequeue() -> 2895: head=8, tail=0, size=42, capacity=50
+dequeue() -> 164: head=9, tail=0, size=41, capacity=50
+dequeue() -> 98910: head=10, tail=0, size=40, capacity=50
+dequeue() -> -557652: head=11, tail=0, size=39, capacity=50
+dequeue() -> -5658451: head=12, tail=0, size=38, capacity=50
+dequeue() -> 1096576631: head=13, tail=0, size=37, capacity=50
+dequeue() -> -58507: head=14, tail=0, size=36, capacity=50
+dequeue() -> 11: head=15, tail=0, size=35, capacity=50
+dequeue() -> 203: head=16, tail=0, size=34, capacity=50
+dequeue() -> -16027: head=17, tail=0, size=33, capacity=50
+dequeue() -> -411: head=18, tail=0, size=32, capacity=50
+dequeue() -> 86: head=19, tail=0, size=31, capacity=50
+dequeue() -> 16: head=20, tail=0, size=30, capacity=50
+dequeue() -> -1811: head=21, tail=0, size=29, capacity=50
+dequeue() -> -2866: head=22, tail=0, size=28, capacity=50
+dequeue() -> -2147483647: head=23, tail=0, size=27, capacity=50
+dequeue() -> -21: head=24, tail=0, size=26, capacity=50
+dequeue() -> -6: head=25, tail=0, size=25, capacity=50
+dequeue() -> 10393: head=26, tail=0, size=24, capacity=50
+dequeue() -> -2903974: head=27, tail=0, size=23, capacity=50
+dequeue() -> -3: head=28, tail=0, size=22, capacity=50
+dequeue() -> 21302: head=29, tail=0, size=21, capacity=50
+dequeue() -> 4967957: head=30, tail=0, size=20, capacity=50
+dequeue() -> -1071: head=31, tail=0, size=19, capacity=50
+dequeue() -> -1562560: head=32, tail=0, size=18, capacity=50
+dequeue() -> 2060: head=33, tail=0, size=17, capacity=50
+dequeue() -> 2147483647: head=34, tail=0, size=16, capacity=50
+dequeue() -> -974129952: head=35, tail=0, size=15, capacity=50
+dequeue() -> -2535: head=36, tail=0, size=14, capacity=50
+dequeue() -> 168: head=37, tail=0, size=13, capacity=50
+dequeue() -> -1: head=38, tail=0, size=12, capacity=50
+dequeue() -> 86: head=39, tail=0, size=11, capacity=50
+dequeue() -> -1268834: head=40, tail=0, size=10, capacity=50
+dequeue() -> -2697514: head=41, tail=0, size=9, capacity=50
+dequeue() -> -10631: head=42, tail=0, size=8, capacity=50
+dequeue() -> 2147483646: head=43, tail=0, size=7, capacity=50
+dequeue() -> 38332: head=44, tail=0, size=6, capacity=50
+dequeue() -> 18497: head=45, tail=0, size=5, capacity=50
+dequeue() -> 2: head=46, tail=0, size=4, capacity=50
+dequeue() -> -3246848: head=47, tail=0, size=3, capacity=50
+dequeue() -> 106370: head=48, tail=0, size=2, capacity=50
+dequeue() -> 5167212: head=49, tail=0, size=1, capacity=50
+dequeue() -> -4090900: head=0, tail=0, size=0, capacity=50
+create: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=2
+enqueue(-17): head=0, tail=1, size=1, capacity=2
+enqueue(-682): head=0, tail=0, size=2, capacity=2
+dequeue() -> -17: head=1, tail=0, size=1, capacity=2
+dequeue() -> -682: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=9
+enqueue(3776): head=0, tail=1, size=1, capacity=9
+enqueue(1): head=0, tail=2, size=2, capacity=9
+enqueue(15249): head=0, tail=3, size=3, capacity=9
+enqueue(34218): head=0, tail=4, size=4, capacity=9
+enqueue(-78): head=0, tail=5, size=5, capacity=9
+enqueue(1048963691): head=0, tail=6, size=6, capacity=9
+enqueue(2147483647): head=0, tail=7, size=7, capacity=9
+enqueue(19300): head=0, tail=8, size=8, capacity=9
+enqueue(-805): head=0, tail=0, size=9, capacity=9
+dequeue() -> 3776: head=1, tail=0, size=8, capacity=9
+dequeue() -> 1: head=2, tail=0, size=7, capacity=9
+dequeue() -> 15249: head=3, tail=0, size=6, capacity=9
+dequeue() -> 34218: head=4, tail=0, size=5, capacity=9
+dequeue() -> -78: head=5, tail=0, size=4, capacity=9
+dequeue() -> 1048963691: head=6, tail=0, size=3, capacity=9
+dequeue() -> 2147483647: head=7, tail=0, size=2, capacity=9
+dequeue() -> 19300: head=8, tail=0, size=1, capacity=9
+dequeue() -> -805: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=9
+enqueue(-2): head=0, tail=1, size=1, capacity=9
+enqueue(18120): head=0, tail=2, size=2, capacity=9
+enqueue(-1853972081): head=0, tail=3, size=3, capacity=9
+enqueue(1894): head=0, tail=4, size=4, capacity=9
+enqueue(3039): head=0, tail=5, size=5, capacity=9
+enqueue(-100): head=0, tail=6, size=6, capacity=9
+enqueue(4158): head=0, tail=7, size=7, capacity=9
+enqueue(-483): head=0, tail=8, size=8, capacity=9
+enqueue(-16241): head=0, tail=0, size=9, capacity=9
+dequeue() -> -2: head=1, tail=0, size=8, capacity=9
+dequeue() -> 18120: head=2, tail=0, size=7, capacity=9
+dequeue() -> -1853972081: head=3, tail=0, size=6, capacity=9
+dequeue() -> 1894: head=4, tail=0, size=5, capacity=9
+dequeue() -> 3039: head=5, tail=0, size=4, capacity=9
+dequeue() -> -100: head=6, tail=0, size=3, capacity=9
+dequeue() -> 4158: head=7, tail=0, size=2, capacity=9
+dequeue() -> -483: head=8, tail=0, size=1, capacity=9
+dequeue() -> -16241: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=1
+enqueue(2147483646): head=0, tail=0, size=1, capacity=1
+dequeue() -> 2147483646: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=2
+enqueue(318298): head=0, tail=1, size=1, capacity=2
+enqueue(-158): head=0, tail=0, size=2, capacity=2
+dequeue() -> 318298: head=1, tail=0, size=1, capacity=2
+dequeue() -> -158: head=0, tail=0, size=0, capacity=2
 create: head=0, tail=0, size=0, capacity=1
 enqueue(-2): head=0, tail=0, size=1, capacity=1
 dequeue() -> -2: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=4
-enqueue(-444181732): head=0, tail=1, size=1, capacity=4
-enqueue(-372): head=0, tail=2, size=2, capacity=4
-enqueue(12676): head=0, tail=3, size=3, capacity=4
-enqueue(-1806141): head=0, tail=0, size=4, capacity=4
-dequeue() -> -444181732: head=1, tail=0, size=3, capacity=4
-dequeue() -> -372: head=2, tail=0, size=2, capacity=4
-dequeue() -> 12676: head=3, tail=0, size=1, capacity=4
-dequeue() -> -1806141: head=0, tail=0, size=0, capacity=4
+create: head=0, tail=0, size=0, capacity=5
+enqueue(600): head=0, tail=1, size=1, capacity=5
+enqueue(5554195): head=0, tail=2, size=2, capacity=5
+enqueue(-3148): head=0, tail=3, size=3, capacity=5
+enqueue(-5086): head=0, tail=4, size=4, capacity=5
+enqueue(-614): head=0, tail=0, size=5, capacity=5
+dequeue() -> 600: head=1, tail=0, size=4, capacity=5
+dequeue() -> 5554195: head=2, tail=0, size=3, capacity=5
+dequeue() -> -3148: head=3, tail=0, size=2, capacity=5
+dequeue() -> -5086: head=4, tail=0, size=1, capacity=5
+dequeue() -> -614: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=2
+enqueue(-2): head=0, tail=1, size=1, capacity=2
+enqueue(-2): head=0, tail=0, size=2, capacity=2
+dequeue() -> -2: head=1, tail=0, size=1, capacity=2
+dequeue() -> -2: head=0, tail=0, size=0, capacity=2
 create: head=0, tail=0, size=0, capacity=1
+enqueue(2147483646): head=0, tail=0, size=1, capacity=1
+dequeue() -> 2147483646: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=1
 enqueue(-1): head=0, tail=0, size=1, capacity=1
 dequeue() -> -1: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=9
-enqueue(-37406): head=0, tail=1, size=1, capacity=9
-enqueue(-2): head=0, tail=2, size=2, capacity=9
-enqueue(-2147483648): head=0, tail=3, size=3, capacity=9
-enqueue(1611): head=0, tail=4, size=4, capacity=9
-enqueue(-5): head=0, tail=5, size=5, capacity=9
-enqueue(2202560): head=0, tail=6, size=6, capacity=9
-enqueue(-5): head=0, tail=7, size=7, capacity=9
-enqueue(2147483647): head=0, tail=8, size=8, capacity=9
-enqueue(11): head=0, tail=0, size=9, capacity=9
-dequeue() -> -37406: head=1, tail=0, size=8, capacity=9
-dequeue() -> -2: head=2, tail=0, size=7, capacity=9
-dequeue() -> -2147483648: head=3, tail=0, size=6, capacity=9
-dequeue() -> 1611: head=4, tail=0, size=5, capacity=9
-dequeue() -> -5: head=5, tail=0, size=4, capacity=9
-dequeue() -> 2202560: head=6, tail=0, size=3, capacity=9
-dequeue() -> -5: head=7, tail=0, size=2, capacity=9
-dequeue() -> 2147483647: head=8, tail=0, size=1, capacity=9
-dequeue() -> 11: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=4
+enqueue(5245): head=0, tail=1, size=1, capacity=4
+enqueue(1144): head=0, tail=2, size=2, capacity=4
+enqueue(18316): head=0, tail=3, size=3, capacity=4
+enqueue(15230): head=0, tail=0, size=4, capacity=4
+dequeue() -> 5245: head=1, tail=0, size=3, capacity=4
+dequeue() -> 1144: head=2, tail=0, size=2, capacity=4
+dequeue() -> 18316: head=3, tail=0, size=1, capacity=4
+dequeue() -> 15230: head=0, tail=0, size=0, capacity=4
+create: head=0, tail=0, size=0, capacity=2
+enqueue(5357): head=0, tail=1, size=1, capacity=2
+enqueue(20): head=0, tail=0, size=2, capacity=2
+dequeue() -> 5357: head=1, tail=0, size=1, capacity=2
+dequeue() -> 20: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=8
+enqueue(-29670): head=0, tail=1, size=1, capacity=8
+enqueue(922): head=0, tail=2, size=2, capacity=8
+enqueue(1882258): head=0, tail=3, size=3, capacity=8
+enqueue(-62): head=0, tail=4, size=4, capacity=8
+enqueue(-4749): head=0, tail=5, size=5, capacity=8
+enqueue(5338): head=0, tail=6, size=6, capacity=8
+enqueue(-283508): head=0, tail=7, size=7, capacity=8
+enqueue(-10): head=0, tail=0, size=8, capacity=8
+dequeue() -> -29670: head=1, tail=0, size=7, capacity=8
+dequeue() -> 922: head=2, tail=0, size=6, capacity=8
+dequeue() -> 1882258: head=3, tail=0, size=5, capacity=8
+dequeue() -> -62: head=4, tail=0, size=4, capacity=8
+dequeue() -> -4749: head=5, tail=0, size=3, capacity=8
+dequeue() -> 5338: head=6, tail=0, size=2, capacity=8
+dequeue() -> -283508: head=7, tail=0, size=1, capacity=8
+dequeue() -> -10: head=0, tail=0, size=0, capacity=8
+create: head=0, tail=0, size=0, capacity=10
+enqueue(-5): head=0, tail=1, size=1, capacity=10
+enqueue(-445): head=0, tail=2, size=2, capacity=10
+enqueue(41): head=0, tail=3, size=3, capacity=10
+enqueue(-17503): head=0, tail=4, size=4, capacity=10
+enqueue(40): head=0, tail=5, size=5, capacity=10
+enqueue(-23758): head=0, tail=6, size=6, capacity=10
+enqueue(-1): head=0, tail=7, size=7, capacity=10
+enqueue(2): head=0, tail=8, size=8, capacity=10
+enqueue(4): head=0, tail=9, size=9, capacity=10
+enqueue(4200229): head=0, tail=0, size=10, capacity=10
+dequeue() -> -5: head=1, tail=0, size=9, capacity=10
+dequeue() -> -445: head=2, tail=0, size=8, capacity=10
+dequeue() -> 41: head=3, tail=0, size=7, capacity=10
+dequeue() -> -17503: head=4, tail=0, size=6, capacity=10
+dequeue() -> 40: head=5, tail=0, size=5, capacity=10
+dequeue() -> -23758: head=6, tail=0, size=4, capacity=10
+dequeue() -> -1: head=7, tail=0, size=3, capacity=10
+dequeue() -> 2: head=8, tail=0, size=2, capacity=10
+dequeue() -> 4: head=9, tail=0, size=1, capacity=10
+dequeue() -> 4200229: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-25): head=0, tail=1, size=1, capacity=3
+enqueue(176): head=0, tail=2, size=2, capacity=3
+enqueue(-32275): head=0, tail=0, size=3, capacity=3
+dequeue() -> -25: head=1, tail=0, size=2, capacity=3
+dequeue() -> 176: head=2, tail=0, size=1, capacity=3
+dequeue() -> -32275: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=3
+enqueue(1730354489): head=0, tail=1, size=1, capacity=3
+enqueue(-315124): head=0, tail=2, size=2, capacity=3
+enqueue(-24736): head=0, tail=0, size=3, capacity=3
+dequeue() -> 1730354489: head=1, tail=0, size=2, capacity=3
+dequeue() -> -315124: head=2, tail=0, size=1, capacity=3
+dequeue() -> -24736: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=1
 enqueue(0): head=0, tail=0, size=1, capacity=1
 dequeue() -> 0: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=3
-enqueue(-26): head=0, tail=1, size=1, capacity=3
-enqueue(5931): head=0, tail=2, size=2, capacity=3
-enqueue(-1273434): head=0, tail=0, size=3, capacity=3
-dequeue() -> -26: head=1, tail=0, size=2, capacity=3
-dequeue() -> 5931: head=2, tail=0, size=1, capacity=3
-dequeue() -> -1273434: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=1
-enqueue(15): head=0, tail=0, size=1, capacity=1
-dequeue() -> 15: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=4
+enqueue(-4): head=0, tail=1, size=1, capacity=4
+enqueue(-496): head=0, tail=2, size=2, capacity=4
+enqueue(-2671): head=0, tail=3, size=3, capacity=4
+enqueue(231): head=0, tail=0, size=4, capacity=4
+dequeue() -> -4: head=1, tail=0, size=3, capacity=4
+dequeue() -> -496: head=2, tail=0, size=2, capacity=4
+dequeue() -> -2671: head=3, tail=0, size=1, capacity=4
+dequeue() -> 231: head=0, tail=0, size=0, capacity=4
+create: head=0, tail=0, size=0, capacity=19
+enqueue(472280): head=0, tail=1, size=1, capacity=19
+enqueue(6): head=0, tail=2, size=2, capacity=19
+enqueue(-3956758): head=0, tail=3, size=3, capacity=19
+enqueue(1): head=0, tail=4, size=4, capacity=19
+enqueue(-47038): head=0, tail=5, size=5, capacity=19
+enqueue(586): head=0, tail=6, size=6, capacity=19
+enqueue(-2): head=0, tail=7, size=7, capacity=19
+enqueue(4): head=0, tail=8, size=8, capacity=19
+enqueue(4541): head=0, tail=9, size=9, capacity=19
+enqueue(960395): head=0, tail=10, size=10, capacity=19
+enqueue(120): head=0, tail=11, size=11, capacity=19
+enqueue(-30109): head=0, tail=12, size=12, capacity=19
+enqueue(3466944): head=0, tail=13, size=13, capacity=19
+enqueue(-512): head=0, tail=14, size=14, capacity=19
+enqueue(-13497): head=0, tail=15, size=15, capacity=19
+enqueue(9): head=0, tail=16, size=16, capacity=19
+enqueue(-29): head=0, tail=17, size=17, capacity=19
+enqueue(167090): head=0, tail=18, size=18, capacity=19
+enqueue(101009): head=0, tail=0, size=19, capacity=19
+dequeue() -> 472280: head=1, tail=0, size=18, capacity=19
+dequeue() -> 6: head=2, tail=0, size=17, capacity=19
+dequeue() -> -3956758: head=3, tail=0, size=16, capacity=19
+dequeue() -> 1: head=4, tail=0, size=15, capacity=19
+dequeue() -> -47038: head=5, tail=0, size=14, capacity=19
+dequeue() -> 586: head=6, tail=0, size=13, capacity=19
+dequeue() -> -2: head=7, tail=0, size=12, capacity=19
+dequeue() -> 4: head=8, tail=0, size=11, capacity=19
+dequeue() -> 4541: head=9, tail=0, size=10, capacity=19
+dequeue() -> 960395: head=10, tail=0, size=9, capacity=19
+dequeue() -> 120: head=11, tail=0, size=8, capacity=19
+dequeue() -> -30109: head=12, tail=0, size=7, capacity=19
+dequeue() -> 3466944: head=13, tail=0, size=6, capacity=19
+dequeue() -> -512: head=14, tail=0, size=5, capacity=19
+dequeue() -> -13497: head=15, tail=0, size=4, capacity=19
+dequeue() -> 9: head=16, tail=0, size=3, capacity=19
+dequeue() -> -29: head=17, tail=0, size=2, capacity=19
+dequeue() -> 167090: head=18, tail=0, size=1, capacity=19
+dequeue() -> 101009: head=0, tail=0, size=0, capacity=19
+create: head=0, tail=0, size=0, capacity=6
+enqueue(-32): head=0, tail=1, size=1, capacity=6
+enqueue(-54122): head=0, tail=2, size=2, capacity=6
+enqueue(-98488): head=0, tail=3, size=3, capacity=6
+enqueue(-8548): head=0, tail=4, size=4, capacity=6
+enqueue(-10673): head=0, tail=5, size=5, capacity=6
+enqueue(-19005): head=0, tail=0, size=6, capacity=6
+dequeue() -> -32: head=1, tail=0, size=5, capacity=6
+dequeue() -> -54122: head=2, tail=0, size=4, capacity=6
+dequeue() -> -98488: head=3, tail=0, size=3, capacity=6
+dequeue() -> -8548: head=4, tail=0, size=2, capacity=6
+dequeue() -> -10673: head=5, tail=0, size=1, capacity=6
+dequeue() -> -19005: head=0, tail=0, size=0, capacity=6
 create: head=0, tail=0, size=0, capacity=8
-enqueue(-15): head=0, tail=1, size=1, capacity=8
-enqueue(3241877): head=0, tail=2, size=2, capacity=8
-enqueue(39957): head=0, tail=3, size=3, capacity=8
-enqueue(-663): head=0, tail=4, size=4, capacity=8
-enqueue(286792): head=0, tail=5, size=5, capacity=8
-enqueue(-11): head=0, tail=6, size=6, capacity=8
-enqueue(29): head=0, tail=7, size=7, capacity=8
-enqueue(442): head=0, tail=0, size=8, capacity=8
-dequeue() -> -15: head=1, tail=0, size=7, capacity=8
-dequeue() -> 3241877: head=2, tail=0, size=6, capacity=8
-dequeue() -> 39957: head=3, tail=0, size=5, capacity=8
-dequeue() -> -663: head=4, tail=0, size=4, capacity=8
-dequeue() -> 286792: head=5, tail=0, size=3, capacity=8
-dequeue() -> -11: head=6, tail=0, size=2, capacity=8
-dequeue() -> 29: head=7, tail=0, size=1, capacity=8
-dequeue() -> 442: head=0, tail=0, size=0, capacity=8
+enqueue(2533685): head=0, tail=1, size=1, capacity=8
+enqueue(56): head=0, tail=2, size=2, capacity=8
+enqueue(51429): head=0, tail=3, size=3, capacity=8
+enqueue(375214185): head=0, tail=4, size=4, capacity=8
+enqueue(-1945): head=0, tail=5, size=5, capacity=8
+enqueue(1): head=0, tail=6, size=6, capacity=8
+enqueue(142): head=0, tail=7, size=7, capacity=8
+enqueue(63): head=0, tail=0, size=8, capacity=8
+dequeue() -> 2533685: head=1, tail=0, size=7, capacity=8
+dequeue() -> 56: head=2, tail=0, size=6, capacity=8
+dequeue() -> 51429: head=3, tail=0, size=5, capacity=8
+dequeue() -> 375214185: head=4, tail=0, size=4, capacity=8
+dequeue() -> -1945: head=5, tail=0, size=3, capacity=8
+dequeue() -> 1: head=6, tail=0, size=2, capacity=8
+dequeue() -> 142: head=7, tail=0, size=1, capacity=8
+dequeue() -> 63: head=0, tail=0, size=0, capacity=8
+create: head=0, tail=0, size=0, capacity=34
+enqueue(1004): head=0, tail=1, size=1, capacity=34
+enqueue(-123016): head=0, tail=2, size=2, capacity=34
+enqueue(-33099): head=0, tail=3, size=3, capacity=34
+enqueue(131): head=0, tail=4, size=4, capacity=34
+enqueue(1): head=0, tail=5, size=5, capacity=34
+enqueue(906003722): head=0, tail=6, size=6, capacity=34
+enqueue(1): head=0, tail=7, size=7, capacity=34
+enqueue(12): head=0, tail=8, size=8, capacity=34
+enqueue(2147483646): head=0, tail=9, size=9, capacity=34
+enqueue(11030): head=0, tail=10, size=10, capacity=34
+enqueue(1264): head=0, tail=11, size=11, capacity=34
+enqueue(156): head=0, tail=12, size=12, capacity=34
+enqueue(724776): head=0, tail=13, size=13, capacity=34
+enqueue(5509058): head=0, tail=14, size=14, capacity=34
+enqueue(458640): head=0, tail=15, size=15, capacity=34
+enqueue(-596972): head=0, tail=16, size=16, capacity=34
+enqueue(-2147483647): head=0, tail=17, size=17, capacity=34
+enqueue(-17661): head=0, tail=18, size=18, capacity=34
+enqueue(17042): head=0, tail=19, size=19, capacity=34
+enqueue(2147483646): head=0, tail=20, size=20, capacity=34
+enqueue(108): head=0, tail=21, size=21, capacity=34
+enqueue(747117): head=0, tail=22, size=22, capacity=34
+enqueue(-203659): head=0, tail=23, size=23, capacity=34
+enqueue(2147483647): head=0, tail=24, size=24, capacity=34
+enqueue(102): head=0, tail=25, size=25, capacity=34
+enqueue(-3344404): head=0, tail=26, size=26, capacity=34
+enqueue(-2147483647): head=0, tail=27, size=27, capacity=34
+enqueue(-36109): head=0, tail=28, size=28, capacity=34
+enqueue(-3849): head=0, tail=29, size=29, capacity=34
+enqueue(-3922): head=0, tail=30, size=30, capacity=34
+enqueue(-85): head=0, tail=31, size=31, capacity=34
+enqueue(-34391): head=0, tail=32, size=32, capacity=34
+enqueue(1978957713): head=0, tail=33, size=33, capacity=34
+enqueue(-2): head=0, tail=0, size=34, capacity=34
+dequeue() -> 1004: head=1, tail=0, size=33, capacity=34
+dequeue() -> -123016: head=2, tail=0, size=32, capacity=34
+dequeue() -> -33099: head=3, tail=0, size=31, capacity=34
+dequeue() -> 131: head=4, tail=0, size=30, capacity=34
+dequeue() -> 1: head=5, tail=0, size=29, capacity=34
+dequeue() -> 906003722: head=6, tail=0, size=28, capacity=34
+dequeue() -> 1: head=7, tail=0, size=27, capacity=34
+dequeue() -> 12: head=8, tail=0, size=26, capacity=34
+dequeue() -> 2147483646: head=9, tail=0, size=25, capacity=34
+dequeue() -> 11030: head=10, tail=0, size=24, capacity=34
+dequeue() -> 1264: head=11, tail=0, size=23, capacity=34
+dequeue() -> 156: head=12, tail=0, size=22, capacity=34
+dequeue() -> 724776: head=13, tail=0, size=21, capacity=34
+dequeue() -> 5509058: head=14, tail=0, size=20, capacity=34
+dequeue() -> 458640: head=15, tail=0, size=19, capacity=34
+dequeue() -> -596972: head=16, tail=0, size=18, capacity=34
+dequeue() -> -2147483647: head=17, tail=0, size=17, capacity=34
+dequeue() -> -17661: head=18, tail=0, size=16, capacity=34
+dequeue() -> 17042: head=19, tail=0, size=15, capacity=34
+dequeue() -> 2147483646: head=20, tail=0, size=14, capacity=34
+dequeue() -> 108: head=21, tail=0, size=13, capacity=34
+dequeue() -> 747117: head=22, tail=0, size=12, capacity=34
+dequeue() -> -203659: head=23, tail=0, size=11, capacity=34
+dequeue() -> 2147483647: head=24, tail=0, size=10, capacity=34
+dequeue() -> 102: head=25, tail=0, size=9, capacity=34
+dequeue() -> -3344404: head=26, tail=0, size=8, capacity=34
+dequeue() -> -2147483647: head=27, tail=0, size=7, capacity=34
+dequeue() -> -36109: head=28, tail=0, size=6, capacity=34
+dequeue() -> -3849: head=29, tail=0, size=5, capacity=34
+dequeue() -> -3922: head=30, tail=0, size=4, capacity=34
+dequeue() -> -85: head=31, tail=0, size=3, capacity=34
+dequeue() -> -34391: head=32, tail=0, size=2, capacity=34
+dequeue() -> 1978957713: head=33, tail=0, size=1, capacity=34
+dequeue() -> -2: head=0, tail=0, size=0, capacity=34
 create: head=0, tail=0, size=0, capacity=3
-enqueue(-109): head=0, tail=1, size=1, capacity=3
-enqueue(2147483647): head=0, tail=2, size=2, capacity=3
-enqueue(-2): head=0, tail=0, size=3, capacity=3
-dequeue() -> -109: head=1, tail=0, size=2, capacity=3
-dequeue() -> 2147483647: head=2, tail=0, size=1, capacity=3
-dequeue() -> -2: head=0, tail=0, size=0, capacity=3
+enqueue(4800560): head=0, tail=1, size=1, capacity=3
+enqueue(2147483646): head=0, tail=2, size=2, capacity=3
+enqueue(133950): head=0, tail=0, size=3, capacity=3
+dequeue() -> 4800560: head=1, tail=0, size=2, capacity=3
+dequeue() -> 2147483646: head=2, tail=0, size=1, capacity=3
+dequeue() -> 133950: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=1
-enqueue(138256): head=0, tail=0, size=1, capacity=1
-dequeue() -> 138256: head=0, tail=0, size=0, capacity=1
+enqueue(0): head=0, tail=0, size=1, capacity=1
+dequeue() -> 0: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=8
+enqueue(846322): head=0, tail=1, size=1, capacity=8
+enqueue(157256): head=0, tail=2, size=2, capacity=8
+enqueue(677555): head=0, tail=3, size=3, capacity=8
+enqueue(374918): head=0, tail=4, size=4, capacity=8
+enqueue(433483): head=0, tail=5, size=5, capacity=8
+enqueue(640630104): head=0, tail=6, size=6, capacity=8
+enqueue(6): head=0, tail=7, size=7, capacity=8
+enqueue(-6): head=0, tail=0, size=8, capacity=8
+dequeue() -> 846322: head=1, tail=0, size=7, capacity=8
+dequeue() -> 157256: head=2, tail=0, size=6, capacity=8
+dequeue() -> 677555: head=3, tail=0, size=5, capacity=8
+dequeue() -> 374918: head=4, tail=0, size=4, capacity=8
+dequeue() -> 433483: head=5, tail=0, size=3, capacity=8
+dequeue() -> 640630104: head=6, tail=0, size=2, capacity=8
+dequeue() -> 6: head=7, tail=0, size=1, capacity=8
+dequeue() -> -6: head=0, tail=0, size=0, capacity=8
+create: head=0, tail=0, size=0, capacity=9
+enqueue(-5586): head=0, tail=1, size=1, capacity=9
+enqueue(-425): head=0, tail=2, size=2, capacity=9
+enqueue(2147483647): head=0, tail=3, size=3, capacity=9
+enqueue(403266406): head=0, tail=4, size=4, capacity=9
+enqueue(-5857): head=0, tail=5, size=5, capacity=9
+enqueue(132242): head=0, tail=6, size=6, capacity=9
+enqueue(-2): head=0, tail=7, size=7, capacity=9
+enqueue(4): head=0, tail=8, size=8, capacity=9
+enqueue(-137708598): head=0, tail=0, size=9, capacity=9
+dequeue() -> -5586: head=1, tail=0, size=8, capacity=9
+dequeue() -> -425: head=2, tail=0, size=7, capacity=9
+dequeue() -> 2147483647: head=3, tail=0, size=6, capacity=9
+dequeue() -> 403266406: head=4, tail=0, size=5, capacity=9
+dequeue() -> -5857: head=5, tail=0, size=4, capacity=9
+dequeue() -> 132242: head=6, tail=0, size=3, capacity=9
+dequeue() -> -2: head=7, tail=0, size=2, capacity=9
+dequeue() -> 4: head=8, tail=0, size=1, capacity=9
+dequeue() -> -137708598: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=2
+enqueue(8638): head=0, tail=1, size=1, capacity=2
+enqueue(153342): head=0, tail=0, size=2, capacity=2
+dequeue() -> 8638: head=1, tail=0, size=1, capacity=2
+dequeue() -> 153342: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=5
+enqueue(2): head=0, tail=1, size=1, capacity=5
+enqueue(2147483646): head=0, tail=2, size=2, capacity=5
+enqueue(1900): head=0, tail=3, size=3, capacity=5
+enqueue(31005): head=0, tail=4, size=4, capacity=5
+enqueue(27): head=0, tail=0, size=5, capacity=5
+dequeue() -> 2: head=1, tail=0, size=4, capacity=5
+dequeue() -> 2147483646: head=2, tail=0, size=3, capacity=5
+dequeue() -> 1900: head=3, tail=0, size=2, capacity=5
+dequeue() -> 31005: head=4, tail=0, size=1, capacity=5
+dequeue() -> 27: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=5
+enqueue(-763): head=0, tail=1, size=1, capacity=5
+enqueue(54478): head=0, tail=2, size=2, capacity=5
+enqueue(-15): head=0, tail=3, size=3, capacity=5
+enqueue(-1): head=0, tail=4, size=4, capacity=5
+enqueue(532): head=0, tail=0, size=5, capacity=5
+dequeue() -> -763: head=1, tail=0, size=4, capacity=5
+dequeue() -> 54478: head=2, tail=0, size=3, capacity=5
+dequeue() -> -15: head=3, tail=0, size=2, capacity=5
+dequeue() -> -1: head=4, tail=0, size=1, capacity=5
+dequeue() -> 532: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=9
+enqueue(4545): head=0, tail=1, size=1, capacity=9
+enqueue(-561): head=0, tail=2, size=2, capacity=9
+enqueue(-2147483647): head=0, tail=3, size=3, capacity=9
+enqueue(-2772): head=0, tail=4, size=4, capacity=9
+enqueue(10): head=0, tail=5, size=5, capacity=9
+enqueue(-939691): head=0, tail=6, size=6, capacity=9
+enqueue(-2136455): head=0, tail=7, size=7, capacity=9
+enqueue(-1035120548): head=0, tail=8, size=8, capacity=9
+enqueue(2147483647): head=0, tail=0, size=9, capacity=9
+dequeue() -> 4545: head=1, tail=0, size=8, capacity=9
+dequeue() -> -561: head=2, tail=0, size=7, capacity=9
+dequeue() -> -2147483647: head=3, tail=0, size=6, capacity=9
+dequeue() -> -2772: head=4, tail=0, size=5, capacity=9
+dequeue() -> 10: head=5, tail=0, size=4, capacity=9
+dequeue() -> -939691: head=6, tail=0, size=3, capacity=9
+dequeue() -> -2136455: head=7, tail=0, size=2, capacity=9
+dequeue() -> -1035120548: head=8, tail=0, size=1, capacity=9
+dequeue() -> 2147483647: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=6
+enqueue(-1453078726): head=0, tail=1, size=1, capacity=6
+enqueue(7): head=0, tail=2, size=2, capacity=6
+enqueue(-8): head=0, tail=3, size=3, capacity=6
+enqueue(-1113): head=0, tail=4, size=4, capacity=6
+enqueue(99870): head=0, tail=5, size=5, capacity=6
+enqueue(1): head=0, tail=0, size=6, capacity=6
+dequeue() -> -1453078726: head=1, tail=0, size=5, capacity=6
+dequeue() -> 7: head=2, tail=0, size=4, capacity=6
+dequeue() -> -8: head=3, tail=0, size=3, capacity=6
+dequeue() -> -1113: head=4, tail=0, size=2, capacity=6
+dequeue() -> 99870: head=5, tail=0, size=1, capacity=6
+dequeue() -> 1: head=0, tail=0, size=0, capacity=6
+create: head=0, tail=0, size=0, capacity=8
+enqueue(-39866): head=0, tail=1, size=1, capacity=8
+enqueue(1893): head=0, tail=2, size=2, capacity=8
+enqueue(-1591): head=0, tail=3, size=3, capacity=8
+enqueue(-26): head=0, tail=4, size=4, capacity=8
+enqueue(-1871): head=0, tail=5, size=5, capacity=8
+enqueue(154): head=0, tail=6, size=6, capacity=8
+enqueue(-13): head=0, tail=7, size=7, capacity=8
+enqueue(-1): head=0, tail=0, size=8, capacity=8
+dequeue() -> -39866: head=1, tail=0, size=7, capacity=8
+dequeue() -> 1893: head=2, tail=0, size=6, capacity=8
+dequeue() -> -1591: head=3, tail=0, size=5, capacity=8
+dequeue() -> -26: head=4, tail=0, size=4, capacity=8
+dequeue() -> -1871: head=5, tail=0, size=3, capacity=8
+dequeue() -> 154: head=6, tail=0, size=2, capacity=8
+dequeue() -> -13: head=7, tail=0, size=1, capacity=8
+dequeue() -> -1: head=0, tail=0, size=0, capacity=8
+create: head=0, tail=0, size=0, capacity=6
+enqueue(94): head=0, tail=1, size=1, capacity=6
+enqueue(7): head=0, tail=2, size=2, capacity=6
+enqueue(-2147483648): head=0, tail=3, size=3, capacity=6
+enqueue(3125): head=0, tail=4, size=4, capacity=6
+enqueue(-101743): head=0, tail=5, size=5, capacity=6
+enqueue(-2503): head=0, tail=0, size=6, capacity=6
+dequeue() -> 94: head=1, tail=0, size=5, capacity=6
+dequeue() -> 7: head=2, tail=0, size=4, capacity=6
+dequeue() -> -2147483648: head=3, tail=0, size=3, capacity=6
+dequeue() -> 3125: head=4, tail=0, size=2, capacity=6
+dequeue() -> -101743: head=5, tail=0, size=1, capacity=6
+dequeue() -> -2503: head=0, tail=0, size=0, capacity=6
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-27): head=0, tail=1, size=1, capacity=3
+enqueue(2147483646): head=0, tail=2, size=2, capacity=3
+enqueue(-891848): head=0, tail=0, size=3, capacity=3
+dequeue() -> -27: head=1, tail=0, size=2, capacity=3
+dequeue() -> 2147483646: head=2, tail=0, size=1, capacity=3
+dequeue() -> -891848: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=1
+enqueue(-894484): head=0, tail=0, size=1, capacity=1
+dequeue() -> -894484: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=9
+enqueue(-13604): head=0, tail=1, size=1, capacity=9
+enqueue(-9876): head=0, tail=2, size=2, capacity=9
+enqueue(970447342): head=0, tail=3, size=3, capacity=9
+enqueue(6): head=0, tail=4, size=4, capacity=9
+enqueue(-2368): head=0, tail=5, size=5, capacity=9
+enqueue(302408): head=0, tail=6, size=6, capacity=9
+enqueue(19): head=0, tail=7, size=7, capacity=9
+enqueue(-48494): head=0, tail=8, size=8, capacity=9
+enqueue(-7): head=0, tail=0, size=9, capacity=9
+dequeue() -> -13604: head=1, tail=0, size=8, capacity=9
+dequeue() -> -9876: head=2, tail=0, size=7, capacity=9
+dequeue() -> 970447342: head=3, tail=0, size=6, capacity=9
+dequeue() -> 6: head=4, tail=0, size=5, capacity=9
+dequeue() -> -2368: head=5, tail=0, size=4, capacity=9
+dequeue() -> 302408: head=6, tail=0, size=3, capacity=9
+dequeue() -> 19: head=7, tail=0, size=2, capacity=9
+dequeue() -> -48494: head=8, tail=0, size=1, capacity=9
+dequeue() -> -7: head=0, tail=0, size=0, capacity=9
+create: head=0, tail=0, size=0, capacity=1
+enqueue(8613): head=0, tail=0, size=1, capacity=1
+dequeue() -> 8613: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=1
 enqueue(2): head=0, tail=0, size=1, capacity=1
 dequeue() -> 2: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=1
-enqueue(-2): head=0, tail=0, size=1, capacity=1
-dequeue() -> -2: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=36
+enqueue(-4436): head=0, tail=1, size=1, capacity=36
+enqueue(-36657): head=0, tail=2, size=2, capacity=36
+enqueue(-1334): head=0, tail=3, size=3, capacity=36
+enqueue(-722878193): head=0, tail=4, size=4, capacity=36
+enqueue(957501): head=0, tail=5, size=5, capacity=36
+enqueue(2): head=0, tail=6, size=6, capacity=36
+enqueue(-10891): head=0, tail=7, size=7, capacity=36
+enqueue(-2147483647): head=0, tail=8, size=8, capacity=36
+enqueue(14): head=0, tail=9, size=9, capacity=36
+enqueue(40647): head=0, tail=10, size=10, capacity=36
+enqueue(269): head=0, tail=11, size=11, capacity=36
+enqueue(3752): head=0, tail=12, size=12, capacity=36
+enqueue(-4226): head=0, tail=13, size=13, capacity=36
+enqueue(-2436): head=0, tail=14, size=14, capacity=36
+enqueue(2147483647): head=0, tail=15, size=15, capacity=36
+enqueue(-39177): head=0, tail=16, size=16, capacity=36
+enqueue(560): head=0, tail=17, size=17, capacity=36
+enqueue(-3370): head=0, tail=18, size=18, capacity=36
+enqueue(-52): head=0, tail=19, size=19, capacity=36
+enqueue(177925604): head=0, tail=20, size=20, capacity=36
+enqueue(-899047073): head=0, tail=21, size=21, capacity=36
+enqueue(-54): head=0, tail=22, size=22, capacity=36
+enqueue(-30): head=0, tail=23, size=23, capacity=36
+enqueue(-2122419072): head=0, tail=24, size=24, capacity=36
+enqueue(141482): head=0, tail=25, size=25, capacity=36
+enqueue(-37): head=0, tail=26, size=26, capacity=36
+enqueue(-54627): head=0, tail=27, size=27, capacity=36
+enqueue(-36445): head=0, tail=28, size=28, capacity=36
+enqueue(149044): head=0, tail=29, size=29, capacity=36
+enqueue(120757): head=0, tail=30, size=30, capacity=36
+enqueue(-1972758950): head=0, tail=31, size=31, capacity=36
+enqueue(-115311): head=0, tail=32, size=32, capacity=36
+enqueue(0): head=0, tail=33, size=33, capacity=36
+enqueue(-7): head=0, tail=34, size=34, capacity=36
+enqueue(-148387): head=0, tail=35, size=35, capacity=36
+enqueue(-308): head=0, tail=0, size=36, capacity=36
+dequeue() -> -4436: head=1, tail=0, size=35, capacity=36
+dequeue() -> -36657: head=2, tail=0, size=34, capacity=36
+dequeue() -> -1334: head=3, tail=0, size=33, capacity=36
+dequeue() -> -722878193: head=4, tail=0, size=32, capacity=36
+dequeue() -> 957501: head=5, tail=0, size=31, capacity=36
+dequeue() -> 2: head=6, tail=0, size=30, capacity=36
+dequeue() -> -10891: head=7, tail=0, size=29, capacity=36
+dequeue() -> -2147483647: head=8, tail=0, size=28, capacity=36
+dequeue() -> 14: head=9, tail=0, size=27, capacity=36
+dequeue() -> 40647: head=10, tail=0, size=26, capacity=36
+dequeue() -> 269: head=11, tail=0, size=25, capacity=36
+dequeue() -> 3752: head=12, tail=0, size=24, capacity=36
+dequeue() -> -4226: head=13, tail=0, size=23, capacity=36
+dequeue() -> -2436: head=14, tail=0, size=22, capacity=36
+dequeue() -> 2147483647: head=15, tail=0, size=21, capacity=36
+dequeue() -> -39177: head=16, tail=0, size=20, capacity=36
+dequeue() -> 560: head=17, tail=0, size=19, capacity=36
+dequeue() -> -3370: head=18, tail=0, size=18, capacity=36
+dequeue() -> -52: head=19, tail=0, size=17, capacity=36
+dequeue() -> 177925604: head=20, tail=0, size=16, capacity=36
+dequeue() -> -899047073: head=21, tail=0, size=15, capacity=36
+dequeue() -> -54: head=22, tail=0, size=14, capacity=36
+dequeue() -> -30: head=23, tail=0, size=13, capacity=36
+dequeue() -> -2122419072: head=24, tail=0, size=12, capacity=36
+dequeue() -> 141482: head=25, tail=0, size=11, capacity=36
+dequeue() -> -37: head=26, tail=0, size=10, capacity=36
+dequeue() -> -54627: head=27, tail=0, size=9, capacity=36
+dequeue() -> -36445: head=28, tail=0, size=8, capacity=36
+dequeue() -> 149044: head=29, tail=0, size=7, capacity=36
+dequeue() -> 120757: head=30, tail=0, size=6, capacity=36
+dequeue() -> -1972758950: head=31, tail=0, size=5, capacity=36
+dequeue() -> -115311: head=32, tail=0, size=4, capacity=36
+dequeue() -> 0: head=33, tail=0, size=3, capacity=36
+dequeue() -> -7: head=34, tail=0, size=2, capacity=36
+dequeue() -> -148387: head=35, tail=0, size=1, capacity=36
+dequeue() -> -308: head=0, tail=0, size=0, capacity=36
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-4396): head=0, tail=1, size=1, capacity=3
+enqueue(-2147483648): head=0, tail=2, size=2, capacity=3
+enqueue(95): head=0, tail=0, size=3, capacity=3
+dequeue() -> -4396: head=1, tail=0, size=2, capacity=3
+dequeue() -> -2147483648: head=2, tail=0, size=1, capacity=3
+dequeue() -> 95: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=10
-enqueue(743341): head=0, tail=1, size=1, capacity=10
-enqueue(199): head=0, tail=2, size=2, capacity=10
-enqueue(1360): head=0, tail=3, size=3, capacity=10
-enqueue(-8): head=0, tail=4, size=4, capacity=10
-enqueue(41): head=0, tail=5, size=5, capacity=10
-enqueue(-70): head=0, tail=6, size=6, capacity=10
-enqueue(136179): head=0, tail=7, size=7, capacity=10
-enqueue(-17): head=0, tail=8, size=8, capacity=10
-enqueue(-198): head=0, tail=9, size=9, capacity=10
-enqueue(-238909223): head=0, tail=0, size=10, capacity=10
-dequeue() -> 743341: head=1, tail=0, size=9, capacity=10
-dequeue() -> 199: head=2, tail=0, size=8, capacity=10
-dequeue() -> 1360: head=3, tail=0, size=7, capacity=10
-dequeue() -> -8: head=4, tail=0, size=6, capacity=10
-dequeue() -> 41: head=5, tail=0, size=5, capacity=10
-dequeue() -> -70: head=6, tail=0, size=4, capacity=10
-dequeue() -> 136179: head=7, tail=0, size=3, capacity=10
-dequeue() -> -17: head=8, tail=0, size=2, capacity=10
-dequeue() -> -198: head=9, tail=0, size=1, capacity=10
-dequeue() -> -238909223: head=0, tail=0, size=0, capacity=10
+enqueue(-10018): head=0, tail=1, size=1, capacity=10
+enqueue(573927): head=0, tail=2, size=2, capacity=10
+enqueue(6459): head=0, tail=3, size=3, capacity=10
+enqueue(2): head=0, tail=4, size=4, capacity=10
+enqueue(-389): head=0, tail=5, size=5, capacity=10
+enqueue(-2147483647): head=0, tail=6, size=6, capacity=10
+enqueue(3269018): head=0, tail=7, size=7, capacity=10
+enqueue(-220): head=0, tail=8, size=8, capacity=10
+enqueue(-2147483648): head=0, tail=9, size=9, capacity=10
+enqueue(1433): head=0, tail=0, size=10, capacity=10
+dequeue() -> -10018: head=1, tail=0, size=9, capacity=10
+dequeue() -> 573927: head=2, tail=0, size=8, capacity=10
+dequeue() -> 6459: head=3, tail=0, size=7, capacity=10
+dequeue() -> 2: head=4, tail=0, size=6, capacity=10
+dequeue() -> -389: head=5, tail=0, size=5, capacity=10
+dequeue() -> -2147483647: head=6, tail=0, size=4, capacity=10
+dequeue() -> 3269018: head=7, tail=0, size=3, capacity=10
+dequeue() -> -220: head=8, tail=0, size=2, capacity=10
+dequeue() -> -2147483648: head=9, tail=0, size=1, capacity=10
+dequeue() -> 1433: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=6
+enqueue(34622): head=0, tail=1, size=1, capacity=6
+enqueue(-8): head=0, tail=2, size=2, capacity=6
+enqueue(496): head=0, tail=3, size=3, capacity=6
+enqueue(-4468180): head=0, tail=4, size=4, capacity=6
+enqueue(2): head=0, tail=5, size=5, capacity=6
+enqueue(-24): head=0, tail=0, size=6, capacity=6
+dequeue() -> 34622: head=1, tail=0, size=5, capacity=6
+dequeue() -> -8: head=2, tail=0, size=4, capacity=6
+dequeue() -> 496: head=3, tail=0, size=3, capacity=6
+dequeue() -> -4468180: head=4, tail=0, size=2, capacity=6
+dequeue() -> 2: head=5, tail=0, size=1, capacity=6
+dequeue() -> -24: head=0, tail=0, size=0, capacity=6
 create: head=0, tail=0, size=0, capacity=8
-enqueue(-101104): head=0, tail=1, size=1, capacity=8
-enqueue(-83): head=0, tail=2, size=2, capacity=8
-enqueue(-2): head=0, tail=3, size=3, capacity=8
-enqueue(5): head=0, tail=4, size=4, capacity=8
-enqueue(73415014): head=0, tail=5, size=5, capacity=8
-enqueue(11763): head=0, tail=6, size=6, capacity=8
-enqueue(73): head=0, tail=7, size=7, capacity=8
-enqueue(93): head=0, tail=0, size=8, capacity=8
-dequeue() -> -101104: head=1, tail=0, size=7, capacity=8
-dequeue() -> -83: head=2, tail=0, size=6, capacity=8
-dequeue() -> -2: head=3, tail=0, size=5, capacity=8
-dequeue() -> 5: head=4, tail=0, size=4, capacity=8
-dequeue() -> 73415014: head=5, tail=0, size=3, capacity=8
-dequeue() -> 11763: head=6, tail=0, size=2, capacity=8
-dequeue() -> 73: head=7, tail=0, size=1, capacity=8
-dequeue() -> 93: head=0, tail=0, size=0, capacity=8
-create: head=0, tail=0, size=0, capacity=2
-enqueue(-2981388): head=0, tail=1, size=1, capacity=2
-enqueue(-280643): head=0, tail=0, size=2, capacity=2
-dequeue() -> -2981388: head=1, tail=0, size=1, capacity=2
-dequeue() -> -280643: head=0, tail=0, size=0, capacity=2
-create: head=0, tail=0, size=0, capacity=9
-enqueue(4168): head=0, tail=1, size=1, capacity=9
-enqueue(-2147483648): head=0, tail=2, size=2, capacity=9
-enqueue(-11): head=0, tail=3, size=3, capacity=9
-enqueue(12180): head=0, tail=4, size=4, capacity=9
-enqueue(5198): head=0, tail=5, size=5, capacity=9
-enqueue(-2): head=0, tail=6, size=6, capacity=9
-enqueue(492): head=0, tail=7, size=7, capacity=9
-enqueue(95): head=0, tail=8, size=8, capacity=9
-enqueue(238208): head=0, tail=0, size=9, capacity=9
-dequeue() -> 4168: head=1, tail=0, size=8, capacity=9
-dequeue() -> -2147483648: head=2, tail=0, size=7, capacity=9
-dequeue() -> -11: head=3, tail=0, size=6, capacity=9
-dequeue() -> 12180: head=4, tail=0, size=5, capacity=9
-dequeue() -> 5198: head=5, tail=0, size=4, capacity=9
-dequeue() -> -2: head=6, tail=0, size=3, capacity=9
-dequeue() -> 492: head=7, tail=0, size=2, capacity=9
-dequeue() -> 95: head=8, tail=0, size=1, capacity=9
-dequeue() -> 238208: head=0, tail=0, size=0, capacity=9
-create: head=0, tail=0, size=0, capacity=2
-enqueue(577805): head=0, tail=1, size=1, capacity=2
-enqueue(-10): head=0, tail=0, size=2, capacity=2
-dequeue() -> 577805: head=1, tail=0, size=1, capacity=2
-dequeue() -> -10: head=0, tail=0, size=0, capacity=2
-create: head=0, tail=0, size=0, capacity=45
-enqueue(69): head=0, tail=1, size=1, capacity=45
-enqueue(-7925): head=0, tail=2, size=2, capacity=45
-enqueue(-5779535): head=0, tail=3, size=3, capacity=45
-enqueue(38429): head=0, tail=4, size=4, capacity=45
-enqueue(1): head=0, tail=5, size=5, capacity=45
-enqueue(-2069575041): head=0, tail=6, size=6, capacity=45
-enqueue(-4625948): head=0, tail=7, size=7, capacity=45
-enqueue(2147483646): head=0, tail=8, size=8, capacity=45
-enqueue(644): head=0, tail=9, size=9, capacity=45
-enqueue(-5649836): head=0, tail=10, size=10, capacity=45
-enqueue(18): head=0, tail=11, size=11, capacity=45
-enqueue(-5): head=0, tail=12, size=12, capacity=45
-enqueue(2147483646): head=0, tail=13, size=13, capacity=45
-enqueue(-286305): head=0, tail=14, size=14, capacity=45
-enqueue(15998): head=0, tail=15, size=15, capacity=45
-enqueue(-127): head=0, tail=16, size=16, capacity=45
-enqueue(-16122): head=0, tail=17, size=17, capacity=45
-enqueue(797721): head=0, tail=18, size=18, capacity=45
-enqueue(-1362): head=0, tail=19, size=19, capacity=45
-enqueue(22045): head=0, tail=20, size=20, capacity=45
-enqueue(-36): head=0, tail=21, size=21, capacity=45
-enqueue(950): head=0, tail=22, size=22, capacity=45
-enqueue(-2596957): head=0, tail=23, size=23, capacity=45
-enqueue(-357646): head=0, tail=24, size=24, capacity=45
-enqueue(86298): head=0, tail=25, size=25, capacity=45
-enqueue(18769): head=0, tail=26, size=26, capacity=45
-enqueue(-2): head=0, tail=27, size=27, capacity=45
-enqueue(4): head=0, tail=28, size=28, capacity=45
-enqueue(-6980): head=0, tail=29, size=29, capacity=45
-enqueue(5407): head=0, tail=30, size=30, capacity=45
-enqueue(-845021): head=0, tail=31, size=31, capacity=45
-enqueue(0): head=0, tail=32, size=32, capacity=45
-enqueue(-16762): head=0, tail=33, size=33, capacity=45
-enqueue(1778664): head=0, tail=34, size=34, capacity=45
-enqueue(1865002610): head=0, tail=35, size=35, capacity=45
-enqueue(-76): head=0, tail=36, size=36, capacity=45
-enqueue(-263): head=0, tail=37, size=37, capacity=45
-enqueue(-21): head=0, tail=38, size=38, capacity=45
-enqueue(2): head=0, tail=39, size=39, capacity=45
-enqueue(2147483646): head=0, tail=40, size=40, capacity=45
-enqueue(3989): head=0, tail=41, size=41, capacity=45
-enqueue(1961483): head=0, tail=42, size=42, capacity=45
-enqueue(1105): head=0, tail=43, size=43, capacity=45
-enqueue(13358): head=0, tail=44, size=44, capacity=45
-enqueue(-1695728348): head=0, tail=0, size=45, capacity=45
-dequeue() -> 69: head=1, tail=0, size=44, capacity=45
-dequeue() -> -7925: head=2, tail=0, size=43, capacity=45
-dequeue() -> -5779535: head=3, tail=0, size=42, capacity=45
-dequeue() -> 38429: head=4, tail=0, size=41, capacity=45
-dequeue() -> 1: head=5, tail=0, size=40, capacity=45
-dequeue() -> -2069575041: head=6, tail=0, size=39, capacity=45
-dequeue() -> -4625948: head=7, tail=0, size=38, capacity=45
-dequeue() -> 2147483646: head=8, tail=0, size=37, capacity=45
-dequeue() -> 644: head=9, tail=0, size=36, capacity=45
-dequeue() -> -5649836: head=10, tail=0, size=35, capacity=45
-dequeue() -> 18: head=11, tail=0, size=34, capacity=45
-dequeue() -> -5: head=12, tail=0, size=33, capacity=45
-dequeue() -> 2147483646: head=13, tail=0, size=32, capacity=45
-dequeue() -> -286305: head=14, tail=0, size=31, capacity=45
-dequeue() -> 15998: head=15, tail=0, size=30, capacity=45
-dequeue() -> -127: head=16, tail=0, size=29, capacity=45
-dequeue() -> -16122: head=17, tail=0, size=28, capacity=45
-dequeue() -> 797721: head=18, tail=0, size=27, capacity=45
-dequeue() -> -1362: head=19, tail=0, size=26, capacity=45
-dequeue() -> 22045: head=20, tail=0, size=25, capacity=45
-dequeue() -> -36: head=21, tail=0, size=24, capacity=45
-dequeue() -> 950: head=22, tail=0, size=23, capacity=45
-dequeue() -> -2596957: head=23, tail=0, size=22, capacity=45
-dequeue() -> -357646: head=24, tail=0, size=21, capacity=45
-dequeue() -> 86298: head=25, tail=0, size=20, capacity=45
-dequeue() -> 18769: head=26, tail=0, size=19, capacity=45
-dequeue() -> -2: head=27, tail=0, size=18, capacity=45
-dequeue() -> 4: head=28, tail=0, size=17, capacity=45
-dequeue() -> -6980: head=29, tail=0, size=16, capacity=45
-dequeue() -> 5407: head=30, tail=0, size=15, capacity=45
-dequeue() -> -845021: head=31, tail=0, size=14, capacity=45
-dequeue() -> 0: head=32, tail=0, size=13, capacity=45
-dequeue() -> -16762: head=33, tail=0, size=12, capacity=45
-dequeue() -> 1778664: head=34, tail=0, size=11, capacity=45
-dequeue() -> 1865002610: head=35, tail=0, size=10, capacity=45
-dequeue() -> -76: head=36, tail=0, size=9, capacity=45
-dequeue() -> -263: head=37, tail=0, size=8, capacity=45
-dequeue() -> -21: head=38, tail=0, size=7, capacity=45
-dequeue() -> 2: head=39, tail=0, size=6, capacity=45
-dequeue() -> 2147483646: head=40, tail=0, size=5, capacity=45
-dequeue() -> 3989: head=41, tail=0, size=4, capacity=45
-dequeue() -> 1961483: head=42, tail=0, size=3, capacity=45
-dequeue() -> 1105: head=43, tail=0, size=2, capacity=45
-dequeue() -> 13358: head=44, tail=0, size=1, capacity=45
-dequeue() -> -1695728348: head=0, tail=0, size=0, capacity=45
-create: head=0, tail=0, size=0, capacity=8
-enqueue(-15785): head=0, tail=1, size=1, capacity=8
-enqueue(-2618389): head=0, tail=2, size=2, capacity=8
-enqueue(-24): head=0, tail=3, size=3, capacity=8
-enqueue(-2147483648): head=0, tail=4, size=4, capacity=8
-enqueue(4393): head=0, tail=5, size=5, capacity=8
-enqueue(-62): head=0, tail=6, size=6, capacity=8
-enqueue(188980251): head=0, tail=7, size=7, capacity=8
-enqueue(11): head=0, tail=0, size=8, capacity=8
-dequeue() -> -15785: head=1, tail=0, size=7, capacity=8
-dequeue() -> -2618389: head=2, tail=0, size=6, capacity=8
-dequeue() -> -24: head=3, tail=0, size=5, capacity=8
-dequeue() -> -2147483648: head=4, tail=0, size=4, capacity=8
-dequeue() -> 4393: head=5, tail=0, size=3, capacity=8
-dequeue() -> -62: head=6, tail=0, size=2, capacity=8
-dequeue() -> 188980251: head=7, tail=0, size=1, capacity=8
-dequeue() -> 11: head=0, tail=0, size=0, capacity=8
-create: head=0, tail=0, size=0, capacity=4
-enqueue(80): head=0, tail=1, size=1, capacity=4
-enqueue(-111935566): head=0, tail=2, size=2, capacity=4
-enqueue(1): head=0, tail=3, size=3, capacity=4
-enqueue(513): head=0, tail=0, size=4, capacity=4
-dequeue() -> 80: head=1, tail=0, size=3, capacity=4
-dequeue() -> -111935566: head=2, tail=0, size=2, capacity=4
-dequeue() -> 1: head=3, tail=0, size=1, capacity=4
-dequeue() -> 513: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=7
-enqueue(3481835): head=0, tail=1, size=1, capacity=7
-enqueue(-543): head=0, tail=2, size=2, capacity=7
-enqueue(-6): head=0, tail=3, size=3, capacity=7
-enqueue(178): head=0, tail=4, size=4, capacity=7
-enqueue(11914): head=0, tail=5, size=5, capacity=7
-enqueue(-36422): head=0, tail=6, size=6, capacity=7
-enqueue(130): head=0, tail=0, size=7, capacity=7
-dequeue() -> 3481835: head=1, tail=0, size=6, capacity=7
-dequeue() -> -543: head=2, tail=0, size=5, capacity=7
-dequeue() -> -6: head=3, tail=0, size=4, capacity=7
-dequeue() -> 178: head=4, tail=0, size=3, capacity=7
-dequeue() -> 11914: head=5, tail=0, size=2, capacity=7
-dequeue() -> -36422: head=6, tail=0, size=1, capacity=7
-dequeue() -> 130: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=7
-enqueue(-873047904): head=0, tail=1, size=1, capacity=7
-enqueue(-113534): head=0, tail=2, size=2, capacity=7
-enqueue(-2322435): head=0, tail=3, size=3, capacity=7
-enqueue(10): head=0, tail=4, size=4, capacity=7
-enqueue(-449074): head=0, tail=5, size=5, capacity=7
-enqueue(6): head=0, tail=6, size=6, capacity=7
-enqueue(-7): head=0, tail=0, size=7, capacity=7
-dequeue() -> -873047904: head=1, tail=0, size=6, capacity=7
-dequeue() -> -113534: head=2, tail=0, size=5, capacity=7
-dequeue() -> -2322435: head=3, tail=0, size=4, capacity=7
-dequeue() -> 10: head=4, tail=0, size=3, capacity=7
-dequeue() -> -449074: head=5, tail=0, size=2, capacity=7
-dequeue() -> 6: head=6, tail=0, size=1, capacity=7
-dequeue() -> -7: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=26
-enqueue(-1685): head=0, tail=1, size=1, capacity=26
-enqueue(5816): head=0, tail=2, size=2, capacity=26
-enqueue(-2147483647): head=0, tail=3, size=3, capacity=26
-enqueue(-873561): head=0, tail=4, size=4, capacity=26
-enqueue(2594): head=0, tail=5, size=5, capacity=26
-enqueue(5): head=0, tail=6, size=6, capacity=26
-enqueue(938410): head=0, tail=7, size=7, capacity=26
-enqueue(-6992): head=0, tail=8, size=8, capacity=26
-enqueue(-2836349): head=0, tail=9, size=9, capacity=26
-enqueue(-27): head=0, tail=10, size=10, capacity=26
-enqueue(68876): head=0, tail=11, size=11, capacity=26
-enqueue(1785733): head=0, tail=12, size=12, capacity=26
-enqueue(2): head=0, tail=13, size=13, capacity=26
-enqueue(-39780): head=0, tail=14, size=14, capacity=26
-enqueue(-30): head=0, tail=15, size=15, capacity=26
-enqueue(-76578645): head=0, tail=16, size=16, capacity=26
-enqueue(58179): head=0, tail=17, size=17, capacity=26
-enqueue(609): head=0, tail=18, size=18, capacity=26
-enqueue(15): head=0, tail=19, size=19, capacity=26
-enqueue(-2): head=0, tail=20, size=20, capacity=26
-enqueue(-992687011): head=0, tail=21, size=21, capacity=26
-enqueue(1197832283): head=0, tail=22, size=22, capacity=26
-enqueue(2147483646): head=0, tail=23, size=23, capacity=26
-enqueue(-16): head=0, tail=24, size=24, capacity=26
-enqueue(-13137): head=0, tail=25, size=25, capacity=26
-enqueue(14411): head=0, tail=0, size=26, capacity=26
-dequeue() -> -1685: head=1, tail=0, size=25, capacity=26
-dequeue() -> 5816: head=2, tail=0, size=24, capacity=26
-dequeue() -> -2147483647: head=3, tail=0, size=23, capacity=26
-dequeue() -> -873561: head=4, tail=0, size=22, capacity=26
-dequeue() -> 2594: head=5, tail=0, size=21, capacity=26
-dequeue() -> 5: head=6, tail=0, size=20, capacity=26
-dequeue() -> 938410: head=7, tail=0, size=19, capacity=26
-dequeue() -> -6992: head=8, tail=0, size=18, capacity=26
-dequeue() -> -2836349: head=9, tail=0, size=17, capacity=26
-dequeue() -> -27: head=10, tail=0, size=16, capacity=26
-dequeue() -> 68876: head=11, tail=0, size=15, capacity=26
-dequeue() -> 1785733: head=12, tail=0, size=14, capacity=26
-dequeue() -> 2: head=13, tail=0, size=13, capacity=26
-dequeue() -> -39780: head=14, tail=0, size=12, capacity=26
-dequeue() -> -30: head=15, tail=0, size=11, capacity=26
-dequeue() -> -76578645: head=16, tail=0, size=10, capacity=26
-dequeue() -> 58179: head=17, tail=0, size=9, capacity=26
-dequeue() -> 609: head=18, tail=0, size=8, capacity=26
-dequeue() -> 15: head=19, tail=0, size=7, capacity=26
-dequeue() -> -2: head=20, tail=0, size=6, capacity=26
-dequeue() -> -992687011: head=21, tail=0, size=5, capacity=26
-dequeue() -> 1197832283: head=22, tail=0, size=4, capacity=26
-dequeue() -> 2147483646: head=23, tail=0, size=3, capacity=26
-dequeue() -> -16: head=24, tail=0, size=2, capacity=26
-dequeue() -> -13137: head=25, tail=0, size=1, capacity=26
-dequeue() -> 14411: head=0, tail=0, size=0, capacity=26
-create: head=0, tail=0, size=0, capacity=1
+enqueue(5672675): head=0, tail=1, size=1, capacity=8
+enqueue(-38): head=0, tail=2, size=2, capacity=8
+enqueue(472): head=0, tail=3, size=3, capacity=8
+enqueue(-136): head=0, tail=4, size=4, capacity=8
+enqueue(1055007023): head=0, tail=5, size=5, capacity=8
+enqueue(-499584): head=0, tail=6, size=6, capacity=8
+enqueue(327): head=0, tail=7, size=7, capacity=8
+enqueue(0): head=0, tail=0, size=8, capacity=8
+dequeue() -> 5672675: head=1, tail=0, size=7, capacity=8
+dequeue() -> -38: head=2, tail=0, size=6, capacity=8
+dequeue() -> 472: head=3, tail=0, size=5, capacity=8
+dequeue() -> -136: head=4, tail=0, size=4, capacity=8
+dequeue() -> 1055007023: head=5, tail=0, size=3, capacity=8
+dequeue() -> -499584: head=6, tail=0, size=2, capacity=8
+dequeue() -> 327: head=7, tail=0, size=1, capacity=8
+dequeue() -> 0: head=0, tail=0, size=0, capacity=8
 create: head=0, tail=0, size=0, capacity=1
 enqueue(1): head=0, tail=0, size=1, capacity=1
 dequeue() -> 1: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=17
-enqueue(-44): head=0, tail=1, size=1, capacity=17
-enqueue(436): head=0, tail=2, size=2, capacity=17
-enqueue(13619): head=0, tail=3, size=3, capacity=17
-enqueue(1019): head=0, tail=4, size=4, capacity=17
-enqueue(-3238041): head=0, tail=5, size=5, capacity=17
-enqueue(-2855): head=0, tail=6, size=6, capacity=17
-enqueue(-31922): head=0, tail=7, size=7, capacity=17
-enqueue(182): head=0, tail=8, size=8, capacity=17
-enqueue(-187): head=0, tail=9, size=9, capacity=17
-enqueue(1774): head=0, tail=10, size=10, capacity=17
-enqueue(-6274): head=0, tail=11, size=11, capacity=17
-enqueue(-1055): head=0, tail=12, size=12, capacity=17
-enqueue(273354): head=0, tail=13, size=13, capacity=17
-enqueue(609807765): head=0, tail=14, size=14, capacity=17
-enqueue(1): head=0, tail=15, size=15, capacity=17
-enqueue(-906367003): head=0, tail=16, size=16, capacity=17
-enqueue(19): head=0, tail=0, size=17, capacity=17
-dequeue() -> -44: head=1, tail=0, size=16, capacity=17
-dequeue() -> 436: head=2, tail=0, size=15, capacity=17
-dequeue() -> 13619: head=3, tail=0, size=14, capacity=17
-dequeue() -> 1019: head=4, tail=0, size=13, capacity=17
-dequeue() -> -3238041: head=5, tail=0, size=12, capacity=17
-dequeue() -> -2855: head=6, tail=0, size=11, capacity=17
-dequeue() -> -31922: head=7, tail=0, size=10, capacity=17
-dequeue() -> 182: head=8, tail=0, size=9, capacity=17
-dequeue() -> -187: head=9, tail=0, size=8, capacity=17
-dequeue() -> 1774: head=10, tail=0, size=7, capacity=17
-dequeue() -> -6274: head=11, tail=0, size=6, capacity=17
-dequeue() -> -1055: head=12, tail=0, size=5, capacity=17
-dequeue() -> 273354: head=13, tail=0, size=4, capacity=17
-dequeue() -> 609807765: head=14, tail=0, size=3, capacity=17
-dequeue() -> 1: head=15, tail=0, size=2, capacity=17
-dequeue() -> -906367003: head=16, tail=0, size=1, capacity=17
-dequeue() -> 19: head=0, tail=0, size=0, capacity=17
 create: head=0, tail=0, size=0, capacity=4
-enqueue(-158341): head=0, tail=1, size=1, capacity=4
-enqueue(-9049): head=0, tail=2, size=2, capacity=4
-enqueue(24313): head=0, tail=3, size=3, capacity=4
-enqueue(-697116): head=0, tail=0, size=4, capacity=4
-dequeue() -> -158341: head=1, tail=0, size=3, capacity=4
-dequeue() -> -9049: head=2, tail=0, size=2, capacity=4
-dequeue() -> 24313: head=3, tail=0, size=1, capacity=4
-dequeue() -> -697116: head=0, tail=0, size=0, capacity=4
+enqueue(-114011465): head=0, tail=1, size=1, capacity=4
+enqueue(-150): head=0, tail=2, size=2, capacity=4
+enqueue(-5166743): head=0, tail=3, size=3, capacity=4
+enqueue(1): head=0, tail=0, size=4, capacity=4
+dequeue() -> -114011465: head=1, tail=0, size=3, capacity=4
+dequeue() -> -150: head=2, tail=0, size=2, capacity=4
+dequeue() -> -5166743: head=3, tail=0, size=1, capacity=4
+dequeue() -> 1: head=0, tail=0, size=0, capacity=4
 create: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=8
-enqueue(48): head=0, tail=1, size=1, capacity=8
-enqueue(2323): head=0, tail=2, size=2, capacity=8
-enqueue(1465): head=0, tail=3, size=3, capacity=8
-enqueue(-659): head=0, tail=4, size=4, capacity=8
-enqueue(132963): head=0, tail=5, size=5, capacity=8
-enqueue(10187): head=0, tail=6, size=6, capacity=8
-enqueue(-242455): head=0, tail=7, size=7, capacity=8
-enqueue(7): head=0, tail=0, size=8, capacity=8
-dequeue() -> 48: head=1, tail=0, size=7, capacity=8
-dequeue() -> 2323: head=2, tail=0, size=6, capacity=8
-dequeue() -> 1465: head=3, tail=0, size=5, capacity=8
-dequeue() -> -659: head=4, tail=0, size=4, capacity=8
-dequeue() -> 132963: head=5, tail=0, size=3, capacity=8
-dequeue() -> 10187: head=6, tail=0, size=2, capacity=8
-dequeue() -> -242455: head=7, tail=0, size=1, capacity=8
-dequeue() -> 7: head=0, tail=0, size=0, capacity=8
-create: head=0, tail=0, size=0, capacity=2
-enqueue(-24): head=0, tail=1, size=1, capacity=2
-enqueue(7074): head=0, tail=0, size=2, capacity=2
-dequeue() -> -24: head=1, tail=0, size=1, capacity=2
-dequeue() -> 7074: head=0, tail=0, size=0, capacity=2
+enqueue(1): head=0, tail=0, size=1, capacity=1
+dequeue() -> 1: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=1
+enqueue(0): head=0, tail=0, size=1, capacity=1
+dequeue() -> 0: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=7
-enqueue(95): head=0, tail=1, size=1, capacity=7
-enqueue(-2): head=0, tail=2, size=2, capacity=7
-enqueue(131677): head=0, tail=3, size=3, capacity=7
-enqueue(-1): head=0, tail=4, size=4, capacity=7
-enqueue(5989): head=0, tail=5, size=5, capacity=7
-enqueue(573073): head=0, tail=6, size=6, capacity=7
-enqueue(3150): head=0, tail=0, size=7, capacity=7
-dequeue() -> 95: head=1, tail=0, size=6, capacity=7
-dequeue() -> -2: head=2, tail=0, size=5, capacity=7
-dequeue() -> 131677: head=3, tail=0, size=4, capacity=7
-dequeue() -> -1: head=4, tail=0, size=3, capacity=7
-dequeue() -> 5989: head=5, tail=0, size=2, capacity=7
-dequeue() -> 573073: head=6, tail=0, size=1, capacity=7
-dequeue() -> 3150: head=0, tail=0, size=0, capacity=7
+enqueue(-139777): head=0, tail=1, size=1, capacity=7
+enqueue(1003): head=0, tail=2, size=2, capacity=7
+enqueue(109): head=0, tail=3, size=3, capacity=7
+enqueue(-11332): head=0, tail=4, size=4, capacity=7
+enqueue(-25008): head=0, tail=5, size=5, capacity=7
+enqueue(-1818959774): head=0, tail=6, size=6, capacity=7
+enqueue(-17732): head=0, tail=0, size=7, capacity=7
+dequeue() -> -139777: head=1, tail=0, size=6, capacity=7
+dequeue() -> 1003: head=2, tail=0, size=5, capacity=7
+dequeue() -> 109: head=3, tail=0, size=4, capacity=7
+dequeue() -> -11332: head=4, tail=0, size=3, capacity=7
+dequeue() -> -25008: head=5, tail=0, size=2, capacity=7
+dequeue() -> -1818959774: head=6, tail=0, size=1, capacity=7
+dequeue() -> -17732: head=0, tail=0, size=0, capacity=7
+create: head=0, tail=0, size=0, capacity=7
+enqueue(-1515139586): head=0, tail=1, size=1, capacity=7
+enqueue(-2892151): head=0, tail=2, size=2, capacity=7
+enqueue(22): head=0, tail=3, size=3, capacity=7
+enqueue(33): head=0, tail=4, size=4, capacity=7
+enqueue(885398968): head=0, tail=5, size=5, capacity=7
+enqueue(61): head=0, tail=6, size=6, capacity=7
+enqueue(-2147483648): head=0, tail=0, size=7, capacity=7
+dequeue() -> -1515139586: head=1, tail=0, size=6, capacity=7
+dequeue() -> -2892151: head=2, tail=0, size=5, capacity=7
+dequeue() -> 22: head=3, tail=0, size=4, capacity=7
+dequeue() -> 33: head=4, tail=0, size=3, capacity=7
+dequeue() -> 885398968: head=5, tail=0, size=2, capacity=7
+dequeue() -> 61: head=6, tail=0, size=1, capacity=7
+dequeue() -> -2147483648: head=0, tail=0, size=0, capacity=7
+create: head=0, tail=0, size=0, capacity=5
+enqueue(-2020007): head=0, tail=1, size=1, capacity=5
+enqueue(-649): head=0, tail=2, size=2, capacity=5
+enqueue(23): head=0, tail=3, size=3, capacity=5
+enqueue(7000): head=0, tail=4, size=4, capacity=5
+enqueue(516): head=0, tail=0, size=5, capacity=5
+dequeue() -> -2020007: head=1, tail=0, size=4, capacity=5
+dequeue() -> -649: head=2, tail=0, size=3, capacity=5
+dequeue() -> 23: head=3, tail=0, size=2, capacity=5
+dequeue() -> 7000: head=4, tail=0, size=1, capacity=5
+dequeue() -> 516: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=2
+enqueue(-1764476): head=0, tail=1, size=1, capacity=2
+enqueue(-283): head=0, tail=0, size=2, capacity=2
+dequeue() -> -1764476: head=1, tail=0, size=1, capacity=2
+dequeue() -> -283: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=1
 enqueue(-2147483648): head=0, tail=0, size=1, capacity=1
 dequeue() -> -2147483648: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=9
-enqueue(59): head=0, tail=1, size=1, capacity=9
-enqueue(-10999): head=0, tail=2, size=2, capacity=9
-enqueue(3513665): head=0, tail=3, size=3, capacity=9
-enqueue(-24): head=0, tail=4, size=4, capacity=9
-enqueue(507): head=0, tail=5, size=5, capacity=9
-enqueue(178): head=0, tail=6, size=6, capacity=9
-enqueue(-13910): head=0, tail=7, size=7, capacity=9
-enqueue(82): head=0, tail=8, size=8, capacity=9
-enqueue(28528): head=0, tail=0, size=9, capacity=9
-dequeue() -> 59: head=1, tail=0, size=8, capacity=9
-dequeue() -> -10999: head=2, tail=0, size=7, capacity=9
-dequeue() -> 3513665: head=3, tail=0, size=6, capacity=9
-dequeue() -> -24: head=4, tail=0, size=5, capacity=9
-dequeue() -> 507: head=5, tail=0, size=4, capacity=9
-dequeue() -> 178: head=6, tail=0, size=3, capacity=9
-dequeue() -> -13910: head=7, tail=0, size=2, capacity=9
-dequeue() -> 82: head=8, tail=0, size=1, capacity=9
-dequeue() -> 28528: head=0, tail=0, size=0, capacity=9
 create: head=0, tail=0, size=0, capacity=3
-enqueue(-196): head=0, tail=1, size=1, capacity=3
-enqueue(138624): head=0, tail=2, size=2, capacity=3
-enqueue(-3744894): head=0, tail=0, size=3, capacity=3
-dequeue() -> -196: head=1, tail=0, size=2, capacity=3
-dequeue() -> 138624: head=2, tail=0, size=1, capacity=3
-dequeue() -> -3744894: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=7
-enqueue(392240): head=0, tail=1, size=1, capacity=7
-enqueue(61): head=0, tail=2, size=2, capacity=7
-enqueue(131655): head=0, tail=3, size=3, capacity=7
-enqueue(16001): head=0, tail=4, size=4, capacity=7
-enqueue(-121014): head=0, tail=5, size=5, capacity=7
-enqueue(313195253): head=0, tail=6, size=6, capacity=7
-enqueue(762121): head=0, tail=0, size=7, capacity=7
-dequeue() -> 392240: head=1, tail=0, size=6, capacity=7
-dequeue() -> 61: head=2, tail=0, size=5, capacity=7
-dequeue() -> 131655: head=3, tail=0, size=4, capacity=7
-dequeue() -> 16001: head=4, tail=0, size=3, capacity=7
-dequeue() -> -121014: head=5, tail=0, size=2, capacity=7
-dequeue() -> 313195253: head=6, tail=0, size=1, capacity=7
-dequeue() -> 762121: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=1
-enqueue(-2): head=0, tail=0, size=1, capacity=1
-dequeue() -> -2: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=5
-enqueue(85962): head=0, tail=1, size=1, capacity=5
-enqueue(-627): head=0, tail=2, size=2, capacity=5
-enqueue(112): head=0, tail=3, size=3, capacity=5
-enqueue(-402890523): head=0, tail=4, size=4, capacity=5
-enqueue(419444246): head=0, tail=0, size=5, capacity=5
-dequeue() -> 85962: head=1, tail=0, size=4, capacity=5
-dequeue() -> -627: head=2, tail=0, size=3, capacity=5
-dequeue() -> 112: head=3, tail=0, size=2, capacity=5
-dequeue() -> -402890523: head=4, tail=0, size=1, capacity=5
-dequeue() -> 419444246: head=0, tail=0, size=0, capacity=5
-create: head=0, tail=0, size=0, capacity=7
-enqueue(-2141038): head=0, tail=1, size=1, capacity=7
-enqueue(-460): head=0, tail=2, size=2, capacity=7
-enqueue(-496304651): head=0, tail=3, size=3, capacity=7
-enqueue(-6): head=0, tail=4, size=4, capacity=7
-enqueue(70): head=0, tail=5, size=5, capacity=7
-enqueue(8197): head=0, tail=6, size=6, capacity=7
-enqueue(175): head=0, tail=0, size=7, capacity=7
-dequeue() -> -2141038: head=1, tail=0, size=6, capacity=7
-dequeue() -> -460: head=2, tail=0, size=5, capacity=7
-dequeue() -> -496304651: head=3, tail=0, size=4, capacity=7
-dequeue() -> -6: head=4, tail=0, size=3, capacity=7
-dequeue() -> 70: head=5, tail=0, size=2, capacity=7
-dequeue() -> 8197: head=6, tail=0, size=1, capacity=7
-dequeue() -> 175: head=0, tail=0, size=0, capacity=7
-create: head=0, tail=0, size=0, capacity=1
-enqueue(820): head=0, tail=0, size=1, capacity=1
-dequeue() -> 820: head=0, tail=0, size=0, capacity=1
+enqueue(5884): head=0, tail=1, size=1, capacity=3
+enqueue(763641): head=0, tail=2, size=2, capacity=3
+enqueue(330): head=0, tail=0, size=3, capacity=3
+dequeue() -> 5884: head=1, tail=0, size=2, capacity=3
+dequeue() -> 763641: head=2, tail=0, size=1, capacity=3
+dequeue() -> 330: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=6
-enqueue(-2059782670): head=0, tail=1, size=1, capacity=6
-enqueue(466): head=0, tail=2, size=2, capacity=6
-enqueue(1965663428): head=0, tail=3, size=3, capacity=6
-enqueue(-4): head=0, tail=4, size=4, capacity=6
-enqueue(150130): head=0, tail=5, size=5, capacity=6
-enqueue(-43408456): head=0, tail=0, size=6, capacity=6
-dequeue() -> -2059782670: head=1, tail=0, size=5, capacity=6
-dequeue() -> 466: head=2, tail=0, size=4, capacity=6
-dequeue() -> 1965663428: head=3, tail=0, size=3, capacity=6
-dequeue() -> -4: head=4, tail=0, size=2, capacity=6
-dequeue() -> 150130: head=5, tail=0, size=1, capacity=6
-dequeue() -> -43408456: head=0, tail=0, size=0, capacity=6
-create: head=0, tail=0, size=0, capacity=2
-enqueue(-133312): head=0, tail=1, size=1, capacity=2
-enqueue(-24): head=0, tail=0, size=2, capacity=2
-dequeue() -> -133312: head=1, tail=0, size=1, capacity=2
-dequeue() -> -24: head=0, tail=0, size=0, capacity=2
-create: head=0, tail=0, size=0, capacity=4
-enqueue(4521221): head=0, tail=1, size=1, capacity=4
-enqueue(8): head=0, tail=2, size=2, capacity=4
-enqueue(261): head=0, tail=3, size=3, capacity=4
-enqueue(13): head=0, tail=0, size=4, capacity=4
-dequeue() -> 4521221: head=1, tail=0, size=3, capacity=4
-dequeue() -> 8: head=2, tail=0, size=2, capacity=4
-dequeue() -> 261: head=3, tail=0, size=1, capacity=4
-dequeue() -> 13: head=0, tail=0, size=0, capacity=4
-create: head=0, tail=0, size=0, capacity=3
-enqueue(-5211): head=0, tail=1, size=1, capacity=3
-enqueue(3682): head=0, tail=2, size=2, capacity=3
-enqueue(-7): head=0, tail=0, size=3, capacity=3
-dequeue() -> -5211: head=1, tail=0, size=2, capacity=3
-dequeue() -> 3682: head=2, tail=0, size=1, capacity=3
-dequeue() -> -7: head=0, tail=0, size=0, capacity=3
-create: head=0, tail=0, size=0, capacity=5
-enqueue(-61): head=0, tail=1, size=1, capacity=5
-enqueue(-523764): head=0, tail=2, size=2, capacity=5
-enqueue(2): head=0, tail=3, size=3, capacity=5
-enqueue(2746): head=0, tail=4, size=4, capacity=5
-enqueue(2): head=0, tail=0, size=5, capacity=5
-dequeue() -> -61: head=1, tail=0, size=4, capacity=5
-dequeue() -> -523764: head=2, tail=0, size=3, capacity=5
-dequeue() -> 2: head=3, tail=0, size=2, capacity=5
-dequeue() -> 2746: head=4, tail=0, size=1, capacity=5
-dequeue() -> 2: head=0, tail=0, size=0, capacity=5
+enqueue(-2147483648): head=0, tail=1, size=1, capacity=6
+enqueue(1158): head=0, tail=2, size=2, capacity=6
+enqueue(19): head=0, tail=3, size=3, capacity=6
+enqueue(6102): head=0, tail=4, size=4, capacity=6
+enqueue(-24713): head=0, tail=5, size=5, capacity=6
+enqueue(14284): head=0, tail=0, size=6, capacity=6
+dequeue() -> -2147483648: head=1, tail=0, size=5, capacity=6
+dequeue() -> 1158: head=2, tail=0, size=4, capacity=6
+dequeue() -> 19: head=3, tail=0, size=3, capacity=6
+dequeue() -> 6102: head=4, tail=0, size=2, capacity=6
+dequeue() -> -24713: head=5, tail=0, size=1, capacity=6
+dequeue() -> 14284: head=0, tail=0, size=0, capacity=6
 create: head=0, tail=0, size=0, capacity=1
 enqueue(2147483647): head=0, tail=0, size=1, capacity=1
 dequeue() -> 2147483647: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=1
+enqueue(-51358): head=0, tail=0, size=1, capacity=1
+dequeue() -> -51358: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=6
+enqueue(-3894423): head=0, tail=1, size=1, capacity=6
+enqueue(-672): head=0, tail=2, size=2, capacity=6
+enqueue(-374069): head=0, tail=3, size=3, capacity=6
+enqueue(134425): head=0, tail=4, size=4, capacity=6
+enqueue(-16): head=0, tail=5, size=5, capacity=6
+enqueue(-1524): head=0, tail=0, size=6, capacity=6
+dequeue() -> -3894423: head=1, tail=0, size=5, capacity=6
+dequeue() -> -672: head=2, tail=0, size=4, capacity=6
+dequeue() -> -374069: head=3, tail=0, size=3, capacity=6
+dequeue() -> 134425: head=4, tail=0, size=2, capacity=6
+dequeue() -> -16: head=5, tail=0, size=1, capacity=6
+dequeue() -> -1524: head=0, tail=0, size=0, capacity=6
 create: head=0, tail=0, size=0, capacity=3
-enqueue(0): head=0, tail=1, size=1, capacity=3
-enqueue(3174903): head=0, tail=2, size=2, capacity=3
-enqueue(2147483646): head=0, tail=0, size=3, capacity=3
-dequeue() -> 0: head=1, tail=0, size=2, capacity=3
-dequeue() -> 3174903: head=2, tail=0, size=1, capacity=3
-dequeue() -> 2147483646: head=0, tail=0, size=0, capacity=3
+enqueue(1): head=0, tail=1, size=1, capacity=3
+enqueue(-733776): head=0, tail=2, size=2, capacity=3
+enqueue(-884322): head=0, tail=0, size=3, capacity=3
+dequeue() -> 1: head=1, tail=0, size=2, capacity=3
+dequeue() -> -733776: head=2, tail=0, size=1, capacity=3
+dequeue() -> -884322: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=1
-enqueue(0): head=0, tail=0, size=1, capacity=1
-dequeue() -> 0: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=6
+enqueue(-24): head=0, tail=1, size=1, capacity=6
+enqueue(-99): head=0, tail=2, size=2, capacity=6
+enqueue(-67): head=0, tail=3, size=3, capacity=6
+enqueue(-1827): head=0, tail=4, size=4, capacity=6
+enqueue(6): head=0, tail=5, size=5, capacity=6
+enqueue(-54250): head=0, tail=0, size=6, capacity=6
+dequeue() -> -24: head=1, tail=0, size=5, capacity=6
+dequeue() -> -99: head=2, tail=0, size=4, capacity=6
+dequeue() -> -67: head=3, tail=0, size=3, capacity=6
+dequeue() -> -1827: head=4, tail=0, size=2, capacity=6
+dequeue() -> 6: head=5, tail=0, size=1, capacity=6
+dequeue() -> -54250: head=0, tail=0, size=0, capacity=6
 create: head=0, tail=0, size=0, capacity=1
 enqueue(-2147483647): head=0, tail=0, size=1, capacity=1
 dequeue() -> -2147483647: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=5
+enqueue(277): head=0, tail=1, size=1, capacity=5
+enqueue(4288204): head=0, tail=2, size=2, capacity=5
+enqueue(-5611): head=0, tail=3, size=3, capacity=5
+enqueue(-39): head=0, tail=4, size=4, capacity=5
+enqueue(-20): head=0, tail=0, size=5, capacity=5
+dequeue() -> 277: head=1, tail=0, size=4, capacity=5
+dequeue() -> 4288204: head=2, tail=0, size=3, capacity=5
+dequeue() -> -5611: head=3, tail=0, size=2, capacity=5
+dequeue() -> -39: head=4, tail=0, size=1, capacity=5
+dequeue() -> -20: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=2
+enqueue(-4497390): head=0, tail=1, size=1, capacity=2
+enqueue(-136119): head=0, tail=0, size=2, capacity=2
+dequeue() -> -4497390: head=1, tail=0, size=1, capacity=2
+dequeue() -> -136119: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=3
+enqueue(1): head=0, tail=1, size=1, capacity=3
+enqueue(1173882): head=0, tail=2, size=2, capacity=3
+enqueue(-209): head=0, tail=0, size=3, capacity=3
+dequeue() -> 1: head=1, tail=0, size=2, capacity=3
+dequeue() -> 1173882: head=2, tail=0, size=1, capacity=3
+dequeue() -> -209: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-8): head=0, tail=1, size=1, capacity=3
+enqueue(4): head=0, tail=2, size=2, capacity=3
+enqueue(-9741): head=0, tail=0, size=3, capacity=3
+dequeue() -> -8: head=1, tail=0, size=2, capacity=3
+dequeue() -> 4: head=2, tail=0, size=1, capacity=3
+dequeue() -> -9741: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=10
+enqueue(-164508): head=0, tail=1, size=1, capacity=10
+enqueue(-3075259): head=0, tail=2, size=2, capacity=10
+enqueue(-2135728793): head=0, tail=3, size=3, capacity=10
+enqueue(27): head=0, tail=4, size=4, capacity=10
+enqueue(6): head=0, tail=5, size=5, capacity=10
+enqueue(-180): head=0, tail=6, size=6, capacity=10
+enqueue(289905): head=0, tail=7, size=7, capacity=10
+enqueue(72): head=0, tail=8, size=8, capacity=10
+enqueue(-30790): head=0, tail=9, size=9, capacity=10
+enqueue(-8): head=0, tail=0, size=10, capacity=10
+dequeue() -> -164508: head=1, tail=0, size=9, capacity=10
+dequeue() -> -3075259: head=2, tail=0, size=8, capacity=10
+dequeue() -> -2135728793: head=3, tail=0, size=7, capacity=10
+dequeue() -> 27: head=4, tail=0, size=6, capacity=10
+dequeue() -> 6: head=5, tail=0, size=5, capacity=10
+dequeue() -> -180: head=6, tail=0, size=4, capacity=10
+dequeue() -> 289905: head=7, tail=0, size=3, capacity=10
+dequeue() -> 72: head=8, tail=0, size=2, capacity=10
+dequeue() -> -30790: head=9, tail=0, size=1, capacity=10
+dequeue() -> -8: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=17
+enqueue(-1): head=0, tail=1, size=1, capacity=17
+enqueue(-5986): head=0, tail=2, size=2, capacity=17
+enqueue(13234): head=0, tail=3, size=3, capacity=17
+enqueue(-12017): head=0, tail=4, size=4, capacity=17
+enqueue(545242): head=0, tail=5, size=5, capacity=17
+enqueue(-15): head=0, tail=6, size=6, capacity=17
+enqueue(-1339): head=0, tail=7, size=7, capacity=17
+enqueue(-550385): head=0, tail=8, size=8, capacity=17
+enqueue(-142): head=0, tail=9, size=9, capacity=17
+enqueue(-139): head=0, tail=10, size=10, capacity=17
+enqueue(120671): head=0, tail=11, size=11, capacity=17
+enqueue(1807): head=0, tail=12, size=12, capacity=17
+enqueue(-1068581519): head=0, tail=13, size=13, capacity=17
+enqueue(-22157): head=0, tail=14, size=14, capacity=17
+enqueue(2): head=0, tail=15, size=15, capacity=17
+enqueue(-34): head=0, tail=16, size=16, capacity=17
+enqueue(5038): head=0, tail=0, size=17, capacity=17
+dequeue() -> -1: head=1, tail=0, size=16, capacity=17
+dequeue() -> -5986: head=2, tail=0, size=15, capacity=17
+dequeue() -> 13234: head=3, tail=0, size=14, capacity=17
+dequeue() -> -12017: head=4, tail=0, size=13, capacity=17
+dequeue() -> 545242: head=5, tail=0, size=12, capacity=17
+dequeue() -> -15: head=6, tail=0, size=11, capacity=17
+dequeue() -> -1339: head=7, tail=0, size=10, capacity=17
+dequeue() -> -550385: head=8, tail=0, size=9, capacity=17
+dequeue() -> -142: head=9, tail=0, size=8, capacity=17
+dequeue() -> -139: head=10, tail=0, size=7, capacity=17
+dequeue() -> 120671: head=11, tail=0, size=6, capacity=17
+dequeue() -> 1807: head=12, tail=0, size=5, capacity=17
+dequeue() -> -1068581519: head=13, tail=0, size=4, capacity=17
+dequeue() -> -22157: head=14, tail=0, size=3, capacity=17
+dequeue() -> 2: head=15, tail=0, size=2, capacity=17
+dequeue() -> -34: head=16, tail=0, size=1, capacity=17
+dequeue() -> 5038: head=0, tail=0, size=0, capacity=17
+create: head=0, tail=0, size=0, capacity=2
+enqueue(3902): head=0, tail=1, size=1, capacity=2
+enqueue(-664): head=0, tail=0, size=2, capacity=2
+dequeue() -> 3902: head=1, tail=0, size=1, capacity=2
+dequeue() -> -664: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-1): head=0, tail=1, size=1, capacity=3
+enqueue(-1): head=0, tail=2, size=2, capacity=3
+enqueue(-1): head=0, tail=0, size=3, capacity=3
+dequeue() -> -1: head=1, tail=0, size=2, capacity=3
+dequeue() -> -1: head=2, tail=0, size=1, capacity=3
+dequeue() -> -1: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=1
+enqueue(2147483647): head=0, tail=0, size=1, capacity=1
+dequeue() -> 2147483647: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=1
+enqueue(0): head=0, tail=0, size=1, capacity=1
+dequeue() -> 0: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=5
+enqueue(211972): head=0, tail=1, size=1, capacity=5
+enqueue(5): head=0, tail=2, size=2, capacity=5
+enqueue(1408939): head=0, tail=3, size=3, capacity=5
+enqueue(-59050): head=0, tail=4, size=4, capacity=5
+enqueue(14): head=0, tail=0, size=5, capacity=5
+dequeue() -> 211972: head=1, tail=0, size=4, capacity=5
+dequeue() -> 5: head=2, tail=0, size=3, capacity=5
+dequeue() -> 1408939: head=3, tail=0, size=2, capacity=5
+dequeue() -> -59050: head=4, tail=0, size=1, capacity=5
+dequeue() -> 14: head=0, tail=0, size=0, capacity=5
+create: head=0, tail=0, size=0, capacity=2
+enqueue(-207): head=0, tail=1, size=1, capacity=2
+enqueue(3653): head=0, tail=0, size=2, capacity=2
+dequeue() -> -207: head=1, tail=0, size=1, capacity=2
+dequeue() -> 3653: head=0, tail=0, size=0, capacity=2
+create: head=0, tail=0, size=0, capacity=1
+create: head=0, tail=0, size=0, capacity=48
+enqueue(-113720): head=0, tail=1, size=1, capacity=48
+enqueue(-83800): head=0, tail=2, size=2, capacity=48
+enqueue(-259): head=0, tail=3, size=3, capacity=48
+enqueue(-509996): head=0, tail=4, size=4, capacity=48
+enqueue(5291): head=0, tail=5, size=5, capacity=48
+enqueue(-2147483647): head=0, tail=6, size=6, capacity=48
+enqueue(2147483647): head=0, tail=7, size=7, capacity=48
+enqueue(209): head=0, tail=8, size=8, capacity=48
+enqueue(255154): head=0, tail=9, size=9, capacity=48
+enqueue(-55592): head=0, tail=10, size=10, capacity=48
+enqueue(2813083): head=0, tail=11, size=11, capacity=48
+enqueue(2147483647): head=0, tail=12, size=12, capacity=48
+enqueue(5920182): head=0, tail=13, size=13, capacity=48
+enqueue(301945): head=0, tail=14, size=14, capacity=48
+enqueue(-653079): head=0, tail=15, size=15, capacity=48
+enqueue(1): head=0, tail=16, size=16, capacity=48
+enqueue(11235): head=0, tail=17, size=17, capacity=48
+enqueue(34): head=0, tail=18, size=18, capacity=48
+enqueue(48): head=0, tail=19, size=19, capacity=48
+enqueue(2): head=0, tail=20, size=20, capacity=48
+enqueue(191): head=0, tail=21, size=21, capacity=48
+enqueue(-23): head=0, tail=22, size=22, capacity=48
+enqueue(1654): head=0, tail=23, size=23, capacity=48
+enqueue(1532724402): head=0, tail=24, size=24, capacity=48
+enqueue(-37715): head=0, tail=25, size=25, capacity=48
+enqueue(66): head=0, tail=26, size=26, capacity=48
+enqueue(3768): head=0, tail=27, size=27, capacity=48
+enqueue(18114): head=0, tail=28, size=28, capacity=48
+enqueue(-2147483647): head=0, tail=29, size=29, capacity=48
+enqueue(5608): head=0, tail=30, size=30, capacity=48
+enqueue(-753784): head=0, tail=31, size=31, capacity=48
+enqueue(-11978): head=0, tail=32, size=32, capacity=48
+enqueue(-12): head=0, tail=33, size=33, capacity=48
+enqueue(11412): head=0, tail=34, size=34, capacity=48
+enqueue(1): head=0, tail=35, size=35, capacity=48
+enqueue(1212345): head=0, tail=36, size=36, capacity=48
+enqueue(5317): head=0, tail=37, size=37, capacity=48
+enqueue(911680): head=0, tail=38, size=38, capacity=48
+enqueue(8): head=0, tail=39, size=39, capacity=48
+enqueue(-325): head=0, tail=40, size=40, capacity=48
+enqueue(-1017): head=0, tail=41, size=41, capacity=48
+enqueue(-5252710): head=0, tail=42, size=42, capacity=48
+enqueue(-41753): head=0, tail=43, size=43, capacity=48
+enqueue(-2147483647): head=0, tail=44, size=44, capacity=48
+enqueue(84): head=0, tail=45, size=45, capacity=48
+enqueue(2): head=0, tail=46, size=46, capacity=48
+enqueue(-2): head=0, tail=47, size=47, capacity=48
+enqueue(2120744): head=0, tail=0, size=48, capacity=48
+dequeue() -> -113720: head=1, tail=0, size=47, capacity=48
+dequeue() -> -83800: head=2, tail=0, size=46, capacity=48
+dequeue() -> -259: head=3, tail=0, size=45, capacity=48
+dequeue() -> -509996: head=4, tail=0, size=44, capacity=48
+dequeue() -> 5291: head=5, tail=0, size=43, capacity=48
+dequeue() -> -2147483647: head=6, tail=0, size=42, capacity=48
+dequeue() -> 2147483647: head=7, tail=0, size=41, capacity=48
+dequeue() -> 209: head=8, tail=0, size=40, capacity=48
+dequeue() -> 255154: head=9, tail=0, size=39, capacity=48
+dequeue() -> -55592: head=10, tail=0, size=38, capacity=48
+dequeue() -> 2813083: head=11, tail=0, size=37, capacity=48
+dequeue() -> 2147483647: head=12, tail=0, size=36, capacity=48
+dequeue() -> 5920182: head=13, tail=0, size=35, capacity=48
+dequeue() -> 301945: head=14, tail=0, size=34, capacity=48
+dequeue() -> -653079: head=15, tail=0, size=33, capacity=48
+dequeue() -> 1: head=16, tail=0, size=32, capacity=48
+dequeue() -> 11235: head=17, tail=0, size=31, capacity=48
+dequeue() -> 34: head=18, tail=0, size=30, capacity=48
+dequeue() -> 48: head=19, tail=0, size=29, capacity=48
+dequeue() -> 2: head=20, tail=0, size=28, capacity=48
+dequeue() -> 191: head=21, tail=0, size=27, capacity=48
+dequeue() -> -23: head=22, tail=0, size=26, capacity=48
+dequeue() -> 1654: head=23, tail=0, size=25, capacity=48
+dequeue() -> 1532724402: head=24, tail=0, size=24, capacity=48
+dequeue() -> -37715: head=25, tail=0, size=23, capacity=48
+dequeue() -> 66: head=26, tail=0, size=22, capacity=48
+dequeue() -> 3768: head=27, tail=0, size=21, capacity=48
+dequeue() -> 18114: head=28, tail=0, size=20, capacity=48
+dequeue() -> -2147483647: head=29, tail=0, size=19, capacity=48
+dequeue() -> 5608: head=30, tail=0, size=18, capacity=48
+dequeue() -> -753784: head=31, tail=0, size=17, capacity=48
+dequeue() -> -11978: head=32, tail=0, size=16, capacity=48
+dequeue() -> -12: head=33, tail=0, size=15, capacity=48
+dequeue() -> 11412: head=34, tail=0, size=14, capacity=48
+dequeue() -> 1: head=35, tail=0, size=13, capacity=48
+dequeue() -> 1212345: head=36, tail=0, size=12, capacity=48
+dequeue() -> 5317: head=37, tail=0, size=11, capacity=48
+dequeue() -> 911680: head=38, tail=0, size=10, capacity=48
+dequeue() -> 8: head=39, tail=0, size=9, capacity=48
+dequeue() -> -325: head=40, tail=0, size=8, capacity=48
+dequeue() -> -1017: head=41, tail=0, size=7, capacity=48
+dequeue() -> -5252710: head=42, tail=0, size=6, capacity=48
+dequeue() -> -41753: head=43, tail=0, size=5, capacity=48
+dequeue() -> -2147483647: head=44, tail=0, size=4, capacity=48
+dequeue() -> 84: head=45, tail=0, size=3, capacity=48
+dequeue() -> 2: head=46, tail=0, size=2, capacity=48
+dequeue() -> -2: head=47, tail=0, size=1, capacity=48
+dequeue() -> 2120744: head=0, tail=0, size=0, capacity=48
+create: head=0, tail=0, size=0, capacity=10
+enqueue(-15): head=0, tail=1, size=1, capacity=10
+enqueue(-3581): head=0, tail=2, size=2, capacity=10
+enqueue(-2483): head=0, tail=3, size=3, capacity=10
+enqueue(71): head=0, tail=4, size=4, capacity=10
+enqueue(-146178): head=0, tail=5, size=5, capacity=10
+enqueue(1001529304): head=0, tail=6, size=6, capacity=10
+enqueue(-142789): head=0, tail=7, size=7, capacity=10
+enqueue(7): head=0, tail=8, size=8, capacity=10
+enqueue(-1): head=0, tail=9, size=9, capacity=10
+enqueue(60): head=0, tail=0, size=10, capacity=10
+dequeue() -> -15: head=1, tail=0, size=9, capacity=10
+dequeue() -> -3581: head=2, tail=0, size=8, capacity=10
+dequeue() -> -2483: head=3, tail=0, size=7, capacity=10
+dequeue() -> 71: head=4, tail=0, size=6, capacity=10
+dequeue() -> -146178: head=5, tail=0, size=5, capacity=10
+dequeue() -> 1001529304: head=6, tail=0, size=4, capacity=10
+dequeue() -> -142789: head=7, tail=0, size=3, capacity=10
+dequeue() -> 7: head=8, tail=0, size=2, capacity=10
+dequeue() -> -1: head=9, tail=0, size=1, capacity=10
+dequeue() -> 60: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=6
+enqueue(14902): head=0, tail=1, size=1, capacity=6
+enqueue(0): head=0, tail=2, size=2, capacity=6
+enqueue(-2147483647): head=0, tail=3, size=3, capacity=6
+enqueue(5392): head=0, tail=4, size=4, capacity=6
+enqueue(1): head=0, tail=5, size=5, capacity=6
+enqueue(52): head=0, tail=0, size=6, capacity=6
+dequeue() -> 14902: head=1, tail=0, size=5, capacity=6
+dequeue() -> 0: head=2, tail=0, size=4, capacity=6
+dequeue() -> -2147483647: head=3, tail=0, size=3, capacity=6
+dequeue() -> 5392: head=4, tail=0, size=2, capacity=6
+dequeue() -> 1: head=5, tail=0, size=1, capacity=6
+dequeue() -> 52: head=0, tail=0, size=0, capacity=6
+create: head=0, tail=0, size=0, capacity=8
+enqueue(4): head=0, tail=1, size=1, capacity=8
+enqueue(-480488438): head=0, tail=2, size=2, capacity=8
+enqueue(-4960): head=0, tail=3, size=3, capacity=8
+enqueue(29): head=0, tail=4, size=4, capacity=8
+enqueue(-55945): head=0, tail=5, size=5, capacity=8
+enqueue(-715): head=0, tail=6, size=6, capacity=8
+enqueue(175): head=0, tail=7, size=7, capacity=8
+enqueue(-19403): head=0, tail=0, size=8, capacity=8
+dequeue() -> 4: head=1, tail=0, size=7, capacity=8
+dequeue() -> -480488438: head=2, tail=0, size=6, capacity=8
+dequeue() -> -4960: head=3, tail=0, size=5, capacity=8
+dequeue() -> 29: head=4, tail=0, size=4, capacity=8
+dequeue() -> -55945: head=5, tail=0, size=3, capacity=8
+dequeue() -> -715: head=6, tail=0, size=2, capacity=8
+dequeue() -> 175: head=7, tail=0, size=1, capacity=8
+dequeue() -> -19403: head=0, tail=0, size=0, capacity=8
 create: head=0, tail=0, size=0, capacity=1
 enqueue(2147483647): head=0, tail=0, size=1, capacity=1
 dequeue() -> 2147483647: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=31
-enqueue(1986716551): head=0, tail=1, size=1, capacity=31
-enqueue(58422): head=0, tail=2, size=2, capacity=31
-enqueue(-576): head=0, tail=3, size=3, capacity=31
-enqueue(112): head=0, tail=4, size=4, capacity=31
-enqueue(10846): head=0, tail=5, size=5, capacity=31
-enqueue(36): head=0, tail=6, size=6, capacity=31
-enqueue(-654647): head=0, tail=7, size=7, capacity=31
-enqueue(-46): head=0, tail=8, size=8, capacity=31
-enqueue(121811): head=0, tail=9, size=9, capacity=31
-enqueue(5): head=0, tail=10, size=10, capacity=31
-enqueue(-417): head=0, tail=11, size=11, capacity=31
-enqueue(-2706401): head=0, tail=12, size=12, capacity=31
-enqueue(-2274516): head=0, tail=13, size=13, capacity=31
-enqueue(-6445): head=0, tail=14, size=14, capacity=31
-enqueue(237): head=0, tail=15, size=15, capacity=31
-enqueue(-19): head=0, tail=16, size=16, capacity=31
-enqueue(-3948): head=0, tail=17, size=17, capacity=31
-enqueue(24937): head=0, tail=18, size=18, capacity=31
-enqueue(-136): head=0, tail=19, size=19, capacity=31
-enqueue(-1): head=0, tail=20, size=20, capacity=31
-enqueue(-2147483647): head=0, tail=21, size=21, capacity=31
-enqueue(-74105): head=0, tail=22, size=22, capacity=31
-enqueue(2147483646): head=0, tail=23, size=23, capacity=31
-enqueue(14941): head=0, tail=24, size=24, capacity=31
-enqueue(4217309): head=0, tail=25, size=25, capacity=31
-enqueue(115887): head=0, tail=26, size=26, capacity=31
-enqueue(172): head=0, tail=27, size=27, capacity=31
-enqueue(64063): head=0, tail=28, size=28, capacity=31
-enqueue(-70): head=0, tail=29, size=29, capacity=31
-enqueue(126): head=0, tail=30, size=30, capacity=31
-enqueue(-765879283): head=0, tail=0, size=31, capacity=31
-dequeue() -> 1986716551: head=1, tail=0, size=30, capacity=31
-dequeue() -> 58422: head=2, tail=0, size=29, capacity=31
-dequeue() -> -576: head=3, tail=0, size=28, capacity=31
-dequeue() -> 112: head=4, tail=0, size=27, capacity=31
-dequeue() -> 10846: head=5, tail=0, size=26, capacity=31
-dequeue() -> 36: head=6, tail=0, size=25, capacity=31
-dequeue() -> -654647: head=7, tail=0, size=24, capacity=31
-dequeue() -> -46: head=8, tail=0, size=23, capacity=31
-dequeue() -> 121811: head=9, tail=0, size=22, capacity=31
-dequeue() -> 5: head=10, tail=0, size=21, capacity=31
-dequeue() -> -417: head=11, tail=0, size=20, capacity=31
-dequeue() -> -2706401: head=12, tail=0, size=19, capacity=31
-dequeue() -> -2274516: head=13, tail=0, size=18, capacity=31
-dequeue() -> -6445: head=14, tail=0, size=17, capacity=31
-dequeue() -> 237: head=15, tail=0, size=16, capacity=31
-dequeue() -> -19: head=16, tail=0, size=15, capacity=31
-dequeue() -> -3948: head=17, tail=0, size=14, capacity=31
-dequeue() -> 24937: head=18, tail=0, size=13, capacity=31
-dequeue() -> -136: head=19, tail=0, size=12, capacity=31
-dequeue() -> -1: head=20, tail=0, size=11, capacity=31
-dequeue() -> -2147483647: head=21, tail=0, size=10, capacity=31
-dequeue() -> -74105: head=22, tail=0, size=9, capacity=31
-dequeue() -> 2147483646: head=23, tail=0, size=8, capacity=31
-dequeue() -> 14941: head=24, tail=0, size=7, capacity=31
-dequeue() -> 4217309: head=25, tail=0, size=6, capacity=31
-dequeue() -> 115887: head=26, tail=0, size=5, capacity=31
-dequeue() -> 172: head=27, tail=0, size=4, capacity=31
-dequeue() -> 64063: head=28, tail=0, size=3, capacity=31
-dequeue() -> -70: head=29, tail=0, size=2, capacity=31
-dequeue() -> 126: head=30, tail=0, size=1, capacity=31
-dequeue() -> -765879283: head=0, tail=0, size=0, capacity=31
-create: head=0, tail=0, size=0, capacity=7
-enqueue(4969): head=0, tail=1, size=1, capacity=7
-enqueue(-971876): head=0, tail=2, size=2, capacity=7
-enqueue(1651241): head=0, tail=3, size=3, capacity=7
-enqueue(-944): head=0, tail=4, size=4, capacity=7
-enqueue(-12995): head=0, tail=5, size=5, capacity=7
-enqueue(77): head=0, tail=6, size=6, capacity=7
-enqueue(-886678): head=0, tail=0, size=7, capacity=7
-dequeue() -> 4969: head=1, tail=0, size=6, capacity=7
-dequeue() -> -971876: head=2, tail=0, size=5, capacity=7
-dequeue() -> 1651241: head=3, tail=0, size=4, capacity=7
-dequeue() -> -944: head=4, tail=0, size=3, capacity=7
-dequeue() -> -12995: head=5, tail=0, size=2, capacity=7
-dequeue() -> 77: head=6, tail=0, size=1, capacity=7
-dequeue() -> -886678: head=0, tail=0, size=0, capacity=7
+enqueue(-1464964582): head=0, tail=1, size=1, capacity=31
+enqueue(-438): head=0, tail=2, size=2, capacity=31
+enqueue(-59): head=0, tail=3, size=3, capacity=31
+enqueue(593): head=0, tail=4, size=4, capacity=31
+enqueue(-32094): head=0, tail=5, size=5, capacity=31
+enqueue(-2459): head=0, tail=6, size=6, capacity=31
+enqueue(-20): head=0, tail=7, size=7, capacity=31
+enqueue(604231): head=0, tail=8, size=8, capacity=31
+enqueue(39218): head=0, tail=9, size=9, capacity=31
+enqueue(4398): head=0, tail=10, size=10, capacity=31
+enqueue(-42676): head=0, tail=11, size=11, capacity=31
+enqueue(-581): head=0, tail=12, size=12, capacity=31
+enqueue(1615754797): head=0, tail=13, size=13, capacity=31
+enqueue(-2): head=0, tail=14, size=14, capacity=31
+enqueue(6): head=0, tail=15, size=15, capacity=31
+enqueue(1580319465): head=0, tail=16, size=16, capacity=31
+enqueue(-34470): head=0, tail=17, size=17, capacity=31
+enqueue(87): head=0, tail=18, size=18, capacity=31
+enqueue(-2147483647): head=0, tail=19, size=19, capacity=31
+enqueue(4274976): head=0, tail=20, size=20, capacity=31
+enqueue(16): head=0, tail=21, size=21, capacity=31
+enqueue(1805): head=0, tail=22, size=22, capacity=31
+enqueue(900): head=0, tail=23, size=23, capacity=31
+enqueue(657): head=0, tail=24, size=24, capacity=31
+enqueue(-5742868): head=0, tail=25, size=25, capacity=31
+enqueue(0): head=0, tail=26, size=26, capacity=31
+enqueue(-1450): head=0, tail=27, size=27, capacity=31
+enqueue(3490): head=0, tail=28, size=28, capacity=31
+enqueue(251314): head=0, tail=29, size=29, capacity=31
+enqueue(-71): head=0, tail=30, size=30, capacity=31
+enqueue(-10): head=0, tail=0, size=31, capacity=31
+dequeue() -> -1464964582: head=1, tail=0, size=30, capacity=31
+dequeue() -> -438: head=2, tail=0, size=29, capacity=31
+dequeue() -> -59: head=3, tail=0, size=28, capacity=31
+dequeue() -> 593: head=4, tail=0, size=27, capacity=31
+dequeue() -> -32094: head=5, tail=0, size=26, capacity=31
+dequeue() -> -2459: head=6, tail=0, size=25, capacity=31
+dequeue() -> -20: head=7, tail=0, size=24, capacity=31
+dequeue() -> 604231: head=8, tail=0, size=23, capacity=31
+dequeue() -> 39218: head=9, tail=0, size=22, capacity=31
+dequeue() -> 4398: head=10, tail=0, size=21, capacity=31
+dequeue() -> -42676: head=11, tail=0, size=20, capacity=31
+dequeue() -> -581: head=12, tail=0, size=19, capacity=31
+dequeue() -> 1615754797: head=13, tail=0, size=18, capacity=31
+dequeue() -> -2: head=14, tail=0, size=17, capacity=31
+dequeue() -> 6: head=15, tail=0, size=16, capacity=31
+dequeue() -> 1580319465: head=16, tail=0, size=15, capacity=31
+dequeue() -> -34470: head=17, tail=0, size=14, capacity=31
+dequeue() -> 87: head=18, tail=0, size=13, capacity=31
+dequeue() -> -2147483647: head=19, tail=0, size=12, capacity=31
+dequeue() -> 4274976: head=20, tail=0, size=11, capacity=31
+dequeue() -> 16: head=21, tail=0, size=10, capacity=31
+dequeue() -> 1805: head=22, tail=0, size=9, capacity=31
+dequeue() -> 900: head=23, tail=0, size=8, capacity=31
+dequeue() -> 657: head=24, tail=0, size=7, capacity=31
+dequeue() -> -5742868: head=25, tail=0, size=6, capacity=31
+dequeue() -> 0: head=26, tail=0, size=5, capacity=31
+dequeue() -> -1450: head=27, tail=0, size=4, capacity=31
+dequeue() -> 3490: head=28, tail=0, size=3, capacity=31
+dequeue() -> 251314: head=29, tail=0, size=2, capacity=31
+dequeue() -> -71: head=30, tail=0, size=1, capacity=31
+dequeue() -> -10: head=0, tail=0, size=0, capacity=31
+create: head=0, tail=0, size=0, capacity=6
+enqueue(675391): head=0, tail=1, size=1, capacity=6
+enqueue(-443): head=0, tail=2, size=2, capacity=6
+enqueue(1177526058): head=0, tail=3, size=3, capacity=6
+enqueue(1): head=0, tail=4, size=4, capacity=6
+enqueue(7): head=0, tail=5, size=5, capacity=6
+enqueue(-16): head=0, tail=0, size=6, capacity=6
+dequeue() -> 675391: head=1, tail=0, size=5, capacity=6
+dequeue() -> -443: head=2, tail=0, size=4, capacity=6
+dequeue() -> 1177526058: head=3, tail=0, size=3, capacity=6
+dequeue() -> 1: head=4, tail=0, size=2, capacity=6
+dequeue() -> 7: head=5, tail=0, size=1, capacity=6
+dequeue() -> -16: head=0, tail=0, size=0, capacity=6
+create: head=0, tail=0, size=0, capacity=10
+enqueue(-2147483647): head=0, tail=1, size=1, capacity=10
+enqueue(26): head=0, tail=2, size=2, capacity=10
+enqueue(-1): head=0, tail=3, size=3, capacity=10
+enqueue(-25): head=0, tail=4, size=4, capacity=10
+enqueue(41336): head=0, tail=5, size=5, capacity=10
+enqueue(359076): head=0, tail=6, size=6, capacity=10
+enqueue(594551): head=0, tail=7, size=7, capacity=10
+enqueue(121): head=0, tail=8, size=8, capacity=10
+enqueue(2309320): head=0, tail=9, size=9, capacity=10
+enqueue(7): head=0, tail=0, size=10, capacity=10
+dequeue() -> -2147483647: head=1, tail=0, size=9, capacity=10
+dequeue() -> 26: head=2, tail=0, size=8, capacity=10
+dequeue() -> -1: head=3, tail=0, size=7, capacity=10
+dequeue() -> -25: head=4, tail=0, size=6, capacity=10
+dequeue() -> 41336: head=5, tail=0, size=5, capacity=10
+dequeue() -> 359076: head=6, tail=0, size=4, capacity=10
+dequeue() -> 594551: head=7, tail=0, size=3, capacity=10
+dequeue() -> 121: head=8, tail=0, size=2, capacity=10
+dequeue() -> 2309320: head=9, tail=0, size=1, capacity=10
+dequeue() -> 7: head=0, tail=0, size=0, capacity=10
+create: head=0, tail=0, size=0, capacity=6
+enqueue(10578): head=0, tail=1, size=1, capacity=6
+enqueue(10073): head=0, tail=2, size=2, capacity=6
+enqueue(-151311): head=0, tail=3, size=3, capacity=6
+enqueue(1086432): head=0, tail=4, size=4, capacity=6
+enqueue(-1505): head=0, tail=5, size=5, capacity=6
+enqueue(3161972): head=0, tail=0, size=6, capacity=6
+dequeue() -> 10578: head=1, tail=0, size=5, capacity=6
+dequeue() -> 10073: head=2, tail=0, size=4, capacity=6
+dequeue() -> -151311: head=3, tail=0, size=3, capacity=6
+dequeue() -> 1086432: head=4, tail=0, size=2, capacity=6
+dequeue() -> -1505: head=5, tail=0, size=1, capacity=6
+dequeue() -> 3161972: head=0, tail=0, size=0, capacity=6
+create: head=0, tail=0, size=0, capacity=3
+enqueue(-5277): head=0, tail=1, size=1, capacity=3
+enqueue(-38937): head=0, tail=2, size=2, capacity=3
+enqueue(-1978731714): head=0, tail=0, size=3, capacity=3
+dequeue() -> -5277: head=1, tail=0, size=2, capacity=3
+dequeue() -> -38937: head=2, tail=0, size=1, capacity=3
+dequeue() -> -1978731714: head=0, tail=0, size=0, capacity=3
+create: head=0, tail=0, size=0, capacity=8
+enqueue(4994): head=0, tail=1, size=1, capacity=8
+enqueue(1395981498): head=0, tail=2, size=2, capacity=8
+enqueue(-1227965820): head=0, tail=3, size=3, capacity=8
+enqueue(30811): head=0, tail=4, size=4, capacity=8
+enqueue(-1705963246): head=0, tail=5, size=5, capacity=8
+enqueue(1735309008): head=0, tail=6, size=6, capacity=8
+enqueue(-41108): head=0, tail=7, size=7, capacity=8
+enqueue(67): head=0, tail=0, size=8, capacity=8
+dequeue() -> 4994: head=1, tail=0, size=7, capacity=8
+dequeue() -> 1395981498: head=2, tail=0, size=6, capacity=8
+dequeue() -> -1227965820: head=3, tail=0, size=5, capacity=8
+dequeue() -> 30811: head=4, tail=0, size=4, capacity=8
+dequeue() -> -1705963246: head=5, tail=0, size=3, capacity=8
+dequeue() -> 1735309008: head=6, tail=0, size=2, capacity=8
+dequeue() -> -41108: head=7, tail=0, size=1, capacity=8
+dequeue() -> 67: head=0, tail=0, size=0, capacity=8
+create: head=0, tail=0, size=0, capacity=3
+enqueue(1): head=0, tail=1, size=1, capacity=3
+enqueue(-154): head=0, tail=2, size=2, capacity=3
+enqueue(-1391086572): head=0, tail=0, size=3, capacity=3
+dequeue() -> 1: head=1, tail=0, size=2, capacity=3
+dequeue() -> -154: head=2, tail=0, size=1, capacity=3
+dequeue() -> -1391086572: head=0, tail=0, size=0, capacity=3
 create: head=0, tail=0, size=0, capacity=1
-enqueue(-1): head=0, tail=0, size=1, capacity=1
-dequeue() -> -1: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=5
-enqueue(-2147483647): head=0, tail=1, size=1, capacity=5
-enqueue(3): head=0, tail=2, size=2, capacity=5
-enqueue(226): head=0, tail=3, size=3, capacity=5
-enqueue(-4899): head=0, tail=4, size=4, capacity=5
-enqueue(-136): head=0, tail=0, size=5, capacity=5
-dequeue() -> -2147483647: head=1, tail=0, size=4, capacity=5
-dequeue() -> 3: head=2, tail=0, size=3, capacity=5
-dequeue() -> 226: head=3, tail=0, size=2, capacity=5
-dequeue() -> -4899: head=4, tail=0, size=1, capacity=5
-dequeue() -> -136: head=0, tail=0, size=0, capacity=5
-create: head=0, tail=0, size=0, capacity=50
-enqueue(57): head=0, tail=1, size=1, capacity=50
-enqueue(-263): head=0, tail=2, size=2, capacity=50
-enqueue(0): head=0, tail=3, size=3, capacity=50
-enqueue(42): head=0, tail=4, size=4, capacity=50
-enqueue(761): head=0, tail=5, size=5, capacity=50
-enqueue(5635177): head=0, tail=6, size=6, capacity=50
-enqueue(-1247): head=0, tail=7, size=7, capacity=50
-enqueue(6376): head=0, tail=8, size=8, capacity=50
-enqueue(-3): head=0, tail=9, size=9, capacity=50
-enqueue(90): head=0, tail=10, size=10, capacity=50
-enqueue(-383114): head=0, tail=11, size=11, capacity=50
-enqueue(1348): head=0, tail=12, size=12, capacity=50
-enqueue(-8): head=0, tail=13, size=13, capacity=50
-enqueue(3051694): head=0, tail=14, size=14, capacity=50
-enqueue(-2897053): head=0, tail=15, size=15, capacity=50
-enqueue(484): head=0, tail=16, size=16, capacity=50
-enqueue(-678465): head=0, tail=17, size=17, capacity=50
-enqueue(152923): head=0, tail=18, size=18, capacity=50
-enqueue(853): head=0, tail=19, size=19, capacity=50
-enqueue(-49375): head=0, tail=20, size=20, capacity=50
-enqueue(1): head=0, tail=21, size=21, capacity=50
-enqueue(-61): head=0, tail=22, size=22, capacity=50
-enqueue(-613): head=0, tail=23, size=23, capacity=50
-enqueue(103235): head=0, tail=24, size=24, capacity=50
-enqueue(12411): head=0, tail=25, size=25, capacity=50
-enqueue(-50180): head=0, tail=26, size=26, capacity=50
-enqueue(-809849): head=0, tail=27, size=27, capacity=50
-enqueue(-24): head=0, tail=28, size=28, capacity=50
-enqueue(2147483647): head=0, tail=29, size=29, capacity=50
-enqueue(-189656): head=0, tail=30, size=30, capacity=50
-enqueue(-5585803): head=0, tail=31, size=31, capacity=50
-enqueue(1185063906): head=0, tail=32, size=32, capacity=50
-enqueue(-147775): head=0, tail=33, size=33, capacity=50
-enqueue(1772): head=0, tail=34, size=34, capacity=50
-enqueue(-10949): head=0, tail=35, size=35, capacity=50
-enqueue(-121225): head=0, tail=36, size=36, capacity=50
-enqueue(345): head=0, tail=37, size=37, capacity=50
-enqueue(134803): head=0, tail=38, size=38, capacity=50
-enqueue(-21): head=0, tail=39, size=39, capacity=50
-enqueue(-585): head=0, tail=40, size=40, capacity=50
-enqueue(-1508): head=0, tail=41, size=41, capacity=50
-enqueue(0): head=0, tail=42, size=42, capacity=50
-enqueue(-168): head=0, tail=43, size=43, capacity=50
-enqueue(4628): head=0, tail=44, size=44, capacity=50
-enqueue(1): head=0, tail=45, size=45, capacity=50
-enqueue(824961): head=0, tail=46, size=46, capacity=50
-enqueue(35): head=0, tail=47, size=47, capacity=50
-enqueue(-218): head=0, tail=48, size=48, capacity=50
-enqueue(521): head=0, tail=49, size=49, capacity=50
-enqueue(913): head=0, tail=0, size=50, capacity=50
-dequeue() -> 57: head=1, tail=0, size=49, capacity=50
-dequeue() -> -263: head=2, tail=0, size=48, capacity=50
-dequeue() -> 0: head=3, tail=0, size=47, capacity=50
-dequeue() -> 42: head=4, tail=0, size=46, capacity=50
-dequeue() -> 761: head=5, tail=0, size=45, capacity=50
-dequeue() -> 5635177: head=6, tail=0, size=44, capacity=50
-dequeue() -> -1247: head=7, tail=0, size=43, capacity=50
-dequeue() -> 6376: head=8, tail=0, size=42, capacity=50
-dequeue() -> -3: head=9, tail=0, size=41, capacity=50
-dequeue() -> 90: head=10, tail=0, size=40, capacity=50
-dequeue() -> -383114: head=11, tail=0, size=39, capacity=50
-dequeue() -> 1348: head=12, tail=0, size=38, capacity=50
-dequeue() -> -8: head=13, tail=0, size=37, capacity=50
-dequeue() -> 3051694: head=14, tail=0, size=36, capacity=50
-dequeue() -> -2897053: head=15, tail=0, size=35, capacity=50
-dequeue() -> 484: head=16, tail=0, size=34, capacity=50
-dequeue() -> -678465: head=17, tail=0, size=33, capacity=50
-dequeue() -> 152923: head=18, tail=0, size=32, capacity=50
-dequeue() -> 853: head=19, tail=0, size=31, capacity=50
-dequeue() -> -49375: head=20, tail=0, size=30, capacity=50
-dequeue() -> 1: head=21, tail=0, size=29, capacity=50
-dequeue() -> -61: head=22, tail=0, size=28, capacity=50
-dequeue() -> -613: head=23, tail=0, size=27, capacity=50
-dequeue() -> 103235: head=24, tail=0, size=26, capacity=50
-dequeue() -> 12411: head=25, tail=0, size=25, capacity=50
-dequeue() -> -50180: head=26, tail=0, size=24, capacity=50
-dequeue() -> -809849: head=27, tail=0, size=23, capacity=50
-dequeue() -> -24: head=28, tail=0, size=22, capacity=50
-dequeue() -> 2147483647: head=29, tail=0, size=21, capacity=50
-dequeue() -> -189656: head=30, tail=0, size=20, capacity=50
-dequeue() -> -5585803: head=31, tail=0, size=19, capacity=50
-dequeue() -> 1185063906: head=32, tail=0, size=18, capacity=50
-dequeue() -> -147775: head=33, tail=0, size=17, capacity=50
-dequeue() -> 1772: head=34, tail=0, size=16, capacity=50
-dequeue() -> -10949: head=35, tail=0, size=15, capacity=50
-dequeue() -> -121225: head=36, tail=0, size=14, capacity=50
-dequeue() -> 345: head=37, tail=0, size=13, capacity=50
-dequeue() -> 134803: head=38, tail=0, size=12, capacity=50
-dequeue() -> -21: head=39, tail=0, size=11, capacity=50
-dequeue() -> -585: head=40, tail=0, size=10, capacity=50
-dequeue() -> -1508: head=41, tail=0, size=9, capacity=50
-dequeue() -> 0: head=42, tail=0, size=8, capacity=50
-dequeue() -> -168: head=43, tail=0, size=7, capacity=50
-dequeue() -> 4628: head=44, tail=0, size=6, capacity=50
-dequeue() -> 1: head=45, tail=0, size=5, capacity=50
-dequeue() -> 824961: head=46, tail=0, size=4, capacity=50
-dequeue() -> 35: head=47, tail=0, size=3, capacity=50
-dequeue() -> -218: head=48, tail=0, size=2, capacity=50
-dequeue() -> 521: head=49, tail=0, size=1, capacity=50
-dequeue() -> 913: head=0, tail=0, size=0, capacity=50
-create: head=0, tail=0, size=0, capacity=6
-enqueue(-1700): head=0, tail=1, size=1, capacity=6
-enqueue(-359): head=0, tail=2, size=2, capacity=6
-enqueue(-12): head=0, tail=3, size=3, capacity=6
-enqueue(-176): head=0, tail=4, size=4, capacity=6
-enqueue(-93747): head=0, tail=5, size=5, capacity=6
-enqueue(147430): head=0, tail=0, size=6, capacity=6
-dequeue() -> -1700: head=1, tail=0, size=5, capacity=6
-dequeue() -> -359: head=2, tail=0, size=4, capacity=6
-dequeue() -> -12: head=3, tail=0, size=3, capacity=6
-dequeue() -> -176: head=4, tail=0, size=2, capacity=6
-dequeue() -> -93747: head=5, tail=0, size=1, capacity=6
-dequeue() -> 147430: head=0, tail=0, size=0, capacity=6
-create: head=0, tail=0, size=0, capacity=6
-enqueue(17): head=0, tail=1, size=1, capacity=6
-enqueue(41): head=0, tail=2, size=2, capacity=6
-enqueue(631): head=0, tail=3, size=3, capacity=6
-enqueue(-17): head=0, tail=4, size=4, capacity=6
-enqueue(-3755): head=0, tail=5, size=5, capacity=6
-enqueue(45): head=0, tail=0, size=6, capacity=6
-dequeue() -> 17: head=1, tail=0, size=5, capacity=6
-dequeue() -> 41: head=2, tail=0, size=4, capacity=6
-dequeue() -> 631: head=3, tail=0, size=3, capacity=6
-dequeue() -> -17: head=4, tail=0, size=2, capacity=6
-dequeue() -> -3755: head=5, tail=0, size=1, capacity=6
-dequeue() -> 45: head=0, tail=0, size=0, capacity=6
+enqueue(-2): head=0, tail=0, size=1, capacity=1
+dequeue() -> -2: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=1
 enqueue(2147483646): head=0, tail=0, size=1, capacity=1
 dequeue() -> 2147483646: head=0, tail=0, size=0, capacity=1
-create: head=0, tail=0, size=0, capacity=10
-enqueue(1505): head=0, tail=1, size=1, capacity=10
-enqueue(2147483647): head=0, tail=2, size=2, capacity=10
-enqueue(283): head=0, tail=3, size=3, capacity=10
-enqueue(3988): head=0, tail=4, size=4, capacity=10
-enqueue(-31): head=0, tail=5, size=5, capacity=10
-enqueue(156564): head=0, tail=6, size=6, capacity=10
-enqueue(-9996): head=0, tail=7, size=7, capacity=10
-enqueue(13): head=0, tail=8, size=8, capacity=10
-enqueue(5292): head=0, tail=9, size=9, capacity=10
-enqueue(-649): head=0, tail=0, size=10, capacity=10
-dequeue() -> 1505: head=1, tail=0, size=9, capacity=10
-dequeue() -> 2147483647: head=2, tail=0, size=8, capacity=10
-dequeue() -> 283: head=3, tail=0, size=7, capacity=10
-dequeue() -> 3988: head=4, tail=0, size=6, capacity=10
-dequeue() -> -31: head=5, tail=0, size=5, capacity=10
-dequeue() -> 156564: head=6, tail=0, size=4, capacity=10
-dequeue() -> -9996: head=7, tail=0, size=3, capacity=10
-dequeue() -> 13: head=8, tail=0, size=2, capacity=10
-dequeue() -> 5292: head=9, tail=0, size=1, capacity=10
-dequeue() -> -649: head=0, tail=0, size=0, capacity=10
-create: head=0, tail=0, size=0, capacity=34
-enqueue(-2266684): head=0, tail=1, size=1, capacity=34
-enqueue(-2375): head=0, tail=2, size=2, capacity=34
-enqueue(-16): head=0, tail=3, size=3, capacity=34
-enqueue(-942): head=0, tail=4, size=4, capacity=34
-enqueue(-2126116): head=0, tail=5, size=5, capacity=34
-enqueue(-1): head=0, tail=6, size=6, capacity=34
-enqueue(-4067): head=0, tail=7, size=7, capacity=34
-enqueue(-4768181): head=0, tail=8, size=8, capacity=34
-enqueue(-27776): head=0, tail=9, size=9, capacity=34
-enqueue(77): head=0, tail=10, size=10, capacity=34
-enqueue(3): head=0, tail=11, size=11, capacity=34
-enqueue(-571859180): head=0, tail=12, size=12, capacity=34
-enqueue(-158): head=0, tail=13, size=13, capacity=34
-enqueue(8): head=0, tail=14, size=14, capacity=34
-enqueue(21): head=0, tail=15, size=15, capacity=34
-enqueue(-189): head=0, tail=16, size=16, capacity=34
-enqueue(101198): head=0, tail=17, size=17, capacity=34
-enqueue(-27740): head=0, tail=18, size=18, capacity=34
-enqueue(46501): head=0, tail=19, size=19, capacity=34
-enqueue(-133): head=0, tail=20, size=20, capacity=34
-enqueue(-4628): head=0, tail=21, size=21, capacity=34
-enqueue(0): head=0, tail=22, size=22, capacity=34
-enqueue(-3249211): head=0, tail=23, size=23, capacity=34
-enqueue(-25): head=0, tail=24, size=24, capacity=34
-enqueue(-275): head=0, tail=25, size=25, capacity=34
-enqueue(53): head=0, tail=26, size=26, capacity=34
-enqueue(713156): head=0, tail=27, size=27, capacity=34
-enqueue(-9299): head=0, tail=28, size=28, capacity=34
-enqueue(7): head=0, tail=29, size=29, capacity=34
-enqueue(625726374): head=0, tail=30, size=30, capacity=34
-enqueue(-48568): head=0, tail=31, size=31, capacity=34
-enqueue(-50811): head=0, tail=32, size=32, capacity=34
-enqueue(170): head=0, tail=33, size=33, capacity=34
-enqueue(-3): head=0, tail=0, size=34, capacity=34
-dequeue() -> -2266684: head=1, tail=0, size=33, capacity=34
-dequeue() -> -2375: head=2, tail=0, size=32, capacity=34
-dequeue() -> -16: head=3, tail=0, size=31, capacity=34
-dequeue() -> -942: head=4, tail=0, size=30, capacity=34
-dequeue() -> -2126116: head=5, tail=0, size=29, capacity=34
-dequeue() -> -1: head=6, tail=0, size=28, capacity=34
-dequeue() -> -4067: head=7, tail=0, size=27, capacity=34
-dequeue() -> -4768181: head=8, tail=0, size=26, capacity=34
-dequeue() -> -27776: head=9, tail=0, size=25, capacity=34
-dequeue() -> 77: head=10, tail=0, size=24, capacity=34
-dequeue() -> 3: head=11, tail=0, size=23, capacity=34
-dequeue() -> -571859180: head=12, tail=0, size=22, capacity=34
-dequeue() -> -158: head=13, tail=0, size=21, capacity=34
-dequeue() -> 8: head=14, tail=0, size=20, capacity=34
-dequeue() -> 21: head=15, tail=0, size=19, capacity=34
-dequeue() -> -189: head=16, tail=0, size=18, capacity=34
-dequeue() -> 101198: head=17, tail=0, size=17, capacity=34
-dequeue() -> -27740: head=18, tail=0, size=16, capacity=34
-dequeue() -> 46501: head=19, tail=0, size=15, capacity=34
-dequeue() -> -133: head=20, tail=0, size=14, capacity=34
-dequeue() -> -4628: head=21, tail=0, size=13, capacity=34
-dequeue() -> 0: head=22, tail=0, size=12, capacity=34
-dequeue() -> -3249211: head=23, tail=0, size=11, capacity=34
-dequeue() -> -25: head=24, tail=0, size=10, capacity=34
-dequeue() -> -275: head=25, tail=0, size=9, capacity=34
-dequeue() -> 53: head=26, tail=0, size=8, capacity=34
-dequeue() -> 713156: head=27, tail=0, size=7, capacity=34
-dequeue() -> -9299: head=28, tail=0, size=6, capacity=34
-dequeue() -> 7: head=29, tail=0, size=5, capacity=34
-dequeue() -> 625726374: head=30, tail=0, size=4, capacity=34
-dequeue() -> -48568: head=31, tail=0, size=3, capacity=34
-dequeue() -> -50811: head=32, tail=0, size=2, capacity=34
-dequeue() -> 170: head=33, tail=0, size=1, capacity=34
-dequeue() -> -3: head=0, tail=0, size=0, capacity=34
+create: head=0, tail=0, size=0, capacity=1
+enqueue(2147483647): head=0, tail=0, size=1, capacity=1
+dequeue() -> 2147483647: head=0, tail=0, size=0, capacity=1
 create: head=0, tail=0, size=0, capacity=9
-enqueue(590): head=0, tail=1, size=1, capacity=9
-enqueue(2): head=0, tail=2, size=2, capacity=9
-enqueue(288): head=0, tail=3, size=3, capacity=9
-enqueue(-64): head=0, tail=4, size=4, capacity=9
-enqueue(-1894): head=0, tail=5, size=5, capacity=9
-enqueue(4514): head=0, tail=6, size=6, capacity=9
-enqueue(14): head=0, tail=7, size=7, capacity=9
-enqueue(-127325): head=0, tail=8, size=8, capacity=9
-enqueue(10): head=0, tail=0, size=9, capacity=9
-dequeue() -> 590: head=1, tail=0, size=8, capacity=9
-dequeue() -> 2: head=2, tail=0, size=7, capacity=9
-dequeue() -> 288: head=3, tail=0, size=6, capacity=9
-dequeue() -> -64: head=4, tail=0, size=5, capacity=9
-dequeue() -> -1894: head=5, tail=0, size=4, capacity=9
-dequeue() -> 4514: head=6, tail=0, size=3, capacity=9
-dequeue() -> 14: head=7, tail=0, size=2, capacity=9
-dequeue() -> -127325: head=8, tail=0, size=1, capacity=9
-dequeue() -> 10: head=0, tail=0, size=0, capacity=9
-create: head=0, tail=0, size=0, capacity=50
-enqueue(0): head=0, tail=1, size=1, capacity=50
-enqueue(39536): head=0, tail=2, size=2, capacity=50
-enqueue(-25): head=0, tail=3, size=3, capacity=50
-enqueue(3430): head=0, tail=4, size=4, capacity=50
-enqueue(971696): head=0, tail=5, size=5, capacity=50
-enqueue(207): head=0, tail=6, size=6, capacity=50
-enqueue(68): head=0, tail=7, size=7, capacity=50
-enqueue(-4359): head=0, tail=8, size=8, capacity=50
-enqueue(64393): head=0, tail=9, size=9, capacity=50
-enqueue(-5637): head=0, tail=10, size=10, capacity=50
-enqueue(-29669): head=0, tail=11, size=11, capacity=50
-enqueue(1022): head=0, tail=12, size=12, capacity=50
-enqueue(5250): head=0, tail=13, size=13, capacity=50
-enqueue(-477): head=0, tail=14, size=14, capacity=50
-enqueue(47): head=0, tail=15, size=15, capacity=50
-enqueue(319): head=0, tail=16, size=16, capacity=50
-enqueue(87824): head=0, tail=17, size=17, capacity=50
-enqueue(2136943643): head=0, tail=18, size=18, capacity=50
-enqueue(1540665889): head=0, tail=19, size=19, capacity=50
-enqueue(-2053269): head=0, tail=20, size=20, capacity=50
-enqueue(-16): head=0, tail=21, size=21, capacity=50
-enqueue(-2694205): head=0, tail=22, size=22, capacity=50
-enqueue(282): head=0, tail=23, size=23, capacity=50
-enqueue(-676): head=0, tail=24, size=24, capacity=50
-enqueue(-162): head=0, tail=25, size=25, capacity=50
-enqueue(2147483646): head=0, tail=26, size=26, capacity=50
-enqueue(-3): head=0, tail=27, size=27, capacity=50
-enqueue(-158101): head=0, tail=28, size=28, capacity=50
-enqueue(-471): head=0, tail=29, size=29, capacity=50
-enqueue(209922): head=0, tail=30, size=30, capacity=50
-enqueue(1894178433): head=0, tail=31, size=31, capacity=50
-enqueue(-13347): head=0, tail=32, size=32, capacity=50
-enqueue(-3): head=0, tail=33, size=33, capacity=50
-enqueue(9176): head=0, tail=34, size=34, capacity=50
-enqueue(18): head=0, tail=35, size=35, capacity=50
-enqueue(-5711): head=0, tail=36, size=36, capacity=50
-enqueue(85595): head=0, tail=37, size=37, capacity=50
-enqueue(-1347): head=0, tail=38, size=38, capacity=50
-enqueue(141): head=0, tail=39, size=39, capacity=50
-enqueue(15): head=0, tail=40, size=40, capacity=50
-enqueue(-2): head=0, tail=41, size=41, capacity=50
-enqueue(-162224): head=0, tail=42, size=42, capacity=50
-enqueue(-122615): head=0, tail=43, size=43, capacity=50
-enqueue(1498031): head=0, tail=44, size=44, capacity=50
-enqueue(-5831031): head=0, tail=45, size=45, capacity=50
-enqueue(-3273): head=0, tail=46, size=46, capacity=50
-enqueue(-2): head=0, tail=47, size=47, capacity=50
-enqueue(3): head=0, tail=48, size=48, capacity=50
-enqueue(-4125102): head=0, tail=49, size=49, capacity=50
-enqueue(-854438743): head=0, tail=0, size=50, capacity=50
-dequeue() -> 0: head=1, tail=0, size=49, capacity=50
-dequeue() -> 39536: head=2, tail=0, size=48, capacity=50
-dequeue() -> -25: head=3, tail=0, size=47, capacity=50
-dequeue() -> 3430: head=4, tail=0, size=46, capacity=50
-dequeue() -> 971696: head=5, tail=0, size=45, capacity=50
-dequeue() -> 207: head=6, tail=0, size=44, capacity=50
-dequeue() -> 68: head=7, tail=0, size=43, capacity=50
-dequeue() -> -4359: head=8, tail=0, size=42, capacity=50
-dequeue() -> 64393: head=9, tail=0, size=41, capacity=50
-dequeue() -> -5637: head=10, tail=0, size=40, capacity=50
-dequeue() -> -29669: head=11, tail=0, size=39, capacity=50
-dequeue() -> 1022: head=12, tail=0, size=38, capacity=50
-dequeue() -> 5250: head=13, tail=0, size=37, capacity=50
-dequeue() -> -477: head=14, tail=0, size=36, capacity=50
-dequeue() -> 47: head=15, tail=0, size=35, capacity=50
-dequeue() -> 319: head=16, tail=0, size=34, capacity=50
-dequeue() -> 87824: head=17, tail=0, size=33, capacity=50
-dequeue() -> 2136943643: head=18, tail=0, size=32, capacity=50
-dequeue() -> 1540665889: head=19, tail=0, size=31, capacity=50
-dequeue() -> -2053269: head=20, tail=0, size=30, capacity=50
-dequeue() -> -16: head=21, tail=0, size=29, capacity=50
-dequeue() -> -2694205: head=22, tail=0, size=28, capacity=50
-dequeue() -> 282: head=23, tail=0, size=27, capacity=50
-dequeue() -> -676: head=24, tail=0, size=26, capacity=50
-dequeue() -> -162: head=25, tail=0, size=25, capacity=50
-dequeue() -> 2147483646: head=26, tail=0, size=24, capacity=50
-dequeue() -> -3: head=27, tail=0, size=23, capacity=50
-dequeue() -> -158101: head=28, tail=0, size=22, capacity=50
-dequeue() -> -471: head=29, tail=0, size=21, capacity=50
-dequeue() -> 209922: head=30, tail=0, size=20, capacity=50
-dequeue() -> 1894178433: head=31, tail=0, size=19, capacity=50
-dequeue() -> -13347: head=32, tail=0, size=18, capacity=50
-dequeue() -> -3: head=33, tail=0, size=17, capacity=50
-dequeue() -> 9176: head=34, tail=0, size=16, capacity=50
-dequeue() -> 18: head=35, tail=0, size=15, capacity=50
-dequeue() -> -5711: head=36, tail=0, size=14, capacity=50
-dequeue() -> 85595: head=37, tail=0, size=13, capacity=50
-dequeue() -> -1347: head=38, tail=0, size=12, capacity=50
-dequeue() -> 141: head=39, tail=0, size=11, capacity=50
-dequeue() -> 15: head=40, tail=0, size=10, capacity=50
-dequeue() -> -2: head=41, tail=0, size=9, capacity=50
-dequeue() -> -162224: head=42, tail=0, size=8, capacity=50
-dequeue() -> -122615: head=43, tail=0, size=7, capacity=50
-dequeue() -> 1498031: head=44, tail=0, size=6, capacity=50
-dequeue() -> -5831031: head=45, tail=0, size=5, capacity=50
-dequeue() -> -3273: head=46, tail=0, size=4, capacity=50
-dequeue() -> -2: head=47, tail=0, size=3, capacity=50
-dequeue() -> 3: head=48, tail=0, size=2, capacity=50
-dequeue() -> -4125102: head=49, tail=0, size=1, capacity=50
-dequeue() -> -854438743: head=0, tail=0, size=0, capacity=50
-timestamp = 2027-01-02T21:49:04.892430500, BoundedQueuePropertiesTest:queueShouldPreserveFifoOrder = 
+enqueue(-1550): head=0, tail=1, size=1, capacity=9
+enqueue(-2147483647): head=0, tail=2, size=2, capacity=9
+enqueue(2146205995): head=0, tail=3, size=3, capacity=9
+enqueue(17): head=0, tail=4, size=4, capacity=9
+enqueue(-981234): head=0, tail=5, size=5, capacity=9
+enqueue(-1767332677): head=0, tail=6, size=6, capacity=9
+enqueue(2147483646): head=0, tail=7, size=7, capacity=9
+enqueue(808037): head=0, tail=8, size=8, capacity=9
+enqueue(445727): head=0, tail=0, size=9, capacity=9
+dequeue() -> -1550: head=1, tail=0, size=8, capacity=9
+dequeue() -> -2147483647: head=2, tail=0, size=7, capacity=9
+dequeue() -> 2146205995: head=3, tail=0, size=6, capacity=9
+dequeue() -> 17: head=4, tail=0, size=5, capacity=9
+dequeue() -> -981234: head=5, tail=0, size=4, capacity=9
+dequeue() -> -1767332677: head=6, tail=0, size=3, capacity=9
+dequeue() -> 2147483646: head=7, tail=0, size=2, capacity=9
+dequeue() -> 808037: head=8, tail=0, size=1, capacity=9
+dequeue() -> 445727: head=0, tail=0, size=0, capacity=9
+timestamp = 2027-01-02T22:12:06.529881200, BoundedQueuePropertiesTest:queueShouldPreserveFifoOrder = 
                               |-----------------------jqwik-----------------------
 tries = 100                   | # of calls to property
 checks = 100                  | # of not rejected calls
@@ -1670,7 +1394,7 @@ when-fixed-seed = ALLOW       | fixing the random seed is allowed
 edge-cases#mode = MIXIN       | edge cases are mixed in
 edge-cases#total = 10         | # of all combined edge cases
 edge-cases#tried = 10         | # of edge cases tried in current run
-seed = -9169991564342746961   | random seed to reproduce generated values
+seed = -9098637479727284810   | random seed to reproduce generated values
 
 
 ]]></system-out>

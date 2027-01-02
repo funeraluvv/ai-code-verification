@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BoundedQueueModelTraceTest" time="0.016" tests="3" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BoundedQueueModelTraceTest" time="0.018" tests="3" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
-    <property name="java.class.path" value="C:\spec\ai-code-verification\target\test-classes;C:\spec\ai-code-verification\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
+    <property name="java.class.path" value="C:\spec\ai-code-verification-clean\target\test-classes;C:\spec\ai-code-verification-clean\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
     <property name="java.vm.vendor" value="Eclipse Adoptium"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="RU"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995\surefirebooter-20270102214903050_3.jar C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995 2027-01-02T21-49-02_901-jvmRun1 surefire-20270102214903050_1tmp surefire_0-20270102214903050_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287\surefirebooter-20270102221204631_3.jar C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287 2027-01-02T22-12-04_474-jvmRun1 surefire-20270102221204631_1tmp surefire_0-20270102221204631_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\spec\ai-code-verification\target\test-classes;C:\spec\ai-code-verification\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
+    <property name="surefire.test.class.path" value="C:\spec\ai-code-verification-clean\target\test-classes;C:\spec\ai-code-verification-clean\target\classes;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik\1.9.3\jqwik-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-api\1.9.3\jqwik-api-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-web\1.9.3\jqwik-web-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-time\1.9.3\jqwik-time-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\net\jqwik\jqwik-engine\1.9.3\jqwik-engine-1.9.3.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА"/>
     <property name="user.language" value="ru"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2026-11-17"/>
     <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\spec\ai-code-verification"/>
+    <property name="basedir" value="C:\spec\ai-code-verification-clean"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire9988569436439976995\surefirebooter-20270102214903050_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\НОРМАЛЬНАЯ ТАТЬЯНА\AppData\Local\Temp\surefire16418437138024332287\surefirebooter-20270102221204631_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
@@ -46,7 +46,7 @@
     <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\FB9D~1\AppData\Local\Temp\"/>
     <property name="java.version" value="21.0.13.1"/>
-    <property name="user.dir" value="C:\spec\ai-code-verification"/>
+    <property name="user.dir" value="C:\spec\ai-code-verification-clean"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
@@ -67,7 +67,7 @@ dequeue() -> a: head=1, tail=0, size=1, capacity=2
 dequeue() -> b: head=0, tail=0, size=0, capacity=2
 ]]></system-out>
   </testcase>
-  <testcase name="shouldFollowNormalModelTrace" classname="BoundedQueueModelTraceTest" time="0.002">
+  <testcase name="shouldFollowNormalModelTrace" classname="BoundedQueueModelTraceTest" time="0.003">
     <system-out><![CDATA[create: head=0, tail=0, size=0, capacity=2
 enqueue(a): head=0, tail=1, size=1, capacity=2
 enqueue(b): head=0, tail=0, size=2, capacity=2
@@ -76,7 +76,7 @@ dequeue() -> a: head=1, tail=0, size=1, capacity=2
 dequeue() -> b: head=0, tail=0, size=0, capacity=2
 ]]></system-out>
   </testcase>
-  <testcase name="shouldFollowBoundaryModelTrace" classname="BoundedQueueModelTraceTest" time="0.003">
+  <testcase name="shouldFollowBoundaryModelTrace" classname="BoundedQueueModelTraceTest" time="0.002">
     <system-out><![CDATA[create: head=0, tail=0, size=0, capacity=2
 enqueue(a): head=0, tail=1, size=1, capacity=2
 enqueue(b): head=0, tail=0, size=2, capacity=2
